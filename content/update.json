@@ -17,14 +17,13 @@
   ],
   "sections": [
     {
+      "body": "This page tracks what changed for The Sift and when, so you can diff it against your last visit. The dimension first shipped inside [Minecraft Dungeons II](/portal/), and its vanilla arrival is still ahead of us.",
       "id": "answer",
-      "title": "Latest status",
-      "body": "This page tracks what changed for The Sift and when, so you can diff it against your last visit. The dimension first shipped inside [Minecraft Dungeons II](/), and its vanilla arrival is still ahead of us."
+      "title": "Latest status"
     },
     {
-      "id": "changelog",
-      "title": "Changelog",
       "body": "Each row is a dated announcement, checked against its source on the date shown. Nothing here expires quietly: when a release date or a feature changes, the row gets updated or marked expired.",
+      "id": "changelog",
       "table": {
         "caption": "Announced changes to The Sift, newest first",
         "columns": [
@@ -33,6 +32,7 @@
           "Where it applies",
           "Status"
         ],
+        "lastCheckedAt": "2026-12-14",
         "rows": [
           {
             "cells": [
@@ -41,13 +41,13 @@
               "Vanilla, Java and Bedrock",
               "working"
             ],
-            "status": "working",
-            "recordKey": "sift-announced-minecraft-live",
             "evidenceRefs": [
               "ev_032"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026"
+            "recordKey": "sift-announced-minecraft-live",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026",
+            "status": "working"
           },
           {
             "cells": [
@@ -56,13 +56,13 @@
               "Vanilla, Java and Bedrock",
               "working"
             ],
-            "status": "working",
-            "recordKey": "sift-vanilla-2027-window",
             "evidenceRefs": [
               "ev_029"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "recordKey": "sift-vanilla-2027-window",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
+            "status": "working"
           },
           {
             "cells": [
@@ -71,14 +71,14 @@
               "Vanilla, Java and Bedrock",
               "working"
             ],
-            "status": "working",
-            "recordKey": "sift-vanilla-blub-features",
             "evidenceRefs": [
               "ev_029",
               "ev_032"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "recordKey": "sift-vanilla-blub-features",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
+            "status": "working"
           },
           {
             "cells": [
@@ -87,14 +87,14 @@
               "Minecraft Dungeons II",
               "working"
             ],
-            "status": "working",
-            "recordKey": "sift-dungeons-ii-release",
             "evidenceRefs": [
               "ev_028",
               "ev_032"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+            "recordKey": "sift-dungeons-ii-release",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "status": "working"
           },
           {
             "cells": [
@@ -103,40 +103,37 @@
               "Minecraft Dungeons II",
               "working"
             ],
-            "status": "working",
-            "recordKey": "sift-dungeons-ii-dlc",
             "evidenceRefs": [
               "ev_032"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026"
+            "recordKey": "sift-dungeons-ii-dlc",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026",
+            "status": "working"
           }
-        ],
-        "lastCheckedAt": "2026-12-14"
-      }
+        ]
+      },
+      "title": "Changelog"
     },
     {
+      "body": "Some questions this changelog cannot answer yet, because Mojang has not published the facts. They are listed here so you can see at a glance what is still open, and each one moves up to the changelog the day it is confirmed:\n\n- The exact patch or release date inside the 2027 vanilla window — only the year is announced.\n- Vanilla features beyond the blub mob, the islands and the pink vegetation blocks — no further vanilla content has been detailed.\n- How players will reach The Sift in vanilla — no vanilla portal or travel method is documented, so no portal claims belong here until Mojang confirms one (the [portal guide](/portal/) covers what is known for Minecraft Dungeons II).\n- The Dungeons II DLC's name, date and content — only the 2026 window is confirmed.\n\nThis open list is itself a fact to keep current: it was last checked on December 14, 2026.",
+      "id": "open",
+      "title": "What is not known yet"
+    },
+    {
+      "body": "Facts on this page come from the Minecraft Wiki's articles on The Sift, its Minecraft Dungeons II counterpart, and the Minecraft Live September 2026 recap. Each changelog row carries its own source link and the date it was checked. This site is an unofficial fan reference and is not affiliated with Mojang Studios or Microsoft.",
       "id": "sources",
-      "title": "Sources",
-      "body": "Facts on this page come from the Minecraft Wiki's articles on The Sift, its Minecraft Dungeons II counterpart, and the Minecraft Live September 2026 recap. Each changelog row carries its own source link and the date it was checked. This site is an unofficial fan reference and is not affiliated with Mojang Studios or Microsoft."
+      "title": "Sources"
     }
   ],
   "faq": [
     {
-      "question": "When does The Sift come to vanilla Minecraft?",
-      "answer": "At some point within 2027, for both Java and Bedrock Editions. Mojang announced the window at Minecraft Live on September 26, 2026 and has not named a patch or a date inside it yet. When a date lands, it moves to the top of this page's changelog."
+      "answer": "At some point within 2027, for both Java and Bedrock Editions. Mojang announced the window at Minecraft Live on September 26, 2026 and has not named a patch or a date inside it yet. When a date lands, it moves to the top of this page's changelog.",
+      "question": "When does The Sift come to vanilla Minecraft?"
     },
     {
-      "question": "Where is the portal to The Sift?",
-      "answer": "In Minecraft Dungeons II you reach The Sift through the ancient city portal, or through dimensional rifts torn open by the Grand Illusioner's staff. Vanilla has no portal yet: the dimension itself is not in the game until 2027, so anything claiming a working vanilla Sift portal today is wrong."
-    },
-    {
-      "question": "Do Sift mobs drop anything?",
-      "answer": "No mob drops for The Sift have been published yet, neither for the Dungeons II mobs like singers and echo golems nor for vanilla's blub. The [full mob list](/mobs/) tracks what is confirmed, and drop data gets added the moment Mojang or the wiki documents it."
-    },
-    {
-      "question": "How does this page get checked?",
-      "answer": "Every changelog row links to the page it was read from, with the date it was checked. When a Minecraft Live event, a game drop or a patch note changes something, the row is corrected the same day the change is confirmed."
+      "answer": "Every changelog row links to the page it was read from, with the date it was checked. When a Minecraft Live event, a game drop or a patch note changes something, the row is corrected the same day the change is confirmed.",
+      "question": "How does this page get checked?"
     }
   ],
   "schema": {
