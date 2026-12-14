@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import type { Route, SiteConfig } from "@/lib/site-config";
 import { uiStringsFor, formatMessage } from "@/lib/ui-strings";
 import { SiteEvents } from "../SiteEvents";
@@ -9,10 +10,20 @@ import { SiteEvents } from "../SiteEvents";
  * menu) and the footer (groups from config, smallprint). Styled in
  * app/globals.css. Every page renders both, so <SiteEvents /> mounted here
  * watches every page exactly once. */
-export function SiteHeader({ config, route }: { config: SiteConfig; route: Route }) {
+export function SiteHeader({
+  config,
+  route,
+  currentPath,
+}: {
+  config: SiteConfig;
+  route: Route;
+  currentPath?: string;
+}) {
   const t = uiStringsFor(config.language);
   const [open, setOpen] = useState(false);
-  const current = (href: string) => (route.path === href || (href !== "/" && route.path.startsWith(href)) ? "page" : undefined);
+  const pathname = usePathname() ?? "";
+  const path = currentPath ?? pathname;
+  const current = (href: string) => (path === href || path === href + "/" || (href !== "/" && (path.startsWith(href + "/") || path === href)) ? "page" : undefined);
   const groups = config.navGroups ?? [];
   return (
     <header className="site-header">
