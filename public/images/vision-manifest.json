@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-14T08:12:43.793Z",
+  "assets": {
+    "/images/slots/home-hero.png": {
+      "path": "/images/slots/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#394638",
+        "#465248",
+        "#535b4a",
+        "#87796b",
+        "#4a5a55"
+      ],
+      "contentDescription": "Flat isometric-style illustration of a tiled floor between grey-green geometric walls, with scattered dark green, red, and one blue tiles forming abstract shapes across the grid.",
+      "subjectTags": [
+        "abstract",
+        "isometric",
+        "tiles",
+        "geometric",
+        "muted palette",
+        "grid"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "atmospheric-background",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-14T08:12:43.793Z",
+      "sourceEtag": "fab4a284ee79537fac6560b26f348d1e"
+    },
+    "/images/slots/portal-guide.jpg": {
+      "path": "/images/slots/portal-guide.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#fbfcfb",
+        "#4a5a57",
+        "#062215",
+        "#1d3b38",
+        "#243936"
+      ],
+      "contentDescription": "A weathered grey stone archway with visible wedge-shaped voussoirs spans a paved path, surrounded by dense green trees and shrubs; trees with yellow leaves show through the arch.",
+      "subjectTags": [
+        "stone arch",
+        "mediaeval doorway",
+        "voussoirs",
+        "path",
+        "trees",
+        "greenery"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-14T08:12:43.793Z",
+      "sourceEtag": "14f5b0e4efde90f6c5d66ae7058756f8"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-14T08:12:43.793Z"
+  }
+}

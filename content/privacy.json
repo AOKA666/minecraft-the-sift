@@ -1,0 +1,43 @@
+{
+  "title": "Privacy Policy — Minecraft the Sift",
+  "description": "How Minecraft the Sift handles data: what the site stores when you browse, contact the owner, or read game data pages. Written in plain language.",
+  "h1": "Privacy Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What this site collects",
+      "body": "Minecraft the Sift is an unofficial fan reference for the upcoming Sift dimension, run by its owner as an independent site. Browsing pages here does not create an account and requires no sign-up. The site sets no advertising or tracking cookies of its own; see the cookie notice for the only exceptions."
+    },
+    {
+      "id": "contact-messages",
+      "title": "Messages you send",
+      "body": "If you write through the form on the [contact page](/contact/), the message is stored so the owner can read and answer it. Include only what is needed to act on it: the page you were on, what looked wrong in a stat, drop or [patch note](/update/) entry, and what you expected instead. Messages are kept only as long as needed to handle them and are not used for marketing. Never send account credentials for Minecraft or any other service; the site never needs them."
+    },
+    {
+      "id": "game-data",
+      "title": "Game data and sources",
+      "body": "Pages about the Sift portal, [the Sift mobs](/mobs/), honeycomb fields and other upcoming content are compiled from publicly available sources such as official announcements and community documentation. Looking up that data sends no personal information anywhere; the pages are ordinary web pages. Corrections to a value are welcome through the contact form."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices",
+      "body": "You can ask what has been stored about you, ask for a correction, or ask for deletion of a message you sent. Send the request through the [contact form](/contact/) and the owner handles it directly. Because the site keeps no accounts and no behavioral profiles, there is normally nothing else to delete."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "name": "Privacy Policy — Minecraft the Sift",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Minecraft the Sift"
+    }
+  }
+}

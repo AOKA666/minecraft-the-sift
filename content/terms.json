@@ -1,0 +1,43 @@
+{
+  "title": "Terms of Use — Minecraft the Sift",
+  "description": "The terms that apply when you use Minecraft the Sift: what the site is, what you may not do with it, and what happens when a rule is broken.",
+  "h1": "Terms of Use",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "Minecraft the Sift is an independent, unofficial fan reference about The Sift, content announced for Minecraft at Minecraft Live in September 2026 and slated for Java and Bedrock Editions. It is not made by, endorsed by, or affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB; the site names it only to describe the game it documents."
+    },
+    {
+      "id": "permitted-use",
+      "title": "What you may do",
+      "body": "You may read, quote with attribution, and link to any page here, including the portal guide, the mobs list, the [items reference](/items/) and the [update timeline](/update/). No account is required and no payment is taken on this site."
+    },
+    {
+      "id": "prohibited-use",
+      "title": "What you may not do",
+      "body": "The following are not permitted, and the owner may limit or block access when they happen:\n- Scraping or republishing substantial parts of the data tables or guides as your own work without attribution.\n- Presenting this site as official, or using its name or content to imply a Mojang or Microsoft endorsement.\n- Attempting to disrupt the site, bypass its security, or submit unlawful, abusive or automated junk messages through the contact form."
+    },
+    {
+      "id": "content-accuracy",
+      "title": "Accuracy and changes",
+      "body": "The game is not released yet: every stat, drop and honeycomb fields detail on this site reflects what public sources said on the date each page states, and values can change when the real update ships. Content is provided as is, without a warranty of accuracy or availability. Pages and entries may be corrected, added or removed at any time."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The owner is not liable for decisions you make in your game based on information here, or for any indirect loss connected with using the site. Where liability cannot be excluded by law, it is limited to the smallest amount that law allows."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "name": "Terms of Use — Minecraft the Sift",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Minecraft the Sift"
+    }
+  }
+}

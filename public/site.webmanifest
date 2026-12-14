@@ -1,0 +1,16 @@
+{
+  "name": "Minecraft the Sift",
+  "short_name": "Minecraft the Sift",
+  "description": "Unofficial Minecraft the Sift reference: how to enter the Sift, its mobs, items, and update changes — every fact sourced with a check date.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e2a33",
+  "theme_color": "#0e2a33",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

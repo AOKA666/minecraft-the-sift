@@ -1,0 +1,224 @@
+{
+  "title": "Minecraft the Sift — Portal, Mobs, Items & Update Data",
+  "description": "The Sift is the Minecraft dimension from Dungeons II, announced for vanilla Java and Bedrock. Portal steps, mob list, items and every update, each fact dated and sourced.",
+  "h1": "Minecraft the Sift — Portal, Mobs, Items & Update Data",
+  "heroText": "Every confirmed fact about the Sift in one place: how to reach it, what lives in it, and what each patch changes — with a check date and a clickable source on every row.",
+  "ctas": [
+    {
+      "label": "Read the portal guide",
+      "href": "/portal/",
+      "primary": true
+    },
+    {
+      "label": "See the mob list",
+      "href": "/mobs/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What is the Sift?",
+      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Minecraft on September 26, 2026, at Minecraft Live. Mojang confirmed both Java and Bedrock Editions will get it, with no release date attached yet, so this page holds the facts that are pinned down and flags the rest as unconfirmed.",
+      "items": [
+        {
+          "title": "Portal guide",
+          "body": "The steps to open the Sift portal, with the exact in-game labels, so you are not guessing at materials in a fresh snapshot. Start with the [Sift portal guide](/portal/)."
+        },
+        {
+          "title": "Mob list",
+          "body": "The [Sift mobs](/mobs/) page tracks every confirmed mob with its stats and drops, and marks anything only community pages mention as unconfirmed."
+        },
+        {
+          "title": "Items",
+          "body": "Once the dimension ships, the [Sift items](/items/) page lists each one's use and how to get it, so you know what to bring before you step through the portal."
+        },
+        {
+          "title": "Update tracking",
+          "body": "The [Sift update log](/update/) records what each patch and snapshot changes and when, so returning players can diff against their last visit."
+        },
+        {
+          "title": "Sourced rows, dated checks",
+          "body": "Every table row on this site carries a check date and a link to the page it was read from. If a row looks wrong, [tell us](/contact/) with the input you used and the value you expected."
+        }
+      ]
+    },
+    {
+      "id": "overview-tables",
+      "title": "The Sift at a glance",
+      "body": "Two tables below separate what Mojang has said from what only community pages claim. Each row was checked on 2026-12-14; the status column tells you how much weight to put on it.",
+      "items": [
+        {
+          "title": "How to read the statuses",
+          "body": "A working row is confirmed by an official or mainstream source at the linked address. An unconfirmed row rests on a community page alone; treat it as a lead, not a fact."
+        },
+        {
+          "title": "Why rows change",
+          "body": "Snapshots arrive weekly, so a status can flip in either direction between checks. The update log is where those flips get recorded first."
+        }
+      ],
+      "table": {
+        "caption": "The Sift: facts and their status",
+        "columns": [
+          "Fact",
+          "Detail",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Announced",
+              "September 26, 2026, during the Minecraft Live stream",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-was-announced-at-minecraft-live-september-2026",
+            "evidenceRefs": [
+              "ev_022",
+              "ev_013"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026"
+          },
+          {
+            "cells": [
+              "Comes to",
+              "Vanilla Minecraft, both Java and Bedrock Editions",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-coming-to-java-and-bedrock",
+            "evidenceRefs": [
+              "ev_020"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+          },
+          {
+            "cells": [
+              "Vanilla release date",
+              "None announced; the community page says only \"at some point\"",
+              ""
+            ],
+            "status": "unconfirmed",
+            "recordKey": "the-sift-vanilla-release-date-unknown",
+            "evidenceRefs": [
+              "ev_011"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+          },
+          {
+            "cells": [
+              "Debut game",
+              "Minecraft Dungeons II, released September 2026",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-debut-in-minecraft-dungeons-ii",
+            "evidenceRefs": [
+              "ev_010",
+              "ev_018"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Minecraft_Dungeons_II"
+          },
+          {
+            "cells": [
+              "Still upcoming",
+              "The latest Java release line is 26.4 \"Deep Freeze\", and the Sift remains on the upcoming-content list",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-listed-upcoming-after-26-4",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "locations",
+      "title": "Spawn locations",
+      "body": "No vanilla spawn locations for the Sift are documented yet, because the dimension itself has not shipped. What exists today is community material from the Dungeons II version, and this page records the difference.",
+      "items": [
+        {
+          "title": "Honeycomb Fields",
+          "body": "The one Sift location name on the community wiki, from the Dungeons II version. Its stats and layout are [unconfirmed on that page](https://minecraft.fandom.com/wiki/Honeycomb_Fields), so no spawn data is claimed here."
+        },
+        {
+          "title": "What happens at release",
+          "body": "When the first snapshot carries the Sift, spawn locations — where the portal drops you and which structures generate — go into the mobs and items pages with per-row check dates."
+        },
+        {
+          "title": "Until then",
+          "body": "The [update log](/update/) is the page to watch: the entry that first names a snapshot with Sift content is the signal that location data is coming."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Questions players ask about the Sift that the tables above do not already answer, each checked on 2026-12-14."
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "body": "This page's rows were read from the sources below on 2026-12-14. Corrections and source tips go through the contact page; the privacy policy explains what a message there collects.",
+      "items": [
+        {
+          "title": "Community wiki, The Sift",
+          "body": "The [dimension's own page](https://minecraft.fandom.com/wiki/The_Sift) on the community wiki, which records the September 26, 2026 announcement and the \"at some point\" release wording."
+        },
+        {
+          "title": "Community wiki, Minecraft Live September 2026",
+          "body": "The [event page](https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026) covering the stream where the Sift was announced."
+        },
+        {
+          "title": "Wikipedia, Java Edition development",
+          "body": "The [development history article](https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition) lists the Sift under upcoming content and names 26.4 \"Deep Freeze\" as the latest release line."
+        },
+        {
+          "title": "Wikipedia, Minecraft",
+          "body": "The [main Minecraft article](https://en.wikipedia.org/wiki/Minecraft) records the announcement-day coverage: the Sift comes to the game from Minecraft Dungeons."
+        },
+        {
+          "title": "Dungeons II reception",
+          "body": "[Destructoid's review](https://en.wikipedia.org/wiki/Minecraft_Dungeons_II) of Minecraft Dungeons II, where the Sift debuted, from September 2026."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the Sift in Minecraft?",
+      "answer": "It is the next dimension Mojang is adding to the game, joining the Overworld, the Nether and the End. It debuted in Minecraft Dungeons II, and the September 2026 announcement confirmed it for vanilla Java and Bedrock. This site tracks its portal, mobs, items and patch changes."
+    },
+    {
+      "question": "Is the Sift in vanilla Minecraft yet?",
+      "answer": "No. After update 26.4 \"Deep Freeze\" it is still on the upcoming-content list, and no snapshot has carried it so far. When one does, the update log will flag it first, with the version number and date."
+    },
+    {
+      "question": "How do you open the Sift portal?",
+      "answer": "The vanilla portal recipe is not confirmed yet, so any materials list you see today is a guess. The portal guide covers what the Dungeons II version established and adds the vanilla recipe the moment a snapshot confirms one."
+    },
+    {
+      "question": "When does the Sift come out?",
+      "answer": "Mojang has not given a date. The September 26, 2026 announcement named Java and Bedrock but no release window. The update log records any date Mojang announces, so checking it beats guessing."
+    },
+    {
+      "question": "What mobs live in the Sift?",
+      "answer": "Only one name is circulating: the Twisted Warden, and that comes from community pages about the Dungeons II version, not from Mojang. Nothing official confirms vanilla mobs yet. The mob list carries each confirmed entry with stats and drops as data lands."
+    }
+  ],
+  "hero": {
+    "src": "/images/slots/home-hero.png",
+    "alt": "Isometric block-art illustration of the Sift's tiled floor and portal frames",
+    "caption": "The Sift's portal pattern, drawn in blocks — an original illustration, not a game screenshot.",
+    "credit": "Illustration: Minecraft the Sift"
+  }
+}

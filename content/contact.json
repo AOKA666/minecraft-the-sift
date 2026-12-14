@@ -1,0 +1,43 @@
+{
+  "title": "Contact Minecraft the Sift",
+  "description": "Write to Minecraft the Sift: report a wrong result, a missing feature, or a correction to the mob, item or update data on this fan reference.",
+  "h1": "Contact Minecraft the Sift",
+  "heroText": "This site is an independent fan reference run by its owner, with no affiliation to Mojang Studios or Microsoft. Use the form below and your message goes straight to that inbox.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "",
+      "items": [
+        {
+          "title": "A correction",
+          "body": "Tell us which page and which row look wrong. Include the value you expected and, if you can, a link to a patch note or screenshot that shows it."
+        },
+        {
+          "title": "Missing data",
+          "body": "Point at any mob, item or update we have not documented yet — see the [mob list](/mobs/), the [item table](/items/) or the [updates changelog](/update/). A screenshot or wiki link in your message speeds the check up."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What helps us answer",
+      "body": "The page you were reading, the exact value you saw and the value you expected. For a correction, one link to the source that contradicts it is worth more than a paragraph."
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "We cannot fix your game, recover a Minecraft or Microsoft account, or speak for Mojang Studios — this is an unofficial reference and those requests belong with official support. We also cannot host or return anything you send other than your message itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Minecraft the Sift",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Minecraft the Sift"
+    }
+  }
+}

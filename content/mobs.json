@@ -1,0 +1,312 @@
+{
+  "title": "The Sift Mobs - Full List with Stats and Drops - Minecraft the Sift",
+  "description": "Every mob confirmed for The Sift, the Minecraft dimension announced at Minecraft Live 2026, with stats and drops as they are revealed. No mobs are named yet.",
+  "h1": "The Sift Mobs - Full List, Stats and Drops",
+  "heroText": "No mob has been confirmed for The Sift. The dimension was revealed at Minecraft Live in September 2026 without a mob lineup, so the table below tracks the record as it stands: the announcement itself, and each category of mob data - names, health, drops - that is still empty. The list fills in the day Mojang names its first Sift mob, and the [item guide](/items/) follows whatever those mobs drop.",
+  "ctas": [
+    {
+      "label": "See how players will get there",
+      "href": "/portal/",
+      "primary": true
+    },
+    {
+      "label": "Track what changes",
+      "href": "/update/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What mobs live in The Sift?",
+      "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors."
+    },
+    {
+      "id": "mob-table",
+      "title": "Confirmed Sift mob data",
+      "body": "Each row is one record from the Minecraft Wiki entry for The Sift, checked on December 14, 2026. Rows marked unconfirmed are gaps Mojang has not filled, not leaks or guesses.",
+      "table": {
+        "caption": "The Sift mob record as of December 14, 2026",
+        "columns": [
+          "Record",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Announcement",
+              "Revealed at Minecraft Live, September 26, 2026",
+              "Minecraft Wiki, The Sift"
+            ],
+            "status": "working",
+            "recordKey": "sift-announcement",
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+          },
+          {
+            "cells": [
+              "Mob list",
+              "No mobs named yet at announcement",
+              "Minecraft Wiki, The Sift"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "sift-mob-list",
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+          },
+          {
+            "cells": [
+              "Release date",
+              "At some point, no date given",
+              "Minecraft Wiki, The Sift"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "sift-release-date",
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Sift mob questions",
+      "body": "The questions players ask about a mob list for a dimension that has none yet.",
+      "items": [
+        {
+          "title": "Has Mojang confirmed any Sift mobs?",
+          "body": "No. The September 2026 announcement named the dimension but no creatures, biomes or blocks. When the first mob is confirmed, it appears in the table above with its source and the date it was checked."
+        },
+        {
+          "title": "Where will mob stats and drops be listed?",
+          "body": "On this page. The table is built to carry health, damage and drops per mob as Mojang or the Minecraft Wiki publishes them, and the [item guide](/items/) links each drop to how it is used."
+        },
+        {
+          "title": "Are leaked or datamined mobs on this list?",
+          "body": "No. Only announcements Mojang has made or records the Minecraft Wiki confirms are listed. Rumors and datamines stay off the table until they are official, so every row here is safe to plan around."
+        },
+        {
+          "title": "Is this page official?",
+          "body": "No. Minecraft the Sift is an independent fan reference run by its owner and is not affiliated with Mojang or Microsoft. Every row links to the source it came from, so you can verify each fact yourself."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources and status",
+      "body": "Mob and release records come from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026. The site is an unofficial fan reference and is not affiliated with Mojang or Microsoft. For the route into the dimension, see the [portal guide](/portal/)."
+    },
+    {
+      "id": "sift-mobs-directory",
+      "title": "Mobs",
+      "body": "",
+      "table": {
+        "columns": [
+          "Name",
+          "behavior",
+          "classification",
+          "location",
+          "role"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Blub",
+              "passive",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_blub",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Echo Golem",
+              "passive",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_echo-golem",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Singer",
+              "passive",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_singer",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Evoker",
+              "hostile",
+              "Illager",
+              "The Sift",
+              "mini-boss"
+            ],
+            "recordKey": "rec_evoker",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Royal Guard",
+              "hostile",
+              "Illager",
+              "The Sift",
+              ""
+            ],
+            "recordKey": "rec_royal-guard",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Dartback",
+              "hostile",
+              "Sifter",
+              "The Sift",
+              "mini-boss"
+            ],
+            "recordKey": "rec_dartback",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Harmonizer",
+              "hostile",
+              "Sifter",
+              "The Sift",
+              "mini-boss"
+            ],
+            "recordKey": "rec_harmonizer",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Monarch",
+              "hostile",
+              "Sculker",
+              "The Sift",
+              "boss"
+            ],
+            "recordKey": "rec_monarch",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Humbler Burrower",
+              "hostile",
+              "Humbler",
+              "The Sift",
+              "mini-boss"
+            ],
+            "recordKey": "rec_humbler-burrower",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Humbler Imago",
+              "hostile",
+              "Humbler",
+              "The Sift",
+              "boss"
+            ],
+            "recordKey": "rec_humbler-imago",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "Sculk Monstrosity",
+              "hostile",
+              "Others",
+              "The Sift",
+              "boss"
+            ],
+            "recordKey": "rec_sculk-monstrosity",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          },
+          {
+            "cells": [
+              "History",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_history",
+            "evidenceRefs": [
+              "ev_011"
+            ],
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
+            "observedAt": "2026-12-14T08:12:51.917Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14T08:12:51.917Z"
+      }
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Sift Mobs - Full List, Stats and Drops",
+    "author": {
+      "@type": "Organization",
+      "name": "Minecraft the Sift"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Minecraft the Sift"
+    }
+  }
+}

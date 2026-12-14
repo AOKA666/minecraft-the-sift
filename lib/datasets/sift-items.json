@@ -1,0 +1,48 @@
+{
+ "collection": "sift-items",
+ "observedAt": "2026-12-14T08:13:16.781Z",
+ "recordCount": 3,
+ "records": [
+  {
+   "name": "The Sift (Minecraft Dungeons II)",
+   "fields": {
+    "type": "dimension",
+    "game": "Minecraft Dungeons II",
+    "access": "ancient city portal or dimensional rifts created by the Grand Illusioner's staff",
+    "native-mobs": "blubs, echo golems, and singers",
+    "tides": "Thrive, Flow, and Endure",
+    "first-location": "Singer's Meadow",
+    "first-core-quest": "Lost Harmonies",
+    "story": "An Illager group including the Prime Enchanter, the Grand Illusioner, and the Supreme Evoker formed the Illager High Council and began harvesting the dimension's soul power and soul blocks to build an army of soul-corrupted beasts",
+    "setting": "deep beneath the surface near the Deep Dark and ancient cities",
+    "antagonists": "Illager High Council",
+    "later-vanilla-appearance": "added as the fourth dimension in the vanilla game within 2027"
+   },
+   "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+  },
+  {
+   "name": "The Sift",
+   "fields": {
+    "type": "upcoming dimension",
+    "appearance": "sky-like",
+    "contains": "islands, pink vegetation blocks, a new blub mob, and exclusive structures and biomes",
+    "revealed-at": "Minecraft Live - September 2026",
+    "announcement-date": "September 26, 2026",
+    "release": "will be added to Java and Bedrock Editions at some point within 2027",
+    "dimension-number": "fourth dimension, joining the Overworld, The Nether, and The End",
+    "notable": "first dimension to be added in the vanilla game after 14 years",
+    "first-appearance": "Minecraft Dungeons II",
+    "status": "planned, has not appeared in any development versions yet"
+   },
+   "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+  },
+  {
+   "name": "History",
+   "fields": {
+    "september-26-2026": "September 26, 2026",
+    "the-sift-was-announced-at-minecraft-live-september-2026": "It will be added to Java and Bedrock Editions at some point within 2027."
+   },
+   "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+  }
+ ]
+}
