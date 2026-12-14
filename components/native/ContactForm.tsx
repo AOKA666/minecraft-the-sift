@@ -74,7 +74,7 @@ export default function ContactForm({ labels }: { labels: ContactLabels }) {
       id="write"
       data-capability="contact"
       data-operation="send"
-      data-state={state === "idle" ? "ready" : state}
+      data-state={state === "done" ? "success" : state === "idle" ? "ready" : state}
     >
       <h2 className="result-title">{labels.title}</h2>
       <form className="tool-form" data-shipsite-contact onSubmit={onSubmit} noValidate>
@@ -120,10 +120,10 @@ export default function ContactForm({ labels }: { labels: ContactLabels }) {
           />
         </div>
         <div className="tool-submit-row">
-          <button className="btn btn-primary" type="submit" aria-busy={state === "working" || undefined}>
+          <button className="btn btn-primary" type="submit" data-jtbd-action="send" aria-busy={state === "working" || undefined}>
             {state === "working" ? labels.working : labels.submit}
           </button>
-          <p className="contact-status" data-shipsite-status role="status" aria-live="polite" data-state={state}>
+          <p className="contact-status" data-shipsite-status data-tool-output role="status" aria-live="polite" data-state={state === "done" ? "success" : state === "idle" ? "ready" : state}>
             {note}
           </p>
         </div>

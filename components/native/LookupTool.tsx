@@ -214,7 +214,7 @@ export default function LookupTool({ id, variant, dataset, labels, locale, capti
             </select>
           </div>
         </div>
-        <button className="btn btn-primary" type="submit">
+        <button className="btn btn-primary" type="submit" data-jtbd-action="search">
           {phase === "working" ? labels.working : labels.button}
         </button>
         {error ? (
@@ -223,7 +223,7 @@ export default function LookupTool({ id, variant, dataset, labels, locale, capti
           </p>
         ) : null}
       </form>
-      <div className="tool-result">
+      <div className="tool-result" data-tool-output data-state={phase === "idle" ? "success" : phase}>
         <div className="result-head">
           <h3 className="result-title">{labels.resultHeading}</h3>
           <p className="tool-meta" aria-live="polite">
