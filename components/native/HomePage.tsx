@@ -72,7 +72,6 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         <div className="page-hero-shell">
           <div className="page-hero">
             <h1 className="page-h1">{content.h1}</h1>
-            <p className="display-line">{config.brandName}</p>
             <LookupTool
               id={tableSection.id}
               variant="overview"
@@ -103,16 +102,6 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                   </div>
                 }
               >
-                {content.hero ? (
-                  <figure className="site-figure">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={content.hero.src} alt={content.hero.alt} loading="lazy" />
-                    <figcaption>
-                      {content.hero.caption}
-                      {content.hero.credit ? <span className="figure-credit">{content.hero.credit}</span> : null}
-                    </figcaption>
-                  </figure>
-                ) : null}
                 {renderList(section.items)}
                 {content.ctas?.length ? (
                   <div className="cta-row">

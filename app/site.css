@@ -168,6 +168,8 @@ html {
 }
 .sieve-svg {
   width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
   height: auto;
   display: block;
   border-radius: 16px;
