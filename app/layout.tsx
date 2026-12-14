@@ -5,6 +5,7 @@
 // the site's recipe sheet. app/frame.css (the platform's layout kit: the page's
 // lines, spacing and type scale) comes first, so the site's own sheet wins on
 // every look.
+import Analytics from "@/components/Analytics";
 import "./frame.css";
 import "./globals.css";
 
@@ -14,5 +15,10 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <Analytics />
+      {children}
+    </>
+  );
 }
