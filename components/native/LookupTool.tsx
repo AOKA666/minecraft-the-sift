@@ -53,18 +53,19 @@ export function statusWord(status: string | undefined, labels: LookupLabels): st
 export { formatDate };
 
 /** The lookup result table, shared by the tool and the page's own full table. */
-export function LookupTable({ columns, rows, labels, locale, caption }: {
+export function LookupTable({ columns, rows, labels, locale, caption, captionHidden }: {
   columns: string[];
   rows: LookupRow[];
   labels: LookupLabels;
   locale: string;
   caption?: string;
+  captionHidden?: boolean;
 }) {
   const statusHeader = (columns[2] ?? "").trim() || labels.statusLabel;
   return (
     <div className="table-wrap">
       <table className="data-table">
-        {caption ? <caption className="table-caption">{caption}</caption> : null}
+        {caption ? <caption className={captionHidden ? "table-caption sr-only" : "table-caption"}>{caption}</caption> : null}
         <thead>
           <tr>
             <th scope="col">{columns[0] ?? ""}</th>
@@ -112,13 +113,14 @@ export function LookupTable({ columns, rows, labels, locale, caption }: {
 /** The Sift's lookup tool: one search field, one status filter, one table.
  * Idle lists every record; typing filters instantly in the browser; the
  * button and Enter re-run the search with a visible working state. */
-export default function LookupTool({ id, variant, dataset, labels, locale, caption }: {
+export default function LookupTool({ id, variant, dataset, labels, locale, caption, captionHidden }: {
   id: string;
   variant: LookupVariant;
   dataset: LookupDataset;
   labels: LookupLabels;
   locale: string;
   caption?: string;
+  captionHidden?: boolean;
 }) {
   const runner = capabilityRunners[`lookup-${variant}`];
   const [query, setQuery] = useState("");
@@ -243,7 +245,7 @@ export default function LookupTool({ id, variant, dataset, labels, locale, capti
             <p className="muted">{labels.emptyDetail}</p>
           </div>
         ) : (
-          <LookupTable columns={result.table?.columns ?? dataset.columns} rows={rows} labels={labels} locale={locale} caption={caption} />
+          <LookupTable columns={result.table?.columns ?? dataset.columns} rows={rows} labels={labels} locale={locale} caption={caption} captionHidden={captionHidden} />
         )}
       </div>
       <p className="tool-privacy muted">{labels.privacy}</p>

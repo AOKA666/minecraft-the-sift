@@ -79,6 +79,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               labels={labels}
               locale={locale}
               caption={tableSection?.table?.caption}
+              captionHidden
             />
             {content.heroText ? <p className="hero-intro">{inline(content.heroText)}</p> : null}
           </div>
