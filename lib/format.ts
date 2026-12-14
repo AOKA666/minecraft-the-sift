@@ -1,8 +1,10 @@
 /** Date formatting shared by server pages and client tools (no "use client" here). */
 
-/** "2026-12-14" → "14 Dec 2026" in the site's locale; passes the string through when unparsable. */
+/** "2026-12-14" → "14 Dec 2026" in the site's locale; a full ISO timestamp
+ * ("2026-12-14T08:12:51.917Z") formats to its own date; passes through when unparsable. */
 export function formatDate(iso: string, locale: string): string {
-  const parsed = new Date(`${iso}T00:00:00`);
+  const dayOnly = /^\d{4}-\d{2}-\d{2}$/.test(iso.trim());
+  const parsed = dayOnly ? new Date(`${iso}T00:00:00`) : new Date(iso);
   if (Number.isNaN(parsed.getTime())) return iso;
   return new Intl.DateTimeFormat(locale || "en", { day: "numeric", month: "short", year: "numeric" }).format(parsed);
 }

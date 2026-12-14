@@ -156,11 +156,93 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// ---- The site's own API -------------------------------------------------
+// The Worker keeps two first-party endpoints: the contact form's store
+// (POST /api/_site/contact, D1) and the page-event log the layout kit posts
+// to (POST /api/_site/events, D1). A visitor who opens either address in a
+// browser gets the site's own pages, never raw JSON, so every GET on /api/*
+// falls through to the asset layer (the built 404 page).
+
+const REFUSED_EVENT_NAMES = new Set(["checkout_started", "purchase", "refund", "checkout_completed"]);
+
+function apiJson(data, status) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+  });
+}
+
+async function readJsonObject(request) {
+  try {
+    const parsed = await request.json();
+    return parsed && typeof parsed === "object" ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+async function handleContactPost(request, env) {
+  if (!env.DB) return apiJson({ error: "not_configured", detail: "The message store is not connected yet." }, 503);
+  const body = await readJsonObject(request);
+  const name = typeof body?.name === "string" ? body.name.trim() : "";
+  const email = typeof body?.email === "string" ? body.email.trim() : "";
+  const message = typeof body?.message === "string" ? body.message.trim() : "";
+  if (!name || name.length > 100) {
+    return apiJson({ error: "invalid_input", detail: "name is required (100 characters max)." }, 400);
+  }
+  if (!email || email.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return apiJson({ error: "invalid_input", detail: "email is required and must look like an address (200 characters max)." }, 400);
+  }
+  if (!message || message.length > 5000) {
+    return apiJson({ error: "invalid_input", detail: "message is required (5000 characters max)." }, 400);
+  }
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  const recent = await env.DB.prepare(
+    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip = ? AND created_at > datetime('now', '-1 hour')"
+  ).bind(ip).first();
+  if ((recent?.n ?? 0) >= 5) {
+    return apiJson({ error: "rate_limited", detail: "Too many messages from this visitor just now. Try again a little later." }, 429);
+  }
+  await env.DB.prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip) VALUES (?, ?, ?, ?)")
+    .bind(name, email, message, ip)
+    .run();
+  return apiJson({ ok: true }, 200);
+}
+
+async function handleEventsPost(request, env) {
+  if (!env.DB) return apiJson({ ok: true }, 200);
+  const body = await readJsonObject(request);
+  const name = typeof body?.name === "string" ? body.name : "";
+  if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) {
+    return apiJson({ error: "invalid_input", detail: "event name is invalid." }, 400);
+  }
+  if (REFUSED_EVENT_NAMES.has(name)) {
+    return apiJson({ error: "invalid_input", detail: "this event name is recorded by the Worker only." }, 400);
+  }
+  const path = typeof body?.path === "string" && body.path ? body.path.slice(0, 300) : "/";
+  const props = body?.props && typeof body.props === "object" ? JSON.stringify(body.props).slice(0, 2000) : null;
+  const sid = typeof body?.sid === "string" ? body.sid.slice(0, 64) : "";
+  await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, sid) VALUES (?, ?, ?, ?)")
+    .bind(name, path, props, sid)
+    .run();
+  return apiJson({ ok: true }, 200);
+}
+
+async function handleApi(request, env, pathname) {
+  if (request.method === "POST" && pathname === "/api/_site/contact") return handleContactPost(request, env);
+  if (request.method === "POST" && pathname === "/api/_site/events") return handleEventsPost(request, env);
+  if (request.method === "GET" || request.method === "HEAD") return env.ASSETS.fetch(request);
+  return apiJson({ error: "method_not_allowed", detail: "This endpoint answers POST; browsers get the site's pages." }, 405);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    const pathname = new URL(request.url).pathname;
+    const response = pathname.startsWith("/api/")
+      ? await handleApi(request, env, pathname)
+      : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

@@ -7,7 +7,7 @@ import { formatDate } from "@/lib/format";
 import siftMobs from "@/lib/datasets/sift-mobs";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import { LookupTool, type LookupDataset, type LookupLabels, type LookupRow } from "./LookupTool";
+import LookupTool, { type LookupDataset, type LookupLabels, type LookupRow } from "./LookupTool";
 import { contentWords, renderContentSection } from "./ContentSections";
 import type { NativeRouteProps } from "./registry";
 
@@ -25,11 +25,11 @@ function buildDataset(): LookupDataset {
         .map((key) => record.fields[key])
         .filter((value): value is string => Boolean(value));
       const detail = preferred.length
-        ? preferred.join(" · ")
+        ? preferred.join(", ")
         : Object.values(record.fields)
             .filter((value): value is string => Boolean(value))
             .slice(0, 2)
-            .join(" · ");
+            .join(", ");
       return {
         cells: [record.name, detail],
         status: "working",

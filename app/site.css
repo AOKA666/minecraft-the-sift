@@ -164,7 +164,7 @@ html {
   display: block;
   margin-top: 2px;
   font-size: 0.85rem;
-  color: var(--muted-dark);
+  color: var(--text-muted);
 }
 .sieve-svg {
   width: 100%;
@@ -425,4 +425,68 @@ html {
   .changelog li {
     grid-template-columns: 1fr;
   }
+}
+
+/* ── Band ground: every light-ink rule re-inked dark on the light band.
+   The sections carry the kit's ss-band class; these mirror the .band rules
+   for it, plus the pieces the recipe inks light explicitly. */
+.band h1, .ss-band h1,
+.band h2, .ss-band h2,
+.band h3, .ss-band h3,
+.band .prose, .ss-band .prose,
+.band .fact-list strong, .ss-band .fact-list strong {
+  color: var(--text-dark);
+}
+.band .prose a, .ss-band .prose a {
+  color: #0b6b5d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.band .fact-list span, .ss-band .fact-list span,
+.band .site-figure figcaption, .ss-band .site-figure figcaption,
+.band .table-note, .ss-band .table-note,
+.band .source-list, .ss-band .source-list,
+.band .source-list span, .ss-band .source-list span {
+  color: var(--muted-dark);
+}
+.band .figure-credit, .ss-band .figure-credit {
+  color: var(--muted-dark);
+}
+
+/* The portal photograph holds a fixed band: wide, cropped, never taller than
+   the sections it sits between. */
+.site-figure img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 460px;
+  object-fit: cover;
+}
+
+/* ── FAQ: surfaces instead of hairlines. */
+.ss-faq {
+  border-block-start: 0;
+  gap: 10px;
+}
+:where(.ss-faq-item, main details:not([class], .ss-tool details)) {
+  border-block-end: 0;
+  background: var(--surface);
+  border-radius: 10px;
+  padding-inline: 18px;
+}
+.ss-faq-item > summary {
+  padding-inline: 0;
+}
+
+/* ── Reading lines stay at a comfortable measure everywhere in main. */
+main p {
+  max-width: 80ch;
+}
+
+/* ── Links inside muted text need their underline. */
+.source-list a,
+.muted a,
+.change-meta a {
+  color: var(--secondary-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

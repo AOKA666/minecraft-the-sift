@@ -223,7 +223,7 @@
       "description": "The terms that apply when you use Minecraft the Sift: what the site is, what you may not do with it, and what happens when a rule is broken.",
       "index": false,
       "canonical": "/terms/",
-      "navLabel": "Terms of Service",
+      "navLabel": "Terms of Use",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -247,11 +247,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Notice — Minecraft the Sift",
-      "description": "Which cookies Minecraft the Sift sets, what each one does, and how long it stays in your browser. No advertising or cross-site tracking cookies.",
+      "title": "Cookie Policy — Minecraft the Sift",
+      "description": "Cookie Policy for Minecraft the Sift: data practices, commitments, and how to reach the operator.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Notice — Minecraft the Sift",
+      "navLabel": "Cookie Policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -1847,11 +1847,11 @@
           "href": "/privacy/"
         },
         {
-          "label": "Terms of Service",
+          "label": "Terms of Use",
           "href": "/terms/"
         },
         {
-          "label": "Cookie Notice",
+          "label": "Cookie Policy",
           "href": "/cookies/"
         }
       ]

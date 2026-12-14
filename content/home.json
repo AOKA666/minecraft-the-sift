@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What is the Sift?",
-      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Minecraft on September 26, 2026, at Minecraft Live. Mojang confirmed both Java and Bedrock Editions will get it, with no release date attached yet, so this page holds the facts that are pinned down and flags the rest as unconfirmed.",
+      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Minecraft on September 26, 2026, at Minecraft Live. Mojang confirmed both Java and Bedrock Editions will get it, with no release date attached yet, so this page holds the facts that are pinned down and flags the rest as community-only.",
       "items": [
         {
           "title": "Portal guide",
@@ -27,7 +27,7 @@
         },
         {
           "title": "Mob list",
-          "body": "The [Sift mobs](/mobs/) page tracks every confirmed mob with its stats and drops, and marks anything only community pages mention as unconfirmed."
+          "body": "The [Sift mobs](/mobs/) page tracks every confirmed mob with its stats and drops, and keeps anything only community pages mention in community-only rows."
         },
         {
           "title": "Items",
@@ -50,7 +50,7 @@
       "items": [
         {
           "title": "How to read the statuses",
-          "body": "A working row is confirmed by an official or mainstream source at the linked address. An unconfirmed row rests on a community page alone; treat it as a lead, not a fact."
+          "body": "A confirmed row is backed by an official or mainstream source at the linked address. A community-only row rests on a community page alone; treat it as a lead, not a fact."
         },
         {
           "title": "Why rows change",
@@ -148,7 +148,7 @@
       "items": [
         {
           "title": "Honeycomb Fields",
-          "body": "The one Sift location name on the community wiki, from the Dungeons II version. Its stats and layout are [unconfirmed on that page](https://minecraft.fandom.com/wiki/Honeycomb_Fields), so no spawn data is claimed here."
+          "body": "The one Sift location name on the community wiki, from the Dungeons II version. [The wiki page names the place but does not yet document its stats or layout](https://minecraft.fandom.com/wiki/Honeycomb_Fields), so no spawn data is claimed here."
         },
         {
           "title": "What happens at release",

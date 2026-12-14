@@ -1,9 +1,9 @@
 import { Faq, inline, Points, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageContent } from "@/lib/content";
+import { formatDate } from "@/lib/format";
 import { uiStringsFor } from "@/lib/ui-strings";
 import LookupTool, {
-  formatDate,
   LookupTable,
   type LookupDataset,
   type LookupLabels,
@@ -31,7 +31,7 @@ function buildDataset(section: SectionView | undefined): LookupDataset {
 export default function HomePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
-  const tableSection = content.sections.find((section) => section.id === "overview-tables");
+  const tableSection = content.sections.find((section) => section.id === "overview-tables")!;
   const dataset = buildDataset(tableSection);
   const labels: LookupLabels = {
     searchLabel: t.toolSearchLabel,
@@ -73,13 +73,20 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           <div className="page-hero">
             <h1 className="page-h1">{content.h1}</h1>
             <p className="display-line">{config.brandName}</p>
-            <LookupTool id="tool" variant="overview" dataset={dataset} labels={labels} locale={locale} />
-            {content.heroText ? <p className="hero-intro">{content.heroText}</p> : null}
+            <LookupTool
+              id={tableSection.id}
+              variant="overview"
+              dataset={dataset}
+              labels={labels}
+              locale={locale}
+              caption={tableSection?.table?.caption}
+            />
+            {content.heroText ? <p className="hero-intro">{inline(content.heroText)}</p> : null}
           </div>
         </div>
 
         {content.sections.map((section, index) => {
-          const lead = section.body ? <div className="prose">{inline(section.body)}</div> : undefined;
+          const lead = section.body ?? undefined;
 
           if (section.id === "answer") {
             return (
@@ -129,13 +136,6 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 {section.items?.length ? (
                   <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
                 ) : null}
-                <LookupTable
-                  columns={dataset.columns}
-                  rows={dataset.rows}
-                  labels={labels}
-                  locale={locale}
-                  caption={section.table?.caption}
-                />
                 {!bodyHasDate && dataset.lastCheckedAt ? (
                   <p className="table-note">
                     {t.toolLastChecked}{" "}
@@ -199,7 +199,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         })}
 
         <div className="closing-row">
-          <a className="text-action" href="#tool">
+          <a className="text-action" href={`#${tableSection.id}`}>
             {t.closingCheckAgain}
           </a>
         </div>

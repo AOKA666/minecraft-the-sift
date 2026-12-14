@@ -8,6 +8,8 @@ import type { FormEvent } from "react";
 
 export type ContactLabels = {
   title: string;
+  name: string;
+  namePlaceholder: string;
   email: string;
   emailPlaceholder: string;
   message: string;
@@ -18,9 +20,10 @@ export type ContactLabels = {
   fail: string;
   needEmail: string;
   needMessage: string;
+  needName: string;
 };
 
-export default function ContactForm({ labels, path }: { labels: ContactLabels; path: string }) {
+export default function ContactForm({ labels }: { labels: ContactLabels }) {
   const [state, setState] = useState<"idle" | "working" | "done" | "error">("idle");
   const [note, setNote] = useState("");
 
@@ -28,8 +31,14 @@ export default function ContactForm({ labels, path }: { labels: ContactLabels; p
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
+    const name = String(data.get("name") ?? "").trim();
     const email = String(data.get("email") ?? "").trim();
     const message = String(data.get("message") ?? "").trim();
+    if (!name) {
+      setState("error");
+      setNote(labels.needName);
+      return;
+    }
     if (!email) {
       setState("error");
       setNote(labels.needEmail);
@@ -46,7 +55,7 @@ export default function ContactForm({ labels, path }: { labels: ContactLabels; p
       const response = await fetch("/api/_site/contact", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email, message, path }),
+        body: JSON.stringify({ name, email, message }),
         keepalive: true,
       });
       if (!response.ok) throw new Error(`status_${response.status}`);
@@ -69,6 +78,20 @@ export default function ContactForm({ labels, path }: { labels: ContactLabels; p
     >
       <h2 className="result-title">{labels.title}</h2>
       <form className="tool-form" data-shipsite-contact onSubmit={onSubmit} noValidate>
+        <div className="tool-row">
+          <label className="tool-label" htmlFor="contact-name">
+            {labels.name}
+          </label>
+          <input
+            className="lookup-input"
+            id="contact-name"
+            name="name"
+            type="text"
+            autoComplete="name"
+            placeholder={labels.namePlaceholder}
+            required
+          />
+        </div>
         <div className="tool-row">
           <label className="tool-label" htmlFor="contact-email">
             {labels.email}

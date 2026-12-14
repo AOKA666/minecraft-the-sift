@@ -29,12 +29,16 @@ export function contentWords(t: UiStrings): ContentWords {
 }
 
 function rowsOf(table: PageTable): ContentTableRow[] {
-  return table.rows.map((row) => ({
-    cells: row.cells,
-    status: row.status,
-    observedAt: row.observedAt,
-    sourceUrl: row.sourceUrl,
-  }));
+  // A directory row whose cells are all empty past the name (the wiki's
+  // "History" heading) is not data; rendering it draws a blank row.
+  return table.rows
+    .filter((row) => row.cells.slice(1).some((cell) => (cell ?? "").trim() !== ""))
+    .map((row) => ({
+      cells: row.cells,
+      status: row.status,
+      observedAt: row.observedAt,
+      sourceUrl: row.sourceUrl,
+    }));
 }
 
 function columnMentions(columns: string[], pattern: RegExp): boolean {
@@ -84,7 +88,7 @@ function Changelog({ table, words, locale }: { table: PageTable; words: ContentW
       {table.rows.map((row, index) => {
         const when = isoDay(row.cells[0]) ?? isoDay(row.observedAt);
         const what = row.cells[1] ?? "";
-        const meta = row.cells.slice(2).filter(Boolean).join(" · ");
+        const meta = row.cells.slice(2).filter(Boolean).join(", ");
         return (
           <li key={row.recordKey ?? index}>
             <time dateTime={when}>{when ? formatDate(when, locale) : "—"}</time>
@@ -144,10 +148,11 @@ export function renderContentSection(
     ctas?: PageCta[];
     stamp?: string;
     index: number;
+    hideTable?: boolean;
   },
 ) {
-  const { content, words, locale, image, ctas, stamp } = opts;
-  const lead = section.body ? <div className="prose">{inline(section.body)}</div> : undefined;
+  const { content, words, locale, image, ctas, stamp, hideTable } = opts;
+  const lead = section.body ?? undefined;
   const table = section.table;
 
   if (table) {
@@ -163,16 +168,18 @@ export function renderContentSection(
     const rows = rowsOf(table);
     return (
       <Section key={section.id} id={section.id} title={section.title} lead={lead}>
-        <ContentTable
-          caption={table.caption}
-          columns={table.columns}
-          rows={rows}
-          words={words}
-          locale={locale}
-          showStatus={!columnMentions(table.columns, /status/i) && rows.some((row) => Boolean(row.status))}
-          showChecked={!columnMentions(table.columns, /checked|date/i) && rows.some((row) => Boolean(row.observedAt))}
-          showSource={!columnMentions(table.columns, /source/i) && rows.some((row) => Boolean(row.sourceUrl))}
-        />
+        {!hideTable ? (
+          <ContentTable
+            caption={table.caption}
+            columns={table.columns}
+            rows={rows}
+            words={words}
+            locale={locale}
+            showStatus={!columnMentions(table.columns, /status/i) && rows.some((row) => Boolean(row.status))}
+            showChecked={!columnMentions(table.columns, /checked|date/i) && rows.some((row) => Boolean(row.observedAt))}
+            showSource={!columnMentions(table.columns, /source/i) && rows.some((row) => Boolean(row.sourceUrl))}
+          />
+        ) : null}
         {note}
       </Section>
     );

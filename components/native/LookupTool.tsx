@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 import { capabilityRunners } from "@/lib/capabilities";
 import type { CapabilityResult, CapabilityValue, Dataset, DatasetRow } from "@/lib/capability-runtime";
+import { formatDate } from "@/lib/format";
 import { formatMessage } from "@/lib/ui-strings";
 
 export type LookupVariant = "overview" | "mobs" | "items";
@@ -47,11 +48,9 @@ export function statusWord(status: string | undefined, labels: LookupLabels): st
   return "—";
 }
 
-export function formatDate(iso: string, locale: string): string {
-  const parsed = new Date(`${iso}T00:00:00`);
-  if (Number.isNaN(parsed.getTime())) return iso;
-  return new Intl.DateTimeFormat(locale || "en", { day: "numeric", month: "short", year: "numeric" }).format(parsed);
-}
+/** Dates format through the shared lib/format helper, so the tool's table and
+ * the page's own tables always agree. */
+export { formatDate };
 
 /** The lookup result table, shared by the tool and the page's own full table. */
 export function LookupTable({ columns, rows, labels, locale, caption }: {
@@ -79,7 +78,7 @@ export function LookupTable({ columns, rows, labels, locale, caption }: {
             <tr key={index}>
               <td className="cell-main" data-label={columns[0] ?? ""}>
                 <span className="cell-name">{row.cells[0]}</span>
-                {row.cells[1] ? <span className="cell-detail">{row.cells[1]}</span> : null}
+                {row.cells[1] ? <span className="cell-detail">{" "}{row.cells[1]}</span> : null}
               </td>
               <td data-label={statusHeader}>
                 <span className="status-chip" data-status={row.status ?? "unconfirmed"}>
@@ -113,12 +112,13 @@ export function LookupTable({ columns, rows, labels, locale, caption }: {
 /** The Sift's lookup tool: one search field, one status filter, one table.
  * Idle lists every record; typing filters instantly in the browser; the
  * button and Enter re-run the search with a visible working state. */
-export default function LookupTool({ id, variant, dataset, labels, locale }: {
+export default function LookupTool({ id, variant, dataset, labels, locale, caption }: {
   id: string;
   variant: LookupVariant;
   dataset: LookupDataset;
   labels: LookupLabels;
   locale: string;
+  caption?: string;
 }) {
   const runner = capabilityRunners[`lookup-${variant}`];
   const [query, setQuery] = useState("");
@@ -243,7 +243,7 @@ export default function LookupTool({ id, variant, dataset, labels, locale }: {
             <p className="muted">{labels.emptyDetail}</p>
           </div>
         ) : (
-          <LookupTable columns={result.table?.columns ?? dataset.columns} rows={rows} labels={labels} locale={locale} />
+          <LookupTable columns={result.table?.columns ?? dataset.columns} rows={rows} labels={labels} locale={locale} caption={caption} />
         )}
       </div>
       <p className="tool-privacy muted">{labels.privacy}</p>

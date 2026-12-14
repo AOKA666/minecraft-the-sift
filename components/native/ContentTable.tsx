@@ -26,6 +26,17 @@ export function statusWordFor(status: string | undefined, words: ContentWords): 
   return words.unconfirmed;
 }
 
+/** Directory tables come straight from the dataset, whose columns are raw
+ * record keys ("behavior", "native-mobs"); headers read as prose instead. */
+export function prettyColumn(column: string): string {
+  const text = column.trim();
+  if (!text) return text;
+  return text
+    .split(/[\s-]+/)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+}
+
 export default function ContentTable({
   caption,
   columns,
@@ -53,7 +64,7 @@ export default function ContentTable({
           <tr>
             {columns.map((column, index) => (
               <th key={index} scope="col">
-                {column}
+                {prettyColumn(column)}
               </th>
             ))}
             {showChecked ? <th scope="col">{words.checked}</th> : null}
@@ -65,8 +76,8 @@ export default function ContentTable({
           {rows.map((row, index) => (
             <tr key={index}>
               {row.cells.map((cell, cellIndex) => (
-                <td key={cellIndex} data-label={columns[cellIndex] ?? ""}>
-                  {inline(cell)}
+                <td key={cellIndex} data-label={prettyColumn(columns[cellIndex] ?? "")}>
+                  {(cell ?? "").trim() !== "" ? inline(cell) : "—"}
                 </td>
               ))}
               {showChecked ? (

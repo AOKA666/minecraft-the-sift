@@ -26,6 +26,8 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
         <ContactForm
           labels={{
             title: t.contactFormTitle,
+            name: t.contactNameLabel,
+            namePlaceholder: t.contactNamePlaceholder,
             email: t.contactEmailLabel,
             emailPlaceholder: t.contactEmailPlaceholder,
             message: t.contactMessageLabel,
@@ -36,8 +38,8 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
             fail: t.contactFail,
             needEmail: t.contactNeedEmail,
             needMessage: t.contactNeedMessage,
+            needName: t.contactNeedName,
           }}
-          path={route.path}
         />
         {content.sections.map((section, index) =>
           renderContentSection(section, { content, words, locale, index }),

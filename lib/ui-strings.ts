@@ -49,7 +49,7 @@ const primary = {
   toolPrivacy: "Runs entirely in your browser; nothing you type leaves your device.",
   toolSourceLink: "Source",
   toolStatusWorking: "Confirmed",
-  toolStatusUnconfirmed: "Unconfirmed",
+  toolStatusUnconfirmed: "Community-only",
   toolStatusExpired: "Expired",
   closingCheckAgain: "Check the Sift again",
   closingSearchSift: "Search the Sift lookup",
@@ -57,9 +57,10 @@ const primary = {
   closingFindItem: "Find another item",
   closingCheckChangelog: "Check the changelog again",
   closingPortalWait: "Check the mob list while you wait",
+  closingLegalContact: "Questions about this policy? Contact the team.",
   faqHeading: "Questions about the Sift",
   contactFormTitle: "Write to us",
-  sieveTitle: "The sieve: filled holes are confirmed facts, outlined holes are still unconfirmed",
+  sieveTitle: "The sieve: filled holes are confirmed facts, outlined holes are community reports",
   toolShowing: "Showing {shown} of {total}",
 
   // Contact form
@@ -73,6 +74,9 @@ const primary = {
   contactFail: "The message could not be stored. Please try again.",
   contactNeedEmail: "Enter an email address so we can reply.",
   contactNeedMessage: "Write your message first (at least 10 characters).",
+  contactNameLabel: "Your name",
+  contactNamePlaceholder: "Steve",
+  contactNeedName: "Add your name so we know who is writing.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;

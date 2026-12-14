@@ -24,7 +24,7 @@
     {
       "id": "item-table",
       "title": "Item table",
-      "body": "Rows marked unconfirmed name something the sources mention without documenting it — the item is real, the detail is not published. Nothing on this page is guesswork: an undocumented drop is labeled, not invented.",
+      "body": "Rows marked community-only name something the sources mention without documenting it — the item is real, the detail is not published. Nothing on this page is guesswork: an undocumented drop is labeled, not invented.",
       "table": {
         "caption": "Known and expected Sift items",
         "columns": [
@@ -69,7 +69,7 @@
               "Blub mob drops",
               "Vanilla The Sift",
               "The blub is confirmed but its drops are not documented yet",
-              "unconfirmed"
+              "community-only"
             ],
             "status": "unconfirmed",
             "recordKey": "sift-blub-drops",
@@ -81,7 +81,7 @@
               "Soul-corrupted beast drops",
               "Minecraft Dungeons II",
               "The beasts are confirmed but their mob drops are not documented yet",
-              "unconfirmed"
+              "community-only"
             ],
             "status": "unconfirmed",
             "recordKey": "sift-soul-corrupted-drops",
@@ -167,7 +167,7 @@
     },
     {
       "question": "What does the blub drop?",
-      "answer": "Nothing is documented. The blub was announced as The Sift's new mob at Minecraft Live in September 2026, and Mojang has not shown its drops, its behavior or its items. This page keeps the row marked unconfirmed until an official source fills it in."
+      "answer": "Nothing is documented. The blub was announced as The Sift's new mob at Minecraft Live in September 2026, and Mojang has not shown its drops, its behavior or its items. This page keeps the row marked community-only until an official source fills it in."
     },
     {
       "question": "How do I get soul blocks in Minecraft Dungeons II?",

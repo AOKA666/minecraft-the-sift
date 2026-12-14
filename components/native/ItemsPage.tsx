@@ -7,7 +7,7 @@ import { formatDate } from "@/lib/format";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { FaqSection, contentWords, renderContentSection } from "./ContentSections";
-import { LookupTool, type LookupDataset, type LookupLabels, type LookupRow } from "./LookupTool";
+import LookupTool, { type LookupDataset, type LookupLabels, type LookupRow } from "./LookupTool";
 import type { NativeRouteProps } from "./registry";
 
 function recordKey(name: string): string {
@@ -18,7 +18,7 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
   const words = contentWords(t);
-  const itemSection = content.sections.find((section) => section.id === "item-table");
+  const itemSection = content.sections.find((section) => section.id === "item-table")!;
   const table = itemSection?.table;
   const rows: LookupRow[] = (table?.rows ?? []).map((row, index) => ({
     cells: [row.cells[0] ?? `Row ${index + 1}`, row.cells[1] ?? ""],
@@ -59,7 +59,14 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
         <div className="page-hero-shell">
           <div className="page-hero">
             <h1 className="display-line">{content.h1}</h1>
-            <LookupTool id="tool" variant="items" dataset={dataset} labels={labels} locale={locale} />
+            <LookupTool
+              id={itemSection.id}
+              variant="items"
+              dataset={dataset}
+              labels={labels}
+              locale={locale}
+              caption={table?.caption}
+            />
             <p className="hero-intro">{inline(content.heroText)}</p>
           </div>
         </div>
@@ -75,7 +82,7 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
         )}
         {content.faq?.length ? <FaqSection id="faq" title={t.faqHeading} items={content.faq} /> : null}
         <div className="closing-row">
-          <a className="text-action" href="#tool">
+          <a className="text-action" href={`#${itemSection.id}`}>
             {t.closingFindItem}
           </a>
         </div>

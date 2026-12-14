@@ -23,7 +23,7 @@ export function SiteHeader({ config, route }: { config: SiteConfig; route: Route
       <div className="wrap header-bar">
         <a className="brand" href="/" aria-label={config.brandName}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={config.brandLogo} alt="" width={30} height={30} />
+          <img src={config.brandLogo ?? undefined} alt="" width={30} height={30} />
           <span>{config.brandName}</span>
         </a>
         <nav className="header-nav" aria-label={t.navSectionsLabel}>
@@ -36,7 +36,7 @@ export function SiteHeader({ config, route }: { config: SiteConfig; route: Route
             <details key={group.label} className="nav-drop">
               <summary>{group.label}</summary>
               <div className="nav-drop-menu">
-                {group.links.map((link) => (
+                {group.items.map((link) => (
                   <a key={link.href} href={link.href}>
                     {link.label}
                   </a>
@@ -69,7 +69,7 @@ export function SiteHeader({ config, route }: { config: SiteConfig; route: Route
           {groups.map((group) => (
             <div key={group.label} className="drawer-group">
               <p className="drawer-head">{group.label}</p>
-              {group.links.map((link) => (
+              {group.items.map((link) => (
                 <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
                   {link.label}
                 </a>
@@ -93,14 +93,14 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
           <div className="footer-brand">
             <a className="brand" href="/" aria-label={config.brandName}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={config.brandLogo} alt="" width={30} height={30} />
+              <img src={config.brandLogo ?? undefined} alt="" width={30} height={30} />
               <span>{config.brandName}</span>
             </a>
             <p className="footer-note">{config.footerNote}</p>
           </div>
           {groups.map((group) => (
-            <nav key={group.label} className="footer-col" aria-label={group.label}>
-              <h2>{group.label}</h2>
+            <nav key={group.title} className="footer-col" aria-label={group.title}>
+              <h2>{group.title}</h2>
               {group.links.map((link) => (
                 <a key={link.href} href={link.href}>
                   {link.label}
@@ -111,9 +111,6 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         </div>
         <p className="footer-smallprint">
           <span>{formatMessage(t.footerLegal, { year })}</span>
-          <span>
-            <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/cookies/">Cookies</a>
-          </span>
         </p>
       </div>
     </footer>
