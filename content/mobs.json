@@ -24,9 +24,9 @@
     {
       "id": "mob-table",
       "title": "Confirmed Sift mob data",
-      "body": "Each row is one record from the Minecraft Wiki entry for The Sift, checked on December 14, 2026. Rows marked community-only are gaps Mojang has not filled, not leaks or guesses.",
+      "body": "Each row is one record from the Minecraft Wiki entry for The Sift. Rows marked community-only are gaps Mojang has not filled, not leaks or guesses.",
       "table": {
-        "caption": "The Sift mob record as of December 14, 2026",
+        "caption": "The Sift mob record",
         "columns": [
           "Record",
           "Value",
@@ -41,7 +41,6 @@
             ],
             "status": "working",
             "recordKey": "sift-announcement",
-            "observedAt": "2026-12-14",
             "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
           },
           {
@@ -52,7 +51,6 @@
             ],
             "status": "unconfirmed",
             "recordKey": "sift-mob-list",
-            "observedAt": "2026-12-14",
             "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
           },
           {
@@ -63,11 +61,9 @@
             ],
             "status": "unconfirmed",
             "recordKey": "sift-release-date",
-            "observedAt": "2026-12-14",
             "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
           }
-        ],
-        "lastCheckedAt": "2026-12-14"
+        ]
       }
     },
     {

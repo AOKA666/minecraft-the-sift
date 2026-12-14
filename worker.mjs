@@ -197,14 +197,31 @@ async function handleContactPost(request, env) {
     return apiJson({ error: "invalid_input", detail: "message is required (5000 characters max)." }, 400);
   }
   const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  const cutoff = new Date(Date.now() - 3600 * 1000).toISOString();
   const recent = await env.DB.prepare(
-    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip = ? AND created_at > datetime('now', '-1 hour')"
-  ).bind(ip).first();
+    "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE json_extract(payload, '$.ip') = ? AND created_at > ?"
+  ).bind(ip, cutoff).first();
   if ((recent?.n ?? 0) >= 5) {
     return apiJson({ error: "rate_limited", detail: "Too many messages from this visitor just now. Try again a little later." }, 429);
   }
-  await env.DB.prepare("INSERT INTO shipsite_contact_messages (name, email, message, ip) VALUES (?, ?, ?, ?)")
-    .bind(name, email, message, ip)
+  // Contract shape (backend-contract.md migration 0001): id "msg_" + 16 hex,
+  // the page the message was sent from, the fields as one JSON payload and an
+  // ISO created_at, so the owner's Studio inbox finds the row.
+  const id = "msg_" + Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+  let path = typeof body?.path === "string" && body.path.startsWith("/") ? body.path : "";
+  if (!path) {
+    const referer = request.headers.get("Referer");
+    if (referer) {
+      try {
+        path = new URL(referer).pathname;
+      } catch {
+        path = "";
+      }
+    }
+  }
+  const payload = JSON.stringify({ name, email, message, ip });
+  await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)")
+    .bind(id, path || "/contact/", payload, new Date().toISOString())
     .run();
   return apiJson({ ok: true }, 200);
 }

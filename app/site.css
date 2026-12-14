@@ -37,7 +37,7 @@ html {
   grid-template-columns: 1fr;
 }
 .tool-form .btn {
-  width: 100%;
+  justify-self: start;
 }
 .tool-row {
   display: grid;
