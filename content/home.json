@@ -164,6 +164,11 @@
       "id": "faq",
       "title": "Frequently asked questions",
       "body": "Questions players ask about the Sift that the tables above do not already answer."
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "body": "Every row above links the source it was checked against. The [Minecraft Live — September 2026 recap](https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026) carries the announcement itself, [The Sift](https://minecraft.fandom.com/wiki/The_Sift) on the community wiki covers the Dungeons II dimension, and Wikipedia's [Java Edition development history](https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition) shows what vanilla has shipped since."
     }
   ],
   "faq": [
