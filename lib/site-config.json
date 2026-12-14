@@ -53,7 +53,7 @@
       "canonical": "/portal/",
       "navLabel": "Portal Guide",
       "role": "guide",
-      "routeArchetype": "billing",
+      "routeArchetype": "article_guide",
       "indexPolicy": "index",
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/portal/",
@@ -61,15 +61,11 @@
       "representativeScreenId": null,
       "designIrHash": "cb12c6bfe360969143a227d230996cede4901a75ca596f0f620264e387b7b57e",
       "requiredStates": [
-        "unauthenticated_redirect",
-        "loading",
-        "ready",
-        "error"
+        "ready"
       ],
       "requiredActions": [
-        "load_entitlement",
-        "open_portal",
-        "cancel_or_return"
+        "navigate_context",
+        "follow_contextual_cta"
       ],
       "copyContractRef": "copy:8f27ad3d7240f59f289699e9675b1f71f25ec122dc50fa28cf253d3f6889233c",
       "verdict": "not_applicable",
