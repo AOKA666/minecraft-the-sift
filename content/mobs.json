@@ -1,8 +1,8 @@
 {
   "title": "The Sift Mobs - Full List with Stats and Drops - Minecraft the Sift",
-  "description": "Every mob confirmed for The Sift, the Minecraft dimension announced at Minecraft Live 2026, with stats and drops as they are revealed. No mobs are named yet.",
+  "description": "The Sift mobs list: every mob in the Sift dimension, from the confirmed Blub to the Dungeons II roster, with status, source game and check date for each row.",
   "h1": "The Sift Mobs - Full List, Stats and Drops",
-  "heroText": "No mob has been confirmed for The Sift. The dimension was revealed at Minecraft Live in September 2026 without a mob lineup, so the table below tracks the record as it stands: the announcement itself, and each category of mob data - names, health, drops - that is still empty. The list fills in the day Mojang names its first Sift mob, and the [item guide](/items/) follows whatever those mobs drop.",
+  "heroText": "Minecraft the Sift mobs are documented on two tracks: the dimension's own reveal, and its debut inside Minecraft Dungeons II. The Sift was announced at Minecraft Live on September 26, 2026 and joins Java and Bedrock within 2027, while the mobs in the Sift dimension are already playable in Dungeons II — the wiki page for that game is where this Sift mobs list is checked. One name is official so far, the Blub, and the [item guide](/items/) keeps a row open for whatever it drops.",
   "ctas": [
     {
       "label": "See how players will get there",
@@ -17,119 +17,44 @@
   ],
   "sections": [
     {
-      "id": "answer",
-      "title": "What mobs live in The Sift?",
-      "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors."
-    },
-    {
       "id": "mob-table",
-      "title": "Confirmed Sift mob data",
-      "body": "Each row is one record from the Minecraft Wiki entry for The Sift. Rows marked community-only are gaps Mojang has not filled, not leaks or guesses.",
+      "title": "Mob table: status, game, last checked",
+      "body": "One row per mob, with the game it appears in, its behavior, its classification, its role, the date the row was last checked and the source each status rests on. Blub carries the confirmed chip because Mojang named it on stage; every Dungeons II row rests on the community wiki page for that game until an official source documents it. This is how every Minecraft the Sift mobs row here is graded — announcement or one wiki page, never a rumor.",
       "table": {
-        "caption": "The Sift mob record",
+        "caption": "The Sift mobs: status, game, last checked",
         "columns": [
-          "Record",
-          "Value",
-          "Source"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Announcement",
-              "Revealed at Minecraft Live, September 26, 2026",
-              "Minecraft Wiki, The Sift"
-            ],
-            "status": "working",
-            "recordKey": "sift-announcement",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
-          },
-          {
-            "cells": [
-              "Mob list",
-              "No mobs named yet at announcement",
-              "Minecraft Wiki, The Sift"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "sift-mob-list",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
-          },
-          {
-            "cells": [
-              "Release date",
-              "At some point, no date given",
-              "Minecraft Wiki, The Sift"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "sift-release-date",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
-          }
-        ]
-      }
-    },
-    {
-      "id": "faq",
-      "title": "Sift mob questions",
-      "body": "The questions players ask about a mob list for a dimension that has none yet.",
-      "items": [
-        {
-          "title": "Has Mojang confirmed any Sift mobs?",
-          "body": "No. The September 2026 announcement named the dimension but no creatures, biomes or blocks. When the first mob is confirmed, it appears in the table above with its source and the date it was checked."
-        },
-        {
-          "title": "Where will mob stats and drops be listed?",
-          "body": "On this page. The table is built to carry health, damage and drops per mob as Mojang or the Minecraft Wiki publishes them, and the [item guide](/items/) links each drop to how it is used."
-        },
-        {
-          "title": "Are leaked or datamined mobs on this list?",
-          "body": "No. Only announcements Mojang has made or records the Minecraft Wiki confirms are listed. Rumors and datamines stay off the table until they are official, so every row here is safe to plan around."
-        },
-        {
-          "title": "Is this page official?",
-          "body": "No. Minecraft the Sift is an independent fan reference run by its owner and is not affiliated with Mojang or Microsoft. Every row links to the source it came from, so you can verify each fact yourself."
-        }
-      ]
-    },
-    {
-      "id": "sources",
-      "title": "Sources and status",
-      "body": "Mob and release records come from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026. The site is an unofficial fan reference and is not affiliated with Mojang or Microsoft. For the route into the dimension, see the [portal guide](/portal/)."
-    },
-    {
-      "id": "sift-mobs-directory",
-      "title": "Mobs",
-      "body": "",
-      "table": {
-        "columns": [
-          "Name",
-          "behavior",
-          "classification",
-          "location",
-          "role"
+          "Mob",
+          "Game",
+          "Behavior",
+          "Classification",
+          "Role"
         ],
         "rows": [
           {
             "cells": [
               "Blub",
+              "Java & Bedrock (2027)",
               "passive",
-              "",
               "",
               ""
             ],
+            "status": "working",
             "recordKey": "rec_blub",
             "evidenceRefs": [
-              "ev_010"
+              "ev_013"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
             "cells": [
               "Echo Golem",
+              "Dungeons II",
               "passive",
-              "",
               "",
               ""
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_echo-golem",
             "evidenceRefs": [
               "ev_010"
@@ -140,11 +65,12 @@
           {
             "cells": [
               "Singer",
+              "Dungeons II",
               "passive",
-              "",
               "",
               ""
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_singer",
             "evidenceRefs": [
               "ev_010"
@@ -155,11 +81,12 @@
           {
             "cells": [
               "Evoker",
+              "Dungeons II",
               "hostile",
               "Illager",
-              "The Sift",
               "mini-boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_evoker",
             "evidenceRefs": [
               "ev_010"
@@ -170,11 +97,12 @@
           {
             "cells": [
               "Royal Guard",
+              "Dungeons II",
               "hostile",
               "Illager",
-              "The Sift",
               ""
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_royal-guard",
             "evidenceRefs": [
               "ev_010"
@@ -185,11 +113,12 @@
           {
             "cells": [
               "Dartback",
+              "Dungeons II",
               "hostile",
               "Sifter",
-              "The Sift",
               "mini-boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_dartback",
             "evidenceRefs": [
               "ev_010"
@@ -200,11 +129,12 @@
           {
             "cells": [
               "Harmonizer",
+              "Dungeons II",
               "hostile",
               "Sifter",
-              "The Sift",
               "mini-boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_harmonizer",
             "evidenceRefs": [
               "ev_010"
@@ -215,11 +145,12 @@
           {
             "cells": [
               "Monarch",
+              "Dungeons II",
               "hostile",
               "Sculker",
-              "The Sift",
               "boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_monarch",
             "evidenceRefs": [
               "ev_010"
@@ -230,11 +161,12 @@
           {
             "cells": [
               "Humbler Burrower",
+              "Dungeons II",
               "hostile",
               "Humbler",
-              "The Sift",
               "mini-boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_humbler-burrower",
             "evidenceRefs": [
               "ev_010"
@@ -245,11 +177,12 @@
           {
             "cells": [
               "Humbler Imago",
+              "Dungeons II",
               "hostile",
               "Humbler",
-              "The Sift",
               "boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_humbler-imago",
             "evidenceRefs": [
               "ev_010"
@@ -260,36 +193,137 @@
           {
             "cells": [
               "Sculk Monstrosity",
+              "Dungeons II",
               "hostile",
               "Others",
-              "The Sift",
               "boss"
             ],
+            "status": "unconfirmed",
             "recordKey": "rec_sculk-monstrosity",
             "evidenceRefs": [
               "ev_010"
             ],
             "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
-          },
-          {
-            "cells": [
-              "History",
-              "",
-              "",
-              "",
-              ""
-            ],
-            "recordKey": "rec_history",
-            "evidenceRefs": [
-              "ev_011"
-            ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
-            "observedAt": "2026-12-14T08:12:51.917Z"
           }
         ],
         "lastCheckedAt": "2026-12-14T08:12:51.917Z"
       }
+    },
+    {
+      "id": "mod-vs-vanilla",
+      "title": "Mod mobs vs the 2027 vanilla list",
+      "items": [
+        {
+          "title": "The vanilla side of the list",
+          "body": "The Sift is Mojang's own dimension: revealed at Minecraft Live on September 26, 2026 and set to join Java and Bedrock within 2027. Nothing on this page comes from a downloadable mod, and no mod file puts these mobs into your game today."
+        },
+        {
+          "title": "Why readers assume it is a mod",
+          "body": "Most of the roster is only written down on the wiki page for The Sift in Minecraft Dungeons II. Names like Monarch and Sculk Monstrosity surfaced through that game first, so forum threads and video titles often describe the roster as if a mod had added it."
+        },
+        {
+          "title": "How to tell the two apart",
+          "body": "Check the Game column in the table above: rows that say Dungeons II are playable only inside that game, and rows that say Java & Bedrock (2027) belong to the vanilla update Mojang has promised. The update log records every change between the two."
+        }
+      ]
+    },
+    {
+      "id": "blub-echo-singers",
+      "title": "Blub, echo golem, singers: what is documented",
+      "items": [
+        {
+          "title": "Blub — confirmed",
+          "body": "The Sift Blub mob is the only creature Mojang itself has named: it was announced as the dimension's first mob at Minecraft Live in September 2026. Its behavior, health and drops are not documented yet, so the [item table](/items/) keeps its drop row marked community-only."
+        },
+        {
+          "title": "Echo Golem and Singer — community record",
+          "body": "The wiki page for Minecraft Dungeons II lists both as passive mobs of the dimension. That is one community source, so both rows keep the community-only chip until an official page covers them."
+        },
+        {
+          "title": "What nobody has documented",
+          "body": "Spawn rules, health values and drop tables are blank for every passive mob on the list. When Mojang publishes them, the rows in the table above change on the same check date."
+        }
+      ]
+    },
+    {
+      "id": "drops",
+      "title": "Drops and how they connect to items",
+      "body": "Every item a Sift mob yields is tracked on the [item table](/items/), which links each item back to the mob or game that produces it. The mob side of that bridge is thin today, and this page does not pad it: a drop is listed only when a source states it.",
+      "items": [
+        {
+          "title": "Blub drops: expected, not documented",
+          "body": "The confirmed mob has no published drop table. The item table keeps a Blub-drops row open, so the connection appears the day Mojang fills it in."
+        },
+        {
+          "title": "Dungeons II items: game-confirmed, mob-unknown",
+          "body": "The item table's soul-side items are confirmed for Minecraft Dungeons II, but no record says which of the hostile mobs yields which one, so the mob table above carries no drop column yet."
+        },
+        {
+          "title": "Where new drops land first",
+          "body": "The [item table](/items/) updates before this page does: when a source documents a Sift mob drop, it gains a row there, and the mob's row above gains the link on its next check date."
+        }
+      ]
+    },
+    {
+      "id": "combat-mobs",
+      "title": "Combat-style mobs the community asks for",
+      "items": [
+        {
+          "title": "The three bosses",
+          "body": "Monarch (Sculker), Humbler Imago (Humbler) and Sculk Monstrosity (Others) are the boss-tier names on the wiki record, and most combat-guide searches run through them. All three are Dungeons II mobs resting on a community-only source."
+        },
+        {
+          "title": "Mini-bosses and the Illagers",
+          "body": "Evoker and Royal Guard are the Illager entries; Dartback and Harmonizer are Sifter mini-bosses, and Humbler Burrower joins them at mini-boss rank. Each keeps the classification shown in the table above."
+        },
+        {
+          "title": "Combat in the 2027 vanilla update",
+          "body": "Mojang has not said which hostile mobs, if any, carry from Dungeons II into Java and Bedrock. Until a vanilla announcement names them, treat every combat mob as Dungeons II content."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "body": "Every row's Source link points at the page it was read from; all links were checked on December 14, 2026. The site is an unofficial fan reference and is not affiliated with Mojang or Microsoft. For the route into the dimension, see the [portal guide](/portal/).",
+      "items": [
+        {
+          "title": "The Sift — Minecraft Dungeons II (Fandom wiki)",
+          "body": "minecraft.fandom.com/wiki/The_Sift_(Dungeons_II) — the community record behind every Dungeons II row in the mob table."
+        },
+        {
+          "title": "Minecraft Live — September 2026 (Fandom wiki)",
+          "body": "minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026 — where the dimension's reveal and the Blub announcement are recorded."
+        },
+        {
+          "title": "How statuses are graded",
+          "body": "A confirmed row points at the announcement that named the fact; a community-only row rests on one community wiki page, and the check date says when it was last read."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "FAQ and Sift lookup handoff",
+      "body": "The Sift lookup on the home page answers the same three questions this table does, one name at a time: enter a mob or item name and it returns the row's confirmation status, the game it comes from and the date it was last checked. [Try the Sift lookup](/#overview-tables) — it runs in your browser, so your query stays on your device.",
+      "items": [
+        {
+          "title": "Where is the Sift lookup tool?",
+          "body": "On the home page, under The Sift at a glance: [Try the Sift lookup](/#overview-tables). It filters the same records this page's table renders, in your browser."
+        },
+        {
+          "title": "How do I check one mob or item?",
+          "body": "Type its name — blub, monarch, echo golem — and the matching row appears with its status chip, its game and its check date. No upload, no account, no waiting."
+        },
+        {
+          "title": "Has Mojang confirmed any Minecraft the Sift mobs?",
+          "body": "One: the Blub, named at Minecraft Live on September 26, 2026. Everything else on the list above is a Dungeons II record on a community wiki page, which is why those rows stay community-only."
+        },
+        {
+          "title": "Is this page official?",
+          "body": "No. Minecraft the Sift is an independent fan reference and is not affiliated with Mojang or Microsoft. Every row links to the source it came from, so you can verify each fact yourself."
+        }
+      ]
     }
   ],
   "schema": {

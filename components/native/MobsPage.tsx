@@ -2,8 +2,6 @@
 // and hands the reader to the lookup tool on its own page (home), so the tool
 // lives in one place.
 import { inline } from "@/components/Layout";
-import { formatDate } from "@/lib/format";
-import siftMobs from "@/lib/datasets/sift-mobs";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { contentWords, renderContentSection } from "./ContentSections";
@@ -34,11 +32,22 @@ export default function MobsPage({ route, content, config }: NativeRouteProps) {
             content,
             words,
             locale,
-            ctas: section.id === "answer" ? content.ctas : undefined,
-            stamp: formatDate(siftMobs.observedAt, locale),
             index,
           }),
         )}
+        {content.ctas?.length ? (
+          <div className="cta-row">
+            {content.ctas.map((cta, ctaIndex) => (
+              <a
+                key={cta.href}
+                className={ctaIndex === 0 ? "btn btn-primary" : "btn btn-secondary"}
+                href={cta.href}
+              >
+                {cta.label}
+              </a>
+            ))}
+          </div>
+        ) : null}
         <div className="closing-row">
           <a className="text-action" href="/#overview-tables">
             {t.closingSearchSift}
