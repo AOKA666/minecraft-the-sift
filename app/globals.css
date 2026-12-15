@@ -556,6 +556,7 @@ p {
   color: var(--text-muted);
   font-weight: 700;
   padding: 12px 14px;
+  white-space: nowrap;
   border-bottom: 1px solid var(--line);
 }
 .data-table td {
