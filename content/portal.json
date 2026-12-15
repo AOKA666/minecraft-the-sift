@@ -1,8 +1,8 @@
 {
   "title": "Minecraft the Sift Portal Guide: How to Get There - Minecraft the Sift",
-  "description": "The Sift is a new Minecraft dimension revealed at Minecraft Live 2026. How players will get there, what portal materials are confirmed, and how to prepare.",
+  "description": "Minecraft the Sift portal guide: how to get to The Sift, which portal materials are confirmed versus community-only, with check dates and sources, and what to prepare while you wait.",
   "h1": "The Sift Portal Guide: How to Get There",
-  "heroText": "There is no way into The Sift yet. Mojang revealed the dimension at Minecraft Live in September 2026 and has not shipped it to Java or Bedrock, so no working portal exists in vanilla Minecraft today. This guide keeps the confirmed route in one place: what is known about the portal materials, what is still open, and what is worth doing in your world while you wait. When the first details land, the [mob list](/mobs/) and the [item guide](/items/) are where they get sorted.",
+  "heroText": "This Minecraft the Sift portal guide exists because searches for how to get to The Sift mostly return mods and guesses. The portal lookup below keeps every material fact in one place: filter it to Confirmed or Community-only to see each item's check date and source, and the sections that follow separate what Mojang has said from what the community claims.",
   "ctas": [
     {
       "label": "Check the confirmed mob list",
@@ -18,26 +18,24 @@
   "sections": [
     {
       "id": "answer",
-      "title": "Can you get to The Sift yet?",
-      "body": "No route to The Sift exists in the game today. The dimension is announced, not released: Mojang has confirmed it will join Java and Bedrock Editions at some point, without a date or a portal recipe. Any video or map that claims a working Sift portal right now is using mods or custom content, not something in the base game."
+      "title": "Straight answer: no way into The Sift yet",
+      "body": "No. The Sift is announced, not shipped: Mojang confirmed at Minecraft Live on September 26, 2026 that the dimension joins Java and Bedrock Editions, with no release date and no portal recipe. No working Minecraft the Sift portal exists in vanilla today, so any video or map that shows one is running mods or custom content. Nothing in an unmodded world opens the dimension yet."
     },
     {
       "id": "materials",
-      "title": "Confirmed portal materials",
-      "body": "Mojang has not revealed the portal materials for The Sift, so the table below lists what is actually confirmed and what is still open. Every row was checked against the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) on December 14, 2026, and the page updates as soon as Mojang names the blocks the portal needs.",
+      "title": "The Sift portal materials, checked and sourced",
+      "body": "The table below is this page's check record: every row carries the date it was last verified and the source it was verified against — the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026. To check any portal material's confirmed status and source yourself, open the [portal lookup at the top of this page](#portal-lookup) and filter it to Confirmed or Community-only. The table and the lookup are updated the same day Mojang names the blocks.",
       "table": {
         "caption": "What is confirmed about the Sift portal as of December 14, 2026",
         "columns": [
-          "Detail",
-          "Confirmed value",
-          "Source"
+          "Fact",
+          "Detail"
         ],
         "rows": [
           {
             "cells": [
               "Portal materials",
-              "Not revealed",
-              "Minecraft Wiki, The Sift"
+              "Not named yet"
             ],
             "status": "unconfirmed",
             "recordKey": "sift-portal-materials",
@@ -47,8 +45,7 @@
           {
             "cells": [
               "Portal frame and recipe",
-              "Unknown until release",
-              "Minecraft Wiki, The Sift"
+              "Unknown until release"
             ],
             "status": "unconfirmed",
             "recordKey": "sift-portal-frame",
@@ -58,10 +55,9 @@
           {
             "cells": [
               "Editions",
-              "Java and Bedrock, at some point",
-              "Minecraft Wiki, The Sift"
+              "Vanilla Java and Bedrock"
             ],
-            "status": "unconfirmed",
+            "status": "working",
             "recordKey": "sift-editions",
             "observedAt": "2026-12-14",
             "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
@@ -69,8 +65,7 @@
           {
             "cells": [
               "Travel method",
-              "Not shown at announcement",
-              "Minecraft Wiki, The Sift"
+              "Not shown at announcement"
             ],
             "status": "unconfirmed",
             "recordKey": "sift-travel-method",
@@ -82,14 +77,25 @@
       }
     },
     {
-      "id": "steps",
-      "title": "What to do while you wait",
+      "id": "claims",
+      "title": "Official claims and community claims, listed apart",
+      "body": "Portal talk gets muddy because two kinds of claims circulate. They are kept apart here, so you always know whose word a fact rests on.",
+      "items": [
+        {
+          "title": "Official — said by Mojang",
+          "body": "The Sift is real and coming to vanilla Minecraft. That is the entire official record on entry: no release date, no portal recipe, no travel method. Every confirmed detail sits in the materials table above."
+        },
+        {
+          "title": "Community-only — no Mojang source",
+          "body": "The [community wiki](https://minecraft.fandom.com/wiki/Honeycomb_Fields) names Honeycomb Fields from the Dungeons II version as the only Sift location on record so far, and community posts guess at portal blocks. A guess stays a guess until a snapshot or announcement confirms it, and the [update log](/update/) records that day first."
+        }
+      ]
+    },
+    {
+      "id": "prepare",
+      "title": "What to prepare while you wait",
       "body": "Nothing in this guide requires an account, a download or a mod. It is preparation for a dimension you cannot enter yet, ordered by what actually changes your first trip.",
       "steps": [
-        {
-          "title": "Ignore fake portal tutorials",
-          "body": "No portal to The Sift exists in vanilla Minecraft, so any tutorial that builds one today is using mods, data packs or staged footage. Nothing you build in an unmodded world opens the dimension."
-        },
         {
           "title": "Keep your survival world ready",
           "body": "A new dimension usually means new risks and new loot. Full iron or diamond gear, spare food and a bed set your spawn point are cheap insurance for whatever the Sift asks of you when it arrives."
@@ -105,17 +111,36 @@
       ]
     },
     {
-      "id": "faq",
-      "title": "Sift portal questions",
-      "body": "Questions players ask while the dimension is still announcement-only.",
+      "id": "fake-portals",
+      "title": "How to spot a fake portal tutorial",
+      "body": "Searches like “how to make the Sift portal in Minecraft” return confident tutorial videos. Every one of them opens the dimension only inside a mod, so know the tells before you follow one.",
       "items": [
         {
-          "title": "Is The Sift in Minecraft right now?",
-          "body": "No. Mojang announced it at Minecraft Live on September 26, 2026 for Java and Bedrock Editions, and the announcement gave no release date. When it ships, the update log records it the same day."
+          "title": "A download in the description",
+          "body": "If the tutorial needs a mod, data pack or custom map download, it is not vanilla Minecraft — the creator is showing their own content, not the game's route to The Sift."
         },
         {
-          "title": "What dimension is The Sift?",
-          "body": "It is a new Minecraft dimension, a separate world you reach through a portal like the Nether or the End. Mojang has not published gameplay details about what the dimension contains, so nothing beyond the announcement itself is confirmed."
+          "title": "A date the update log does not have",
+          "body": "Faked tutorials lean on invented dates and snapshot numbers. Check any date against the [update log](/update/) — if the log has no entry, the video invented it."
+        },
+        {
+          "title": "A “working portal” with no Mojang source",
+          "body": "A real portal recipe would arrive in a Mojang snapshot or announcement, and this page and the update log would carry it the same day. Until that happens, every working-portal video is staged."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Sift portal questions",
+      "body": "Questions players ask about the portal while the dimension is still announcement-only.",
+      "items": [
+        {
+          "title": "What are the Sift portal materials?",
+          "body": "None are confirmed. Mojang has not named the blocks, so the materials table above tracks what is verified and what is only a community claim — filter the [portal lookup](#portal-lookup) to Confirmed or Community-only to see each row's check date and source."
+        },
+        {
+          "title": "Does the Sift portal work the same on Java and Bedrock?",
+          "body": "Both editions get the dimension, but Mojang has shown no portal mechanics, so nothing about Java-versus-Bedrock differences is known. Treat edition-specific tutorial claims as mod demos."
         },
         {
           "title": "Do I need mods to visit The Sift?",
@@ -124,13 +149,17 @@
         {
           "title": "Will there be a portal frame to build?",
           "body": "Almost certainly, since Minecraft dimensions are entered through portals, but only community pages name the blocks so far. The materials table above is updated the moment Mojang names them."
+        },
+        {
+          "title": "Where should I check when portal news drops?",
+          "body": "The [update log](/update/) first — it records announcements the day they happen, and this guide's lookup and materials table are refreshed with it."
         }
       ]
     },
     {
       "id": "sources",
-      "title": "Sources and status",
-      "body": "Facts on this page come from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026, and from the Minecraft Live 2026 announcement it records. The [community wiki](https://minecraft.fandom.com/wiki/Honeycomb_Fields) names Honeycomb Fields from the Dungeons II version as the only Sift location on record so far, with no stats or layout documented. The image is Minecraft - Lush caves by Xbox Mexico on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg), CC BY 3.0. Minecraft the Sift is an unofficial fan reference and is not affiliated with Mojang or Microsoft.",
+      "title": "Check records and sources",
+      "body": "Every Minecraft the Sift portal fact on this page comes from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026, and from the Minecraft Live 2026 announcement it records. The per-row check record — the date each fact was verified and the page it was verified against — sits in the materials table above, and the portal lookup at the top of the page carries the same dates. The image is Minecraft - Lush caves by Xbox Mexico on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg), CC BY 3.0. Minecraft the Sift is an unofficial fan reference and is not affiliated with Mojang or Microsoft.",
       "image": {
         "src": "/images/slots/portal-guide.jpg",
         "alt": "Cave landscape in Minecraft, standing in for the announced Sift dimension",
