@@ -36,27 +36,14 @@
         {
           "title": "Update tracking",
           "body": "What each patch and snapshot changes, in the [Sift update log](/update/)."
-        },
-        {
-          "title": "Sourced rows, dated checks",
-          "body": "Every row carries a check date and a source link; report a wrong row through [contact](/contact/)."
         }
       ]
     },
     {
       "id": "overview-tables",
       "title": "The Sift at a glance",
-      "body": "Two tables below separate what Mojang has said from what only community pages claim. Each row was checked on 2026-12-14; the status column tells you how much weight to put on it.",
-      "items": [
-        {
-          "title": "How to read the statuses",
-          "body": "A confirmed row has an official source at its link; a community-only row rests on one community page — a lead, not a fact."
-        },
-        {
-          "title": "Why rows change",
-          "body": "Snapshots arrive weekly, so a status can flip either way; the update log records the flips first."
-        }
-      ],
+      "body": "Two tables below separate what Mojang has said from what only community pages claim. Each row was checked on 2026-12-14; the status column tells you how much weight to put on it — a confirmed row carries an official source at its link, a community-only row rests on one community page. A status can flip when a snapshot lands, and the [update log](/update/) records the flips first.",
+      "items": [],
       "table": {
         "caption": "The Sift: facts and their status",
         "columns": [
@@ -142,25 +129,6 @@
       }
     },
     {
-      "id": "locations",
-      "title": "Spawn locations",
-      "body": "No vanilla spawn locations are documented yet, because the dimension has not shipped; what exists today is community material from the Dungeons II version.",
-      "items": [
-        {
-          "title": "Honeycomb Fields",
-          "body": "The one Sift location name on the community wiki, from the Dungeons II version — [the wiki page names it but documents no stats or layout yet](https://minecraft.fandom.com/wiki/Honeycomb_Fields)."
-        },
-        {
-          "title": "What happens at release",
-          "body": "When the first snapshot carries the Sift, spawn locations go into the mobs and items pages with per-row check dates."
-        },
-        {
-          "title": "Until then",
-          "body": "The [update log](/update/) is the page to watch: the entry that first names a snapshot with Sift content is the signal."
-        }
-      ]
-    },
-    {
       "id": "faq",
       "title": "Frequently asked questions",
       "body": "Questions players ask about the Sift that the tables above do not already answer."
@@ -168,7 +136,7 @@
     {
       "id": "sources",
       "title": "Sources",
-      "body": "Every row above links the source it was checked against. The [Minecraft Live — September 2026 recap](https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026) carries the announcement itself, [The Sift](https://minecraft.fandom.com/wiki/The_Sift) on the community wiki covers the Dungeons II dimension, and Wikipedia's [Java Edition development history](https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition) shows what vanilla has shipped since."
+      "body": "Every row in the tables above links the source it was checked against, with the date of its last check."
     }
   ],
   "faq": [
