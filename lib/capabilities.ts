@@ -63,7 +63,7 @@ export const capabilityContracts: CapabilityContract[] = [
     "summary": "Filter the Sift mob table as you type, in the browser.",
     "operation": "dataset-query",
     "params": {
-      "source": "mob-table",
+      "source": "sift-mobs-directory",
       "pageSize": 25,
       "searchColumns": [
         "0"

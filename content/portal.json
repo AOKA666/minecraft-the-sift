@@ -1,6 +1,6 @@
 {
   "title": "Minecraft the Sift Portal Guide: How to Get There - Minecraft the Sift",
-  "description": "Minecraft the Sift portal guide: how to get to The Sift, which portal materials are confirmed versus community-only, with check dates and sources, and what to prepare while you wait.",
+  "description": "Minecraft the Sift portal guide: every confirmed portal material and step, dated and sourced — and what to prepare while the vanilla recipe is unconfirmed.",
   "h1": "The Sift Portal Guide: How to Get There",
   "heroText": "This Minecraft the Sift portal guide exists because searches for how to get to The Sift mostly return mods and guesses. The portal lookup below keeps every material fact in one place: filter it to Confirmed or Community-only to see each item's check date and source, and the sections that follow separate what Mojang has said from what the community claims.",
   "ctas": [
@@ -92,7 +92,7 @@
       ]
     },
     {
-      "id": "prepare",
+      "id": "steps",
       "title": "What to prepare while you wait",
       "body": "Nothing in this guide requires an account, a download or a mod. It is preparation for a dimension you cannot enter yet, ordered by what actually changes your first trip.",
       "steps": [
@@ -159,7 +159,7 @@
     {
       "id": "sources",
       "title": "Check records and sources",
-      "body": "Every Minecraft the Sift portal fact on this page comes from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026, and from the Minecraft Live 2026 announcement it records. The per-row check record — the date each fact was verified and the page it was verified against — sits in the materials table above, and the portal lookup at the top of the page carries the same dates. The image is Minecraft - Lush caves by Xbox Mexico on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg), CC BY 3.0. Minecraft the Sift is an unofficial fan reference and is not affiliated with Mojang or Microsoft.",
+      "body": "Every Minecraft the Sift portal fact on this page comes from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026, and from the Minecraft Live 2026 announcement it records. The per-row check record — the date each fact was verified and the page it was verified against — sits in the materials table above, and the portal lookup at the top of the page carries the same dates. The atmosphere shot above is a stand-in: no Minecraft the Sift portal screenshot exists yet, because the dimension has not appeared in a snapshot, so the image is a lush cave from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg) until Mojang releases official art. Minecraft the Sift is an unofficial fan reference and is not affiliated with Mojang or Microsoft.",
       "image": {
         "src": "/images/slots/portal-guide.jpg",
         "alt": "Cave landscape in Minecraft, standing in for the announced Sift dimension",

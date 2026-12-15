@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What is the Sift?",
-      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Java and Bedrock on September 26, 2026, at Minecraft Live, with no release date yet. This page holds the pinned facts and flags the rest as community-only.",
+      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Java and Bedrock on September 26, 2026, at Minecraft Live, with no release date yet. This page holds the pinned facts and flags the rest as community-only. Minecraft the Sift itself stays out of the way: no account, no download, no ads — the tables and the lookup run in your browser.",
       "items": [
         {
           "title": "Portal guide",
@@ -129,6 +129,25 @@
       }
     },
     {
+      "id": "locations",
+      "title": "Spawn locations",
+      "body": "No vanilla spawn locations for the Sift are documented yet, because the dimension itself has not shipped. What exists today is community material from the Dungeons II version, and this page records the difference.",
+      "items": [
+        {
+          "title": "Honeycomb Fields",
+          "body": "The one Sift location name on the community wiki, from the Dungeons II version. Its stats and layout are [unconfirmed on that page](https://minecraft.fandom.com/wiki/Honeycomb_Fields), so no spawn data is claimed here."
+        },
+        {
+          "title": "What happens at release",
+          "body": "When the first snapshot carries the Sift, spawn locations — where the portal drops you and which structures generate — go into the mobs and items pages with per-row check dates."
+        },
+        {
+          "title": "Until then",
+          "body": "The [update log](/update/) is the page to watch: the entry that first names a snapshot with Sift content is the signal that location data is coming."
+        }
+      ]
+    },
+    {
       "id": "faq",
       "title": "Frequently asked questions",
       "body": "Questions players ask about the Sift that the tables above do not already answer."
@@ -136,7 +155,7 @@
     {
       "id": "sources",
       "title": "Sources",
-      "body": "Every row in the tables above links the source it was checked against, with the date of its last check."
+      "body": "Every row in the tables above links the source it was checked against, with the date of its last check. Minecraft the Sift links the page each fact was read on, so you can retrace a row without trusting a secondhand summary."
     }
   ],
   "faq": [

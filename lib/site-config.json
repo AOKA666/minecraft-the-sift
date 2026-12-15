@@ -631,7 +631,7 @@
                   {
                     "type": "dataGrid",
                     "variant": "无外框行卡：名称、状态点、掉落、来源、核对日期",
-                    "source": "mob-table",
+                    "source": "sift-mobs-directory",
                     "mobilePresentation": "cards"
                   }
                 ]
@@ -997,7 +997,7 @@
       "summary": "Filter the Sift mob table as you type, in the browser.",
       "operation": "dataset-query",
       "params": {
-        "source": "mob-table",
+        "source": "sift-mobs-directory",
         "pageSize": 25,
         "searchColumns": [
           "0"
