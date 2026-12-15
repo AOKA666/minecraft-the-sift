@@ -260,10 +260,28 @@ html {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* The kit's lines resolve --ss-measure (80ch) against the element's own font: the frame gives .ss-lines and
+   .ss-container the type scale (frame.css), but main inherits the body's 16px, so its feature track — and the
+   closing row sitting in it — came out narrower than every section's second column (1440px audit, 2026-12-16).
+   Give main the same step and the lines coincide; children that need another size set their own. */
+:where(main) {
+  font-size: var(--step-0);
+}
 .closing-row {
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--ss-group);
+  row-gap: 8px;
+  align-items: start;
   padding-block: 12px 8px;
+}
+.closing-row > :first-child:not(:only-child) {
+  justify-self: start;
+}
+@media (max-width: 640px) {
+  .closing-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ---- numbered guide steps (salmon-pink figures, plain body type) ---- */

@@ -148,14 +148,14 @@
       ]
     },
     {
-      "id": "faq",
-      "title": "Frequently asked questions",
-      "body": "Questions players ask about the Sift that the tables above do not already answer."
-    },
-    {
       "id": "sources",
       "title": "Sources",
       "body": "Every row in the tables above links the source it was checked against, with the date of its last check. Minecraft the Sift links the page each fact was read on, so you can retrace a row without trusting a secondhand summary."
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Questions players ask about the Sift that the tables above do not already answer."
     }
   ],
   "faq": [

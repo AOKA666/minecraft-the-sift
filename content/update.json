@@ -1,5 +1,5 @@
 {
-  "title": "The Sift Updates — What Changed and When | Minecraft the Sift",
+  "title": "Minecraft the Sift Update Log — What Changed and When | Minecraft the Sift",
   "description": "Every announced change to The Sift, dated and checked: the Minecraft Live reveal, the Minecraft Dungeons II release, and the 2027 vanilla arrival for Java and Bedrock.",
   "h1": "The Sift Updates — What Changed and When",
   "heroText": "The Sift was announced for vanilla Minecraft at Minecraft Live on September 26, 2026, and Mojang plans to add it to Java and Bedrock Editions at some point within 2027. In Minecraft Dungeons II the dimension is already live, so every quest, location and mob in it is playable today.",
@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "body": "This page tracks what changed for The Sift and when, so you can diff it against your last visit. The dimension first shipped inside [Minecraft Dungeons II](/portal/), and its vanilla arrival is still ahead of us.",
+      "body": "This page tracks what changed for The Sift and when, so you can diff it against your last visit. The dimension first shipped inside [Minecraft Dungeons II](/portal/), and its vanilla arrival is still ahead of us. The Minecraft the Sift update log below starts at the Minecraft Live reveal, so read its top row first whenever you come back after a break.",
       "id": "answer",
       "title": "Latest status"
     },
@@ -121,14 +121,14 @@
       "title": "What is not known yet"
     },
     {
-      "body": "Facts on this page come from the Minecraft Wiki's articles on The Sift, its Minecraft Dungeons II counterpart, and the Minecraft Live September 2026 recap. Each changelog row carries its own source link and the date it was checked. This site is an unofficial fan reference and is not affiliated with Mojang Studios or Microsoft.",
+      "body": "Facts on this page come from the Minecraft Wiki's articles on The Sift, its Minecraft Dungeons II counterpart, and the Minecraft Live September 2026 recap. Each changelog row carries its own source link and the date it was checked, and every row of the Minecraft the Sift update log traces back to one of these three pages — a row's own link wins when the pages ever disagree. This site is an unofficial fan reference and is not affiliated with Mojang Studios or Microsoft.",
       "id": "sources",
       "title": "Sources"
     }
   ],
   "faq": [
     {
-      "answer": "At some point within 2027, for both Java and Bedrock Editions. Mojang announced the window at Minecraft Live on September 26, 2026 and has not named a patch or a date inside it yet. When a date lands, it moves to the top of this page's changelog.",
+      "answer": "At some point within 2027, for both Java and Bedrock Editions. Mojang announced the window at Minecraft Live on September 26, 2026 and has not named a patch or a date inside it yet. When a date lands, it becomes the newest row of the Minecraft the Sift update log.",
       "question": "When does The Sift come to vanilla Minecraft?"
     },
     {
