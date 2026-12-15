@@ -36,7 +36,7 @@ type RunnerParams = Record<string, string | number | boolean | string[]>;
 const CONTRACT_PARAMS: Record<LookupVariant, RunnerParams> = {
   overview: { source: "overview-tables", pageSize: 25, searchColumns: ["0", "1"], statusFilter: true },
   mobs: { source: "sift-mobs-directory", pageSize: 25, searchColumns: ["0"], statusFilter: true },
-  items: { source: "item-table", pageSize: 25, searchColumns: ["0"], statusFilter: true },
+  items: { source: "sift-items-directory", pageSize: 25, searchColumns: ["0"], statusFilter: true },
 };
 
 const STATUS_VALUES = ["working", "unconfirmed", "expired"] as const;

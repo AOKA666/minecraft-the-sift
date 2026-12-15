@@ -694,7 +694,7 @@
                   {
                     "type": "dataGrid",
                     "variant": "无外框行卡：名称、用途、来源、状态点、核对日期",
-                    "source": "item-table",
+                    "source": "sift-items-directory",
                     "mobilePresentation": "cards"
                   }
                 ]
@@ -1049,7 +1049,7 @@
       "summary": "Filter the Sift item table as you type, in the browser.",
       "operation": "dataset-query",
       "params": {
-        "source": "item-table",
+        "source": "sift-items-directory",
         "pageSize": 25,
         "searchColumns": [
           "0"

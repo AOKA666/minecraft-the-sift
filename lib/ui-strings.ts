@@ -43,6 +43,7 @@ const primary = {
   toolResultHeadingItems: "Matching items",
   toolMatches: "Matches",
   toolLastChecked: "Last checked",
+  pageLastUpdated: "Page last updated",
   toolEmptyLead: "No record matches that search.",
   toolEmptyDetail: "Try a shorter term, like “portal”, “blub” or “items”.",
   toolErrorLong: "Keep the search under 60 characters.",

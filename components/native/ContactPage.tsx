@@ -3,6 +3,7 @@
 // about and what this inbox cannot help with.
 import { inline } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { formatDate } from "@/lib/format";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { contentWords, renderContentSection } from "./ContentSections";
 import ContactForm from "./ContactForm";
@@ -12,6 +13,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
   const words = contentWords(t);
+  const lastUpdated = (content.schema as { dateModified?: string } | undefined)?.dateModified;
 
   return (
     <>
@@ -21,6 +23,12 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
           <div className="page-hero">
             <h1 className="display-line">{content.h1}</h1>
             <p className="hero-intro">{inline(content.heroText)}</p>
+            {lastUpdated ? (
+              <p className="table-note">
+                {t.pageLastUpdated}{" "}
+                <time dateTime={lastUpdated}>{formatDate(lastUpdated, locale)}</time>
+              </p>
+            ) : null}
           </div>
         </div>
         <ContactForm

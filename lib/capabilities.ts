@@ -115,7 +115,7 @@ export const capabilityContracts: CapabilityContract[] = [
     "summary": "Filter the Sift item table as you type, in the browser.",
     "operation": "dataset-query",
     "params": {
-      "source": "item-table",
+      "source": "sift-items-directory",
       "pageSize": 25,
       "searchColumns": [
         "0"

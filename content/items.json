@@ -36,7 +36,7 @@
       ]
     },
     {
-      "id": "item-table",
+      "id": "sift-items-directory",
       "title": "Item table: status and sources",
       "body": "Every row of this Minecraft the Sift items table carries its own last-checked date and a source link, so you can trace each item back to where it was announced. Facts come from the Minecraft Wiki's articles on The Sift and its Minecraft Dungeons II counterpart, plus the Minecraft Live September 2026 recap. Rows marked community-only name something the sources mention without documenting it — the item is real, the detail is not published. Nothing here is guesswork: an undocumented drop is labeled, not invented.",
       "table": {
@@ -151,7 +151,7 @@
         },
         {
           "title": "Crafting uses are not announced",
-          "body": "Mojang's reveal covered the dimension, its islands and the blub, but showed no recipes for the new blocks. Expect uses with the 2027 patch notes, tracked on the [updates changelog](/update/)."
+          "body": "Mojang's reveal covered the dimension, its islands and the blub, but showed no recipes for the new blocks. When a patch note names a use, the item table above picks it up as a dated row."
         }
       ]
     },
@@ -189,11 +189,30 @@
         },
         {
           "title": "Not documented yet",
-          "body": "No drops, no behavior, no items. The table keeps the blub's row marked community-only until an official source fills it in."
+          "body": "No drops, no behavior, no items."
         },
         {
           "title": "Where the answer lands",
           "body": "Here and in the lookup tool at the same time. When Mojang documents the drop, the row gets a dated source and the tool finds it — one search, current status."
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "body": "The three pages behind every row in the table above.",
+      "items": [
+        {
+          "title": "The Sift (Minecraft Wiki)",
+          "body": "The vanilla dimension: the 2027 release window, the islands and the pink vegetation blocks."
+        },
+        {
+          "title": "The Sift, Dungeons II (Minecraft Wiki)",
+          "body": "The playable counterpart: soul blocks, the Illager High Council and the two ways into its dimension."
+        },
+        {
+          "title": "Minecraft Live September 2026 recap (Minecraft Wiki)",
+          "body": "The reveal recording every September 26, 2026 row in the table."
         }
       ]
     },
