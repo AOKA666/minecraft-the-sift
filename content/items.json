@@ -2,7 +2,7 @@
   "title": "The Sift Items — Uses and How to Get Them | Minecraft the Sift",
   "description": "Every item The Sift adds or drops, with where it comes from and how you get it: pink vegetation blocks and soul blocks now, blub drops once Mojang documents them.",
   "h1": "The Sift Items — Uses and How to Get Them",
-  "heroText": "The Sift's item list is short today: the dimension brings pink vegetation blocks to vanilla Minecraft in 2027, and its soul blocks live inside Minecraft Dungeons II right now. Everything else — including what the blub drops — is waiting on official documentation, and this page fills in the moment it exists.",
+  "heroText": "Minecraft the Sift items are few today, and every one of them is on this page: the dimension brings pink vegetation blocks to vanilla Minecraft in 2027, and its soul blocks sit inside Minecraft Dungeons II right now. Everything else — including what the blub drops — is waiting on official documentation, and this page fills in the moment it exists.",
   "ctas": [
     {
       "label": "Track the next update",
@@ -18,13 +18,27 @@
   "sections": [
     {
       "id": "answer",
-      "title": "What items The Sift adds",
-      "body": "Two item families are confirmed. In Minecraft Dungeons II, the Illager High Council harvests soul blocks and soul power from the dimension to build its army of soul-corrupted beasts. In vanilla, the announced feature set names pink vegetation blocks covering the Sift's islands — crafting uses for them have not been shown yet."
+      "title": "What items The Sift adds now",
+      "body": "Two item families are confirmed. In Minecraft Dungeons II, the Illager High Council harvests soul blocks and soul power from the dimension to build its army of soul-corrupted beasts. In vanilla, the announced feature set names pink vegetation blocks covering the Sift's islands — crafting uses for them have not been shown yet.",
+      "items": [
+        {
+          "title": "Pink vegetation blocks",
+          "body": "Vanilla Minecraft, arriving with the dimension in 2027. They cover the Sift's islands; what you craft with them is not announced."
+        },
+        {
+          "title": "Soul blocks and soul power",
+          "body": "Minecraft Dungeons II, today. The Illager High Council strips them out of The Sift to fuel its soul-corrupted beasts."
+        },
+        {
+          "title": "Drops still undocumented",
+          "body": "The blub and the soul-corrupted beasts are confirmed creatures, but Mojang has published no drops for either. This page labels them, never invents them."
+        }
+      ]
     },
     {
       "id": "item-table",
-      "title": "Item table",
-      "body": "Rows marked community-only name something the sources mention without documenting it — the item is real, the detail is not published. Nothing on this page is guesswork: an undocumented drop is labeled, not invented.",
+      "title": "Item table: status and sources",
+      "body": "Every row of this Minecraft the Sift items table carries its own last-checked date and a source link, so you can trace each item back to where it was announced. Facts come from the Minecraft Wiki's articles on The Sift and its Minecraft Dungeons II counterpart, plus the Minecraft Live September 2026 recap. Rows marked community-only name something the sources mention without documenting it — the item is real, the detail is not published. Nothing here is guesswork: an undocumented drop is labeled, not invented.",
       "table": {
         "caption": "Known and expected Sift items",
         "columns": [
@@ -66,6 +80,36 @@
           },
           {
             "cells": [
+              "Ancient city portal",
+              "Minecraft Dungeons II",
+              "One of the two ways into the Dungeons II Sift, which sits deep beneath the surface near the Deep Dark and ancient cities",
+              "working"
+            ],
+            "status": "working",
+            "recordKey": "sift-ancient-city-portal",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+          },
+          {
+            "cells": [
+              "Grand Illusioner's staff",
+              "Minecraft Dungeons II",
+              "Creates the dimensional rifts into The Sift — the other way in",
+              "working"
+            ],
+            "status": "working",
+            "recordKey": "sift-grand-illusioners-staff",
+            "evidenceRefs": [
+              "ev_010"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+          },
+          {
+            "cells": [
               "Blub mob drops",
               "Vanilla The Sift",
               "The blub is confirmed but its drops are not documented yet",
@@ -93,76 +137,90 @@
       }
     },
     {
-      "id": "sources",
-      "title": "Sources",
-      "body": "Facts on this page come from the Minecraft Wiki's articles on The Sift, its Minecraft Dungeons II counterpart, and the Minecraft Live September 2026 recap. Each table row carries its own source link and the date it was checked."
+      "id": "pink-vegetation",
+      "title": "How you get pink vegetation blocks",
+      "body": "There is exactly one route to them, and it has not opened yet.",
+      "items": [
+        {
+          "title": "Wait for the 2027 vanilla update",
+          "body": "The blocks are part of The Sift itself, announced at Minecraft Live on September 26, 2026 and coming to Java and Bedrock within 2027. Vanilla Minecraft has no way to obtain them today."
+        },
+        {
+          "title": "Find them growing on the islands",
+          "body": "The reveal showed the Sift's sky-like islands covered in pink vegetation, so the blocks generate with the world there, the way plants do in every other dimension."
+        },
+        {
+          "title": "Crafting uses are not announced",
+          "body": "Mojang's reveal covered the dimension, its islands and the blub, but showed no recipes for the new blocks. Expect uses with the 2027 patch notes, tracked on the [updates changelog](/update/)."
+        }
+      ]
     },
     {
-      "id": "sift-items-directory",
-      "title": "Items",
-      "body": "",
-      "table": {
-        "columns": [
-          "Name",
-          "type",
-          "game",
-          "access",
-          "native-mobs"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "The Sift (Minecraft Dungeons II)",
-              "dimension",
-              "Minecraft Dungeons II",
-              "ancient city portal or dimensional rifts created by the Grand Illusioner's staff",
-              "blubs, echo golems, and singers"
-            ],
-            "recordKey": "rec_the-sift-minecraft-dungeons-ii",
-            "evidenceRefs": [
-              "ev_010"
-            ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
-            "observedAt": "2026-12-14T08:13:16.781Z"
-          },
-          {
-            "cells": [
-              "The Sift",
-              "upcoming dimension",
-              "",
-              "",
-              ""
-            ],
-            "recordKey": "rec_the-sift",
-            "evidenceRefs": [
-              "ev_011"
-            ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
-            "observedAt": "2026-12-14T08:13:16.781Z"
-          },
-          {
-            "cells": [
-              "History",
-              "",
-              "",
-              "",
-              ""
-            ],
-            "recordKey": "rec_history",
-            "evidenceRefs": [
-              "ev_011"
-            ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift",
-            "observedAt": "2026-12-14T08:13:16.781Z"
-          }
-        ]
-      }
+      "id": "soul-power",
+      "title": "Soul blocks and soul power in Dungeons II",
+      "body": "In Minecraft Dungeons II, The Sift is not a scenic addition — it is a resource the villains are strip-mining.",
+      "items": [
+        {
+          "title": "Where the dimension sits",
+          "body": "Deep beneath the surface, near the Deep Dark and the ancient cities — which is why the ancient city portal is one way in."
+        },
+        {
+          "title": "Who is harvesting it",
+          "body": "The Illager High Council — the Prime Enchanter, the Grand Illusioner and the Supreme Evoker — pulls soul blocks and soul power out of the dimension to build an army of soul-corrupted beasts."
+        },
+        {
+          "title": "How you get in",
+          "body": "Through the ancient city portal or through dimensional rifts created by the Grand Illusioner's staff. Both routes sit in the table above, with sources."
+        },
+        {
+          "title": "What lives there",
+          "body": "Blubs, echo golems and singers are native to the Dungeons II Sift; your first stop is Singer's Meadow and the Lost Harmonies core quest. The [mob list](/mobs/) tracks each creature."
+        }
+      ]
+    },
+    {
+      "id": "blub-drops",
+      "title": "What the blub drops (undocumented)",
+      "body": "The blub is the one new mob Mojang named at the September 2026 reveal, and it is also this page's biggest open question.",
+      "items": [
+        {
+          "title": "Confirmed so far",
+          "body": "The blub exists, belongs to The Sift, and was announced at Minecraft Live in September 2026. That is the full official record."
+        },
+        {
+          "title": "Not documented yet",
+          "body": "No drops, no behavior, no items. The table keeps the blub's row marked community-only until an official source fills it in."
+        },
+        {
+          "title": "Where the answer lands",
+          "body": "Here and in the lookup tool at the same time. When Mojang documents the drop, the row gets a dated source and the tool finds it — one search, current status."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions about Sift items"
+    },
+    {
+      "id": "try-lookup",
+      "title": "Try the Sift lookup",
+      "body": "Everything on this page lives in the [Sift lookup](/#overview-tables) on the home page: type a name — an item, a mob or an update — and the tool returns the row itself with its status, the date it was checked and its source link.",
+      "items": [
+        {
+          "title": "One search, the whole record",
+          "body": "The lookup spans the item table, the mob list and the changelog, so a single query answers where an item comes from and whether its status is current."
+        },
+        {
+          "title": "Answers that date themselves",
+          "body": "Every result shows when it was last checked and links its source, so you always know whether you are reading an announcement or a placeholder."
+        }
+      ]
     }
   ],
   "faq": [
     {
       "question": "Can I get Sift items in vanilla Minecraft today?",
-      "answer": "No. Vanilla Minecraft does not contain The Sift until some point in 2027, so none of its items — including the pink vegetation blocks — can be obtained in a normal survival world today. They appear with the update that adds the dimension."
+      "answer": "No. Vanilla Minecraft does not contain The Sift until some point in 2027, so none of the Minecraft the Sift items — including the pink vegetation blocks — can be obtained in a normal survival world today. They appear with the update that adds the dimension."
     },
     {
       "question": "What does the blub drop?",

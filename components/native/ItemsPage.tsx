@@ -1,11 +1,11 @@
 // The Sift items page: a guide to the item record — the page teaches the
-// task, shows the full record table, the wiki directory, the questions and
-// the sources, and hands the reader to the lookup tool on its own page
-// (home), so the tool lives in one place.
+// task, shows one item table with a checked date and source per row, the
+// deep dives behind it, the questions, and hands the reader to the lookup
+// tool on its own page (home), so the tool lives in one place.
 import { inline } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import { FaqSection, contentWords, renderContentSection } from "./ContentSections";
+import { contentWords, renderContentSection } from "./ContentSections";
 import type { NativeRouteProps } from "./registry";
 
 export default function ItemsPage({ route, content, config }: NativeRouteProps) {
@@ -37,7 +37,6 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
             index,
           }),
         )}
-        {content.faq?.length ? <FaqSection id="faq" title={t.faqHeading} items={content.faq} /> : null}
         <div className="closing-row">
           <a className="text-action" href="/#overview-tables">
             {t.closingSearchSift}
