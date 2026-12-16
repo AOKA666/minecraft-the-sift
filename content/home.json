@@ -148,15 +148,15 @@
       "items": [
         {
           "title": "Honeycomb Fields",
-          "body": "The one Sift location name on the community wiki, from the Dungeons II version. Its stats and layout are [unconfirmed on that page](https://minecraft.fandom.com/wiki/Honeycomb_Fields), so no spawn data is claimed here."
+          "body": "The one Sift location name on the community wiki — Dungeons II only, with [stats unconfirmed on its page](https://minecraft.fandom.com/wiki/Honeycomb_Fields)."
         },
         {
           "title": "What happens at release",
-          "body": "When the first snapshot carries the Sift, spawn locations — where the portal drops you and which structures generate — go into the mobs and items pages with per-row check dates."
+          "body": "The first snapshot carrying the Sift sends spawn data to the mobs and items pages, dated per row."
         },
         {
           "title": "Until then",
-          "body": "The [update log](/update/) is the page to watch: the entry that first names a snapshot with Sift content is the signal that location data is coming."
+          "body": "Watch the [update log](/update/): its first Sift-snapshot entry is the signal location data is coming."
         }
       ]
     },
