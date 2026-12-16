@@ -146,7 +146,13 @@ export default function LookupTool({ id, variant, dataset, labels, locale, capti
       return;
     }
     setError("");
-    if (withWorking) setPhase("working");
+    if (withWorking) {
+      setPhase("working");
+      // Yield so the working state commits as its own render before the
+      // (instant, local) result: the measurement kit reports from data-state
+      // and needs to see idle → working → success, else neither event fires.
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    }
     const values: Record<string, CapabilityValue> = { query: nextQuery, statusFilter: nextStatus };
     const res = await runner(values, { params: CONTRACT_PARAMS[variant], dataset });
     setResult(res);
