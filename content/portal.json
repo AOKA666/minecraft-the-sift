@@ -2,7 +2,7 @@
   "title": "Minecraft the Sift Portal Guide: How to Get There",
   "description": "Minecraft the Sift portal guide: every confirmed portal material and step, dated and sourced — and what to prepare while the vanilla recipe is unconfirmed.",
   "h1": "The Sift Portal Guide: How to Get There",
-  "heroText": "This Minecraft the Sift portal guide exists because searches for how to get to The Sift mostly return mods and guesses. The [Sift lookup on the home page](/#overview-tables) keeps every material fact in one place: filter it to Confirmed or Community-only to see each item's check date and source, and the sections that follow separate what Mojang has said from what the community claims.",
+  "heroText": "This Minecraft the Sift portal guide exists because searches for how to get to The Sift mostly return mods and guesses. The [Sift lookup on the home page](/#overview-tables) keeps every material fact in one place — filter it to Confirmed or Community-only — and the sections that follow separate what Mojang has said from what the community claims.",
   "ctas": [
     {
       "label": "Check the confirmed mob list",
@@ -24,7 +24,7 @@
     {
       "id": "materials",
       "title": "The Sift portal materials, checked and sourced",
-      "body": "The table below is this page's check record: every row carries the date it was last verified and the source it was verified against — the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026. To check any portal material's confirmed status and source yourself, open the [Sift lookup on the home page](/#overview-tables) and filter it to Confirmed or Community-only. The table and the lookup are updated the same day Mojang names the blocks.",
+      "body": "No portal material has a confirmed name yet — the straight answer above records the announcement that skipped them. To check any material's confirmed status yourself, open the [Sift lookup on the home page](/#overview-tables) and filter it to Confirmed or Community-only; the table and the lookup are updated the same day Mojang names the blocks.",
       "table": {
         "caption": "What is confirmed about the Sift portal as of December 14, 2026",
         "columns": [
@@ -92,7 +92,7 @@
       "cells": [
        "The Sift is real and coming to vanilla Minecraft",
        "Mojang — announced at Minecraft Live, September 26, 2026",
-       "That is the entire official record on entry: no release date, no portal recipe, no travel method. The [Sift dimension overview](/dimension/) gathers the dimension's own confirmed record in one place."
+       "Mojang has not revised or extended it since the reveal; the [Sift dimension overview](/dimension/) gathers the dimension's own confirmed record in one place."
       ],
       "status": "working",
       "observedAt": "2026-12-14",
@@ -125,11 +125,11 @@
    "items": [
     {
      "title": "Official — said by Mojang",
-     "body": "The Sift is real and coming to vanilla Minecraft. That is the entire official record on entry: no release date, no portal recipe, no travel method. Every confirmed detail sits in the materials table above, and [the Sift dimension overview](/dimension/) gathers the dimension's own confirmed record in one place."
+     "body": "Said once at the live reveal and not repeated since — which is why nothing in it can be tested in a snapshot yet. [The Sift dimension overview](/dimension/) gathers the dimension's own confirmed record rather than expanding this one."
     },
     {
      "title": "Community-only — no Mojang source",
-     "body": "The [community wiki](https://minecraft.fandom.com/wiki/Honeycomb_Fields) names Honeycomb Fields from the Dungeons II version as the only Sift location on record so far, and community posts guess at portal blocks. A guess stays a guess until a snapshot or announcement confirms it, and the [update log](/update/) records that day first."
+     "body": "The [community wiki](https://minecraft.fandom.com/wiki/Honeycomb_Fields) names Honeycomb Fields from the Dungeons II version as the only Sift location on record, and community posts guess at portal blocks. Neither row above gains status until the [update log](/update/) records Mojang confirming it."
     }
    ]
   },
@@ -155,7 +155,7 @@
     {
       "id": "fake-portals",
       "title": "How to spot a fake portal tutorial",
-      "body": "Searches like “how to make the Sift portal in Minecraft” return confident tutorial videos. Every one of them opens the dimension only inside a mod, so know the tells before you follow one.",
+      "body": "Searches like “how to make the Sift portal in Minecraft” return confident tutorial videos; the straight answer above explains why none of them can be vanilla. Know the tells before you follow one.",
       "items": [
         {
           "title": "A download in the description",
@@ -174,7 +174,7 @@
     {
       "id": "dimension-short-answer",
       "title": "The Sift dimension: the short answer",
-      "body": "Is the Sift real? Yes. The Sift dimension is official: Mojang announced it at Minecraft Live on September 26, 2026, and the three rows below are that answer with a check date and a source on each. Whether you searched for the Sift Minecraft dimension or for a way into it, the facts are the same: it is not a mod and not fan-made — in Minecraft Dungeons II the Sift already has a playable debut version today, and it joins vanilla Java and Bedrock at some point within 2027. For the per-fact statuses behind this page, the [Sift lookup on the home page](/#overview-tables) is the site's check record. Before you repeat one of these answers in a forum post or a video comment, re-check it the way this page does: open the row's source link and scan the [update log](/update/) for anything newer — a row's status can flip to Expired the day Mojang revises the plan.",
+      "body": "Is the Sift real? Yes — the straight answer at the top of this page carries the announcement in full. To quote one of the answers below in a forum post or a video comment, open the row's linked source and copy its wording — your reply then stands on Mojang's record, not on a memory. Before you do, scan the [update log](/update/) for anything newer — a row's status can flip to Expired the day Mojang revises the plan.",
       "table": {
         "caption": "The Sift dimension in three checked rows",
         "columns": ["Question", "Answer"],
@@ -203,7 +203,7 @@
     {
       "id": "official-vs-mod",
       "title": "Official 2027 dimension vs the community mod",
-      "body": "Searches for “the Sift mod or official” have a one-word answer: official. The Sift is Mojang's own dimension, announced at Minecraft Live on September 26, 2026 and set for vanilla Java and Bedrock within 2027. Community mods named after the Sift are fan projects: they can only imitate it, and nothing a mod adds — portal recipes, maps, blocks — comes from Mojang or carries a check date. The table keeps the two records apart; each official row was verified against the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) on December 14, 2026.",
+      "body": "Searches for “the Sift mod or official” have a one-word answer: official — the straight answer's announcement is Mojang's own. What the announcement leaves out is what a mod can and cannot do: a community mod named after the Sift can only imitate it, and nothing a mod adds — portal recipes, maps, blocks — comes from Mojang or carries a check date. The table below keeps the two records apart, row by row.",
       "table": {
         "caption": "The official dimension and the community mod, side by side",
         "columns": ["Fact", "Official (Mojang)", "Community mods"],
@@ -233,7 +233,7 @@
     {
       "id": "inside-the-dimension",
       "title": "What is known inside the dimension",
-      "body": "The reveal and the Dungeons II debut put a short list of Sift details on the record, and everything beyond that list is still community-only. Each row below carries its check date and source; nothing here invents a portal, recipe or map mechanic the sources do not name. Verified against the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) on December 14, 2026, and re-checked after every announcement and patch.",
+      "body": "The reveal and the Dungeons II debut put a short list of Sift details on the record, and everything beyond that list is still community-only. Nothing here invents a portal, recipe or map mechanic the sources do not name.",
       "table": {
         "caption": "What the sources put inside the Sift dimension",
         "columns": ["What", "Detail"],
@@ -281,7 +281,7 @@
     {
       "id": "vanilla-timing",
       "title": "When does it reach vanilla Java and Bedrock?",
-      "body": "Within 2027. Mojang announced at Minecraft Live on September 26, 2026 that the Sift joins vanilla Minecraft on Java and Bedrock Editions at some point inside 2027 and has not named a patch or a date inside that window. Every specific date in circulation is community-only until the [update log](/update/) records Mojang saying it; the rows below were checked against the wiki on December 14, 2026.",
+      "body": "Within 2027 — the only window Mojang has given, and it has not placed a patch or a date inside it. Every specific date in circulation is community-only until the [update log](/update/) records Mojang saying it.",
       "table": {
         "caption": "The vanilla arrival, checked row by row",
         "columns": ["Timing fact", "Detail"],
@@ -311,7 +311,7 @@
     {
       "id": "play-sift-like-today",
       "title": "How to play something Sift-like today",
-      "body": "The dimension itself is not in vanilla Minecraft yet, so today's options are the debut game or a wait — with mods clearly labeled as imitations. None of the three routes below involves this site's money, an account or a download from us: the page carries no paywall and no upgrade. Facts checked December 14, 2026 against the wiki.",
+      "body": "The straight answer above says why vanilla has no route in yet, so today's options are the debut game or a wait — with mods clearly labeled as imitations. None of the three routes below involves this site's money, an account or a download from us: the page carries no paywall and no upgrade.",
       "items": [
         {
           "title": "Play the debut version in Minecraft Dungeons II",
@@ -319,7 +319,7 @@
         },
         {
           "title": "Wait for the free 2027 vanilla update",
-          "body": "The real dimension arrives in vanilla Java and Bedrock within 2027 as part of Minecraft itself — no mod, no purchase and no sign-up involved. The preparation steps above get a world ready for it."
+          "body": "When the update lands it arrives as part of Minecraft itself — no mod, no purchase, no sign-up. The preparation steps above get a world ready for it."
         },
         {
           "title": "Treat Sift mods as imitations",
@@ -349,15 +349,15 @@
     {
       "id": "dimension-questions",
       "title": "Questions about the Sift dimension",
-      "body": "Short answers to the questions this dimension gets asked most, each resting on the check record above (Minecraft Wiki page on The Sift, read December 14, 2026).",
+      "body": "Short answers to the questions this dimension gets asked most.",
       "items": [
         {
           "title": "Is the Sift real?",
-          "body": "Yes. Mojang announced the Sift dimension at Minecraft Live on September 26, 2026 — it is official, not fan-made."
+          "body": "Yes — official, not fan-made; the straight answer at the top carries the announcement in full."
         },
         {
           "title": "Is the Sift a mod or official?",
-          "body": "Official. It comes to vanilla Java and Bedrock within 2027; community mods can only imitate it."
+          "body": "Official. The official-vs-mod table above splits Mojang's record from the imitations."
         },
         {
           "title": "Is the Sift in Minecraft Dungeons II?",
@@ -365,7 +365,7 @@
         },
         {
           "title": "What is inside the Sift dimension?",
-          "body": "On the record so far: islands covered in pink vegetation blocks and the blub mob from the reveal, plus the Dungeons II locations above. Vanilla world generation is not confirmed."
+          "body": "On the record so far: islands covered in pink vegetation blocks and the blub mob from the reveal, plus the Dungeons II locations above. What is still community-only is listed on the [dimension page](/dimension/)."
         },
         {
           "title": "When does the Sift dimension reach Java and Bedrock?",
@@ -380,7 +380,7 @@
       "items": [
         {
           "title": "What are the Sift portal materials?",
-          "body": "None are confirmed. Mojang has not named the blocks, so the materials table above tracks what is verified and what is only a community claim — filter the [Sift lookup on the home page](/#overview-tables) to Confirmed or Community-only to see each row's check date and source."
+          "body": "None are confirmed. The [materials table](#materials) above collects what the sources do say, and the [Sift lookup on the home page](/#overview-tables) filters the same facts to Confirmed or Community-only."
         },
         {
           "title": "Does the Sift portal work the same on Java and Bedrock?",
@@ -388,11 +388,11 @@
         },
         {
           "title": "Do I need mods to visit The Sift?",
-          "body": "No, and no mod is needed after release either: The Sift comes to vanilla Minecraft on both Java and Bedrock. Mods made before release can only imitate it, not open the real dimension."
+          "body": "No — and no mod after release either; the official-vs-mod table above covers who makes the real dimension and who makes the imitations."
         },
         {
           "title": "Will there be a portal frame to build?",
-          "body": "Almost certainly, since Minecraft dimensions are entered through portals, but only community pages name the blocks so far. The materials table above is updated the moment Mojang names them."
+          "body": "Almost certainly, since Minecraft dimensions are entered through portals — but only community pages name the blocks so far."
         },
         {
           "title": "Where should I check when portal news drops?",
@@ -403,11 +403,11 @@
     {
       "id": "sources",
       "title": "Check records and sources",
-      "body": "This page keeps a check record for everything it states:",
+      "body": "The documents and image credits behind this page's facts:",
       "items": [
         {
           "title": "Checked source",
-          "body": "Every Minecraft the Sift portal fact on this page comes from the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026, and from the Minecraft Live 2026 announcement it records. The per-row check record — the date each fact was verified and the page it was verified against — sits in the materials table above, and the Sift lookup on the home page carries the same dates."
+          "body": "The [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) and the Minecraft Live 2026 announcement it records. Corrections and source tips go through the [contact page](/contact/)."
         },
         {
           "title": "About the image",
