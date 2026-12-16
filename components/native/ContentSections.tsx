@@ -46,11 +46,20 @@ function columnMentions(columns: string[], pattern: RegExp): boolean {
 }
 
 /** The checked date under a table, unless the section's own text already
- * names that date (the content copy usually leads with it). */
-function dateNote(body: string, iso: string | undefined, checked: string, locale: string) {
+ * names that date (the content copy usually leads with it) or an earlier
+ * section on the page has already said it — one date, said once. */
+function dateNote(
+  body: string,
+  iso: string | undefined,
+  checked: string,
+  locale: string,
+  seenDates?: Set<string>,
+) {
   if (!iso) return null;
+  if (seenDates?.has(iso)) return null;
   const month = MONTHS[Number(iso.slice(5, 7)) - 1];
   const alreadySaid = body.includes(iso) || (month ? body.toLowerCase().includes(month.toLowerCase()) : false);
+  seenDates?.add(iso);
   if (alreadySaid) return null;
   return (
     <p className="table-note">
@@ -149,14 +158,15 @@ export function renderContentSection(
     stamp?: string;
     index: number;
     hideTable?: boolean;
+    seenDates?: Set<string>;
   },
 ) {
-  const { content, words, locale, image, ctas, stamp, hideTable } = opts;
+  const { content, words, locale, image, ctas, stamp, hideTable, seenDates } = opts;
   const lead = section.body ?? undefined;
   const table = section.table;
 
   if (table) {
-    const note = dateNote(section.body, table.lastCheckedAt, words.checked, locale);
+    const note = dateNote(section.body, table.lastCheckedAt, words.checked, locale, seenDates);
     if (section.id === "changelog") {
       return (
         <Section key={section.id} id={section.id} title={section.title} lead={lead}>

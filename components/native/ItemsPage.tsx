@@ -12,6 +12,8 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
   const words = contentWords(t);
+  // One "last checked" date said once per page, under the first table that carries it.
+  const seenDates = new Set<string>();
 
   return (
     <>
@@ -35,6 +37,7 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
             locale,
             ctas: section.id === "answer" ? content.ctas : undefined,
             index,
+            seenDates,
           }),
         )}
         <div className="closing-row">

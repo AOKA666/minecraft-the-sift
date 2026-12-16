@@ -207,6 +207,7 @@ p, li {
 }
 .lead, .ss-lead {
   max-inline-size: var(--ss-lead, 880px);
+  text-wrap: balance;
 }
 .fact-list {
   list-style: none;
