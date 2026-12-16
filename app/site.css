@@ -323,7 +323,9 @@ html {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 10px 14px;
+  /* No left padding: the closing row's links sit flush with every section's
+     left edge, not 14px inside it (1440px audit, 2026-12-16). */
+  padding: 10px 14px 10px 0;
   color: var(--accent-ink);
   font-weight: 700;
   text-decoration: underline;

@@ -52,6 +52,9 @@ export default function MobsPage({ route, content, config }: NativeRouteProps) {
           <a className="text-action" href="/#overview-tables">
             {t.closingSearchSift}
           </a>
+          <a className="text-action" href="/dimension/">
+            The Sift dimension overview
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

@@ -53,6 +53,9 @@ export default function PortalPage({ route, content, config }: NativeRouteProps)
           <a className="text-action" href="/mobs/">
             {t.closingPortalWait}
           </a>
+          <a className="text-action" href="/dimension/">
+            The Sift dimension overview
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

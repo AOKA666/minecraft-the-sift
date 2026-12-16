@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-16 · Roadmap from owner's ChatGPT plan: after the five content pages, add dimension/biomes/blocks pages as facts get confirmed; interactive tools (seed map, biome finder, crafting calculator, portal calculator) only once Moja — why: Owner supplied a planning document and asked the site to follow it. (from dijiang:turn_1496547d1f2d409a97a7)
 
 ## Open issues
 _(none yet)_
