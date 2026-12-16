@@ -145,10 +145,13 @@ html {
   color: var(--accent);
   margin: 0;
 }
-.hero-intro {
+/* main raises the specificity one step so the site's 66ch measure beats the frame's
+   .ss-hero-intro > * (80ch), which resolves wider on step-0 type (~92 chars a line,
+   1440px audit) and loses the next line's start. */
+main .hero-intro {
   margin: 0;
   color: var(--text-muted);
-  max-width: 66ch;
+  max-inline-size: 66ch;
   font-size: 1.05rem;
 }
 
@@ -266,6 +269,13 @@ html {
    Give main the same step and the lines coincide; children that need another size set their own. */
 :where(main) {
   font-size: var(--step-0);
+}
+/* The hero already carries a full --ss-section in its padding-block-end; the kit's
+   zero-start rule (frame.css .ss-section + .ss-section) only covers section pairs, so
+   the first section after a hero doubled the token to ~166px (1440px audit). Give that
+   pair the same zero-start the kit gives every later pair. */
+.ss-hero + .ss-section:not(.ss-band) {
+  padding-block-start: 0;
 }
 .closing-row {
   display: grid;

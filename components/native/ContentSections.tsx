@@ -180,6 +180,9 @@ export function renderContentSection(
             showSource={!columnMentions(table.columns, /source/i) && rows.some((row) => Boolean(row.sourceUrl))}
           />
         ) : null}
+        {section.items?.length ? (
+          <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
+        ) : null}
         {note}
       </Section>
     );
