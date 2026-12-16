@@ -29,7 +29,7 @@ export function SiteHeader({
     <header className="site-header">
       <SiteEvents />
       <a className="skip-link" href="#main">
-        {t.skipToContent}
+        {route.navLabel ? `${t.skipToContent} — ${route.navLabel}` : t.skipToContent}
       </a>
       <div className="wrap header-bar">
         <a className="brand" href="/" aria-label={config.brandName}>

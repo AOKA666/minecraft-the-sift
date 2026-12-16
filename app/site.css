@@ -196,19 +196,34 @@ main .hero-intro {
   gap: var(--space-l, 40px);
   align-items: start;
 }
+/* Reading rhythm, shared across every page: headings break between
+   phrases, paragraphs and list items keep their last line from orphaning,
+   and leads hold one measure (the layout kit's --ss-lead token). */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+p, li {
+  text-wrap: pretty;
+}
+.lead, .ss-lead {
+  max-inline-size: var(--ss-lead, 880px);
+}
 .fact-list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 14px;
+  gap: 10px;
 }
 .fact-list li {
   display: grid;
-  grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
-  gap: 2px 18px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  padding-block-end: 12px;
+  border-block-end: 1px solid var(--line, rgba(15, 18, 25, 0.14));
 }
 .fact-list strong {
+  display: block;
   font-weight: 700;
 }
 .fact-list span {

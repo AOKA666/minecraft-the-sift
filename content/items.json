@@ -36,7 +36,7 @@
       ]
     },
     {
-      "id": "sift-items-directory",
+      "id": "item-table",
       "title": "Item table: status and sources",
       "body": "Every row of this Minecraft the Sift items table carries its own last-checked date and a source link, so you can trace each item back to where it was announced. Facts come from the Minecraft Wiki's articles on The Sift and its Minecraft Dungeons II counterpart, plus the Minecraft Live September 2026 recap. Rows marked community-only name something the sources mention without documenting it — the item is real, the detail is not published. Nothing here is guesswork: an undocumented drop is labeled, not invented.",
       "table": {
