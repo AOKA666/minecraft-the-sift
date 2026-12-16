@@ -266,6 +266,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-14"
+    },
+    {
+      "path": "/dimension/",
+      "contentKey": "dimension",
+      "role": "guide",
+      "title": "The Sift Dimension in Minecraft — Confirmed Facts & Unknowns",
+      "description": "Every confirmed fact about the Sift dimension in Minecraft, each with a source and check date — plus what is still community-only, from release date to biomes.",
+      "index": true,
+      "navLabel": "Dimension",
+      "lastModified": "2026-12-16",
+      "canonical": "/dimension/"
     }
   ],
   "nav": [
@@ -282,6 +293,10 @@
     {
       "label": "Guides",
       "items": [
+        {
+          "label": "Dimension",
+          "href": "/dimension/"
+        },
         {
           "label": "Mobs",
           "href": "/mobs/"
@@ -1810,6 +1825,10 @@
         {
           "label": "Portal Guide",
           "href": "/portal/"
+        },
+        {
+          "label": "Dimension",
+          "href": "/dimension/"
         },
         {
           "label": "Mobs",
