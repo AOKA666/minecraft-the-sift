@@ -1875,6 +1875,7 @@
   "attribution": false,
   "analyticsTags": {
     "ga4": "G-KXX9W951Y0",
+    "cloudflare": "6e4940d9206e4a49be5fd6a30bb6a7fb",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "thesift.online"
