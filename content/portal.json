@@ -174,11 +174,10 @@
     {
       "id": "dimension-short-answer",
       "title": "The Sift dimension: the short answer",
-      "body": "Is the Sift real? Yes. The Sift dimension is official: Mojang announced it at Minecraft Live on September 26, 2026, and the three rows below are that answer with a check date and a source on each. Whether you searched for the Sift Minecraft dimension or for a way into it, the facts are the same: it is not a mod and not fan-made — in Minecraft Dungeons II the Sift already has a playable debut version today, and it joins vanilla Java and Bedrock at some point within 2027. For the per-fact statuses behind this page, the [Sift lookup on the home page](/#overview-tables) is the site's check record.",
+      "body": "Is the Sift real? Yes. The Sift dimension is official: Mojang announced it at Minecraft Live on September 26, 2026, and the three rows below are that answer with a check date and a source on each. Whether you searched for the Sift Minecraft dimension or for a way into it, the facts are the same: it is not a mod and not fan-made — in Minecraft Dungeons II the Sift already has a playable debut version today, and it joins vanilla Java and Bedrock at some point within 2027. For the per-fact statuses behind this page, the [Sift lookup on the home page](/#overview-tables) is the site's check record. Before you repeat one of these answers in a forum post or a video comment, re-check it the way this page does: open the row's source link and scan the [update log](/update/) for anything newer — a row's status can flip to Expired the day Mojang revises the plan.",
       "table": {
         "caption": "The Sift dimension in three checked rows",
         "columns": ["Question", "Answer"],
-        "lastCheckedAt": "2026-12-14",
         "rows": [
           {
             "cells": ["Is the Sift real?", "Yes — announced by Mojang at Minecraft Live on September 26, 2026."],
