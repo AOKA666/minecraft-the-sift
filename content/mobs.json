@@ -22,7 +22,7 @@
       "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors."
     },
     {
-      "id": "sift-mobs-directory",
+      "id": "mob-table",
       "title": "Mob table: status, game, last checked",
       "body": "One row per mob, with the game it appears in, its behavior, its classification, its role, the date the row was last checked and the source each status rests on. Blub carries the confirmed chip because Mojang named it on stage; every Dungeons II row rests on the community wiki page for that game until an official source documents it. This is how every Minecraft the Sift mobs row here is graded — announcement or one wiki page, never a rumor.",
       "table": {
