@@ -12,6 +12,8 @@ export default function DimensionPage({ route, content, config }: NativeRoutePro
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
   const words = contentWords(t);
+  // One "last checked" date said once per page, under the first table that carries it.
+  const seenDates = new Set<string>();
 
   return (
     <>
@@ -38,6 +40,7 @@ export default function DimensionPage({ route, content, config }: NativeRoutePro
             words,
             locale,
             index,
+            seenDates,
           }),
         )}
         {content.faq?.length ? <FaqSection id="faq" title={t.faqHeading} items={content.faq} /> : null}

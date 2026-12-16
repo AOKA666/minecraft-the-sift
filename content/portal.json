@@ -174,7 +174,7 @@
     {
       "id": "dimension-short-answer",
       "title": "The Sift dimension: the short answer",
-      "body": "Is the Sift real? Yes — the straight answer at the top of this page carries the announcement in full. To quote one of the answers below in a forum post or a video comment, open the row's linked source and copy its wording — your reply then stands on Mojang's record, not on a memory. Before you do, scan the [update log](/update/) for anything newer — a row's status can flip to Expired the day Mojang revises the plan.",
+      "body": "Is the Sift real? Yes. To quote one of the answers below in a forum post or a video comment, open the row's linked source and copy its wording — your reply then stands on Mojang's record, not on a memory. Before you do, scan the [update log](/update/) for anything newer — a row's status can flip to Expired the day Mojang revises the plan.",
       "table": {
         "caption": "The Sift dimension in three checked rows",
         "columns": ["Question", "Answer"],

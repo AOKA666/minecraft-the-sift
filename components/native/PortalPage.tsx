@@ -17,6 +17,8 @@ export default function PortalPage({ route, content, config }: NativeRouteProps)
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
   const words = contentWords(t);
+  // One "last checked" date said once per page, under the first table that carries it.
+  const seenDates = new Set<string>();
 
   return (
     <>
@@ -44,6 +46,7 @@ export default function PortalPage({ route, content, config }: NativeRouteProps)
             locale,
             image: section.id === "answer" ? content.hero : undefined,
             index,
+            seenDates,
           }),
         )}
         <div className="closing-row">
