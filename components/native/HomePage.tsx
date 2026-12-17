@@ -1,10 +1,14 @@
+// The Sift home: one page that answers "what is the Sift", dates every
+// official mention, separates the Mojang dimension from the Mielon mod,
+// and hands the visitor the fact checker — 5 rows, each with a check date
+// and a source link — before pointing on to the rest of the site.
 import { Faq, inline, Points, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import type { PageContent } from "@/lib/content";
-import { formatDate } from "@/lib/format";
 import { uiStringsFor } from "@/lib/ui-strings";
+import ContentTable from "./ContentTable";
+import { contentWords } from "./ContentSections";
 import LookupTool, {
-  LookupTable,
   type LookupDataset,
   type LookupLabels,
   type LookupRow,
@@ -31,6 +35,7 @@ function buildDataset(section: SectionView | undefined): LookupDataset {
 export default function HomePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const locale = config.language || "en";
+  const words = contentWords(t);
   const tableSection = content.sections.find((section) => section.id === "overview-tables")!;
   const dataset = buildDataset(tableSection);
   const labels: LookupLabels = {
@@ -53,98 +58,72 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     sourceLink: t.toolSourceLink,
   };
 
-  const renderList = (items: SectionView["items"] | undefined) =>
-    items?.length ? (
-      <ul className="fact-list">
-        {items.map((item, index) => (
-          <li key={index}>
-            <strong>{item.title}</strong>
-            <span>{inline(item.body)}</span>
-          </li>
-        ))}
-      </ul>
-    ) : null;
-
   return (
     <>
       <SiteHeader config={config} route={route} />
       <main id="main">
         <div className="page-hero-shell">
           <div className="page-hero">
-            <h1 className="page-h1">{content.h1}</h1>
-            <LookupTool
-              id={tableSection.id}
-              variant="overview"
-              dataset={dataset}
-              labels={labels}
-              locale={locale}
-              caption={tableSection?.table?.caption}
-              captionHidden
-            />
+            <h1 className="display-line">{content.h1}</h1>
             {content.heroText ? <p className="hero-intro">{inline(content.heroText)}</p> : null}
+            <div className="cta-row">
+              <a className="btn btn-primary" href={`#${tableSection.id}`}>
+                {t.toolPageCta}
+              </a>
+            </div>
           </div>
         </div>
 
         {content.sections.map((section, index) => {
           const lead = section.body ?? undefined;
+          const points = section.items?.length
+            ? (
+              <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
+            )
+            : null;
 
-          if (section.id === "answer") {
+          if (section.id === "one-answer") {
             return (
-              <Section
-                key={section.id}
-                id={section.id}
-                title={section.title}
-                lead={lead}
-                aside={
-                  <div className="stamp-strip">
-                    <span className="stamp-big" data-checked="1">
-                      Checked {dataset.lastCheckedAt ? formatDate(dataset.lastCheckedAt, locale) : ""}
-                    </span>
-                  </div>
-                }
-              >
-                {renderList(section.items)}
-                {content.ctas?.length ? (
-                  <div className="cta-row">
-                    {content.ctas.map((cta, ctaIndex) => (
-                      <a key={cta.href} className={ctaIndex === 0 ? "btn btn-primary" : "btn btn-secondary"} href={cta.href}>
-                        {cta.label}
-                      </a>
-                    ))}
-                  </div>
-                ) : null}
+              <Section key={section.id} id={section.id} title={section.title} lead={lead}>
+                {points}
+                <figure className="site-figure">
+                  <SievePlate title={t.sieveTitle} />
+                </figure>
               </Section>
             );
+          }
+
+          if (section.id === "official-mentions") {
+            const table = section.table;
+            return table ? (
+              <Section key={section.id} id={section.id} title={section.title} lead={lead}>
+                <ContentTable
+                  caption={table.caption}
+                  columns={table.columns}
+                  rows={table.rows}
+                  words={words}
+                  locale={locale}
+                  showStatus={false}
+                  showChecked={false}
+                  showSource
+                />
+              </Section>
+            ) : null;
           }
 
           if (section.id === "overview-tables") {
-            const bodyHasDate = Boolean(
-              dataset.lastCheckedAt && (section.body ?? "").includes(dataset.lastCheckedAt),
-            );
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={lead}>
-                {section.items?.length ? (
-                  <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
-                ) : null}
-                {!bodyHasDate && dataset.lastCheckedAt ? (
-                  <p className="table-note">
-                    {t.toolLastChecked}{" "}
-                    <time dateTime={dataset.lastCheckedAt}>{formatDate(dataset.lastCheckedAt, locale)}</time>
-                  </p>
-                ) : null}
-              </Section>
-            );
-          }
-
-          if (section.id === "locations") {
-            return (
-              <Section key={section.id} id={section.id} title={section.title} band lead={lead}>
-                <div className="split-media">
-                  {renderList(section.items)}
-                  <figure className="site-figure">
-                    <SievePlate title={t.sieveTitle} />
-                  </figure>
-                </div>
+                {points}
+                <LookupTool
+                  id={section.id}
+                  variant="overview"
+                  dataset={dataset}
+                  labels={labels}
+                  locale={locale}
+                  caption={section.table?.caption}
+                  captionHidden
+                />
               </Section>
             );
           }
@@ -162,8 +141,8 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               <Section key={section.id} id={section.id} title={section.title} lead={lead}>
                 {section.items?.length ? (
                   <ul className="source-list">
-                    {section.items.map((item, index) => (
-                      <li key={index}>
+                    {section.items.map((item, itemIndex) => (
+                      <li key={itemIndex}>
                         <strong>{item.title}</strong>
                         {item.body ? <span>{" "}{inline(item.body)}</span> : null}
                       </li>
@@ -181,9 +160,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               title={section.title}
               lead={lead}
             >
-              {section.items?.length ? (
-                <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
-              ) : null}
+              {points}
             </Section>
           );
         })}

@@ -4,7 +4,7 @@
 // model has: the answer block (page picture, points, the page's calls to
 // action), a data table (or the update page's changelog ledger), a numbered
 // step list, the FAQ, the source list, and the default title + points block.
-import { Faq, inline, Points, Section } from "@/components/Layout";
+import { Faq, inline, pointColumns, Points, Section } from "@/components/Layout";
 import { formatDate } from "@/lib/format";
 import type { PageContent, PageCta, PageImage, PageSection, PageTable } from "@/lib/content";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -138,6 +138,27 @@ export function Figure({ image }: { image: PageImage }) {
   );
 }
 
+/** The kit's Points markup without its `.ss-set` wrapper: a section whose
+ * only child is the bare list itself counts as reading prose, so it carries
+ * `data-reading`, PageIndex mounts and its "On this page" entries jump to a
+ * real anchor (the owner's TOC finding on /mobs/ and /items/). The site's
+ * bare-list column rules in app/site.css keep the columns identical. */
+function BarePoints({ items }: { items: { title?: string; text?: string }[] }) {
+  if (!items.length) return null;
+  return (
+    <ul className="ss-points" data-columns={String(pointColumns(items.length))}>
+      {items.map((item, index) => (
+        <li key={index}>
+          <div className="ss-point">
+            {item.title ? <strong className="ss-point-title">{inline(item.title)}</strong> : null}
+            {item.text ? <span>{inline(item.text)}</span> : null}
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 /** A question set that lives outside the sections array (items, update). */
 export function FaqSection({ id, title, items }: { id: string; title: string; items: { question: string; answer: string }[] }) {
   return (
@@ -158,10 +179,12 @@ export function renderContentSection(
     stamp?: string;
     index: number;
     hideTable?: boolean;
+    barePoints?: boolean;
     seenDates?: Set<string>;
   },
 ) {
   const { content, words, locale, image, ctas, stamp, hideTable, seenDates } = opts;
+  const List = opts.barePoints ? BarePoints : Points;
   const lead = section.body ?? undefined;
   const table = section.table;
 
@@ -191,7 +214,7 @@ export function renderContentSection(
           />
         ) : null}
         {section.items?.length ? (
-          <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
+          <List items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
         ) : null}
         {note}
       </Section>
@@ -217,7 +240,7 @@ export function renderContentSection(
       >
         {image ? <Figure image={image} /> : null}
         {section.items?.length ? (
-          <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
+          <List items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
         ) : null}
         {ctas?.length ? (
           <div className="cta-row">
@@ -281,7 +304,7 @@ export function renderContentSection(
     <Section key={section.id ?? `section-${opts.index}`} id={section.id} title={section.title} lead={lead}>
       {image ? <Figure image={image} /> : null}
       {section.items?.length ? (
-        <Points items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
+        <List items={section.items.map((item) => ({ title: item.title, text: item.body ?? "" }))} />
       ) : null}
     </Section>
   );

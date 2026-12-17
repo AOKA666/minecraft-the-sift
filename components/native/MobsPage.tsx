@@ -36,6 +36,9 @@ export default function MobsPage({ route, content, config }: NativeRouteProps) {
             locale,
             index,
             seenDates,
+            // Bare point lists: their sections stay reading prose, so the
+            // page's "On this page" index generates real jump anchors.
+            barePoints: true,
           }),
         )}
         {content.ctas?.length ? (
@@ -53,7 +56,7 @@ export default function MobsPage({ route, content, config }: NativeRouteProps) {
         ) : null}
         <div className="closing-row">
           <a className="text-action" href="/#overview-tables">
-            {t.closingSearchSift}
+            {t.closingMobsLookup}
           </a>
           <a className="text-action" href="/dimension/">
             The Sift dimension overview

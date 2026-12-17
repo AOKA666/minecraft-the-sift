@@ -46,7 +46,7 @@ export default function DimensionPage({ route, content, config }: NativeRoutePro
         {content.faq?.length ? <FaqSection id="faq" title={t.faqHeading} items={content.faq} /> : null}
         <div className="closing-row">
           <a className="text-action" href="/#overview-tables">
-            Open the Sift lookup
+            {t.closingDimensionLookup}
           </a>
           <a className="text-action" href="/portal/">
             Read the portal guide

@@ -232,12 +232,12 @@ p, li {
 .fact-list strong {
   display: block;
   font-weight: 700;
-  line-height: 1.45;
+  line-height: 1.55;
 }
 .fact-list span {
   color: var(--text-muted);
   font-size: 0.97rem;
-  line-height: 1.45;
+  line-height: 1.55;
 }
 .band .fact-list span {
   color: var(--muted-dark);
@@ -569,4 +569,23 @@ main p {
   color: var(--secondary-ink);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Bare point lists (ContentSections' BarePoints) sit outside the .ss-set
+   container, so the kit's @container column rules never fire for them;
+   repeat the same two breakpoints as media queries so bare lists column
+   exactly like wrapped ones. */
+@media (min-width: 36rem) {
+  ul.ss-points[data-columns="2"],
+  ul.ss-points[data-columns="3"],
+  ol.ss-points[data-columns="2"],
+  ol.ss-points[data-columns="3"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 56rem) {
+  ul.ss-points[data-columns="3"],
+  ol.ss-points[data-columns="3"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }

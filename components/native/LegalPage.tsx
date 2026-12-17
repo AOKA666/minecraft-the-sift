@@ -28,7 +28,7 @@ export default function LegalPage({ route, content, config }: NativeRouteProps) 
         )}
         <div className="closing-row">
           <a className="text-action" href="/contact/">
-            {t.closingLegalContact}
+            {route.path && route.path.startsWith("/terms") ? "Questions about these terms? Contact the team." : t.closingLegalContact}
           </a>
         </div>
       </main>

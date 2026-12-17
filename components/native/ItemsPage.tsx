@@ -38,11 +38,14 @@ export default function ItemsPage({ route, content, config }: NativeRouteProps) 
             ctas: section.id === "answer" ? content.ctas : undefined,
             index,
             seenDates,
+            // Bare point lists: their sections stay reading prose, so the
+            // page's "On this page" index generates real jump anchors.
+            barePoints: true,
           }),
         )}
         <div className="closing-row">
           <a className="text-action" href="/#overview-tables">
-            {t.closingSearchSift}
+            {t.closingItemsLookup}
           </a>
         </div>
       </main>
