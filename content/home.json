@@ -18,9 +18,13 @@
   "sections": [
     {
       "id": "answer",
-      "title": "What is the Sift?",
-      "body": "The Sift is a Minecraft dimension that debuted in Minecraft Dungeons II and was announced for vanilla Minecraft on September 26, 2026, at Minecraft Live. Mojang confirmed both Java and Bedrock Editions will get it, with no release date attached yet, so this page holds the facts that are pinned down and flags the rest as unconfirmed.",
+      "title": "What is Minecraft the Sift?",
+      "body": "Minecraft the Sift is a Minecraft dimension Mojang announced for vanilla Java and Bedrock Editions on September 26, 2026, at [Minecraft Live](https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026). It first appeared in Minecraft Dungeons II, released September 2026 ([Wikipedia](https://en.wikipedia.org/wiki/Minecraft_Dungeons_II)). Mojang has not attached a release date: the Sift sits on the [upcoming-content list](https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition) of the current Java release line, so this page holds the facts that are pinned down and flags the rest as unconfirmed.",
       "items": [
+        {
+          "title": "Worked example: follow it from today's snapshot line",
+          "body": "Checked December 17, 2026: the latest Java release line is 26.4 \u201cDeep Freeze\u201d, and the Sift is on its upcoming-content list with no window. To follow confirmed news yourself, open that list, find the Sift entry, then watch the first Java snapshot line that follows it \u2014 the moment a snapshot names the Sift, this site's [update log](/update/) records it with a source and a check date. Watch for three things only: a snapshot number, a release window, or confirmed portal materials; portal recipes and mob names are still community guesswork until Mojang says them."
+        },
         {
           "title": "Portal guide",
           "body": "The steps to open the Sift portal, with the exact in-game labels, so you are not guessing at materials in a fresh snapshot. Start with the [Sift portal guide](/portal/)."
