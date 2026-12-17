@@ -333,7 +333,7 @@
     {
       "id": "how-checked",
       "title": "How every fact here is checked and dated",
-      "body": "Every fact on this page carries two things: the date it was last verified (December 14, 2026 across today's record) and the source it was verified against — the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) and the Minecraft Live 2026 announcement it records. Tables give the date and source per row, and the Sift lookup tool on the [home page](/#overview-tables) is the site's in-browser check sheet: every record shows a status and nothing you type there leaves your device. The page is re-checked after every Mojang announcement and patch, and the [update log](/update/) records what changed the day it happened.",
+      "body": "Every fact on this page carries two things: the date it was last verified (December 14, 2026 across today's record) and the source it was verified against, named with the check records at the end of this page. Tables give the date and source per row, and the Sift lookup tool on the [home page](/#overview-tables) is the site's in-browser check sheet: every record shows a status and nothing you type there leaves your device. The page is re-checked after every Mojang announcement and patch, and the [update log](/update/) records what changed the day it happened.",
       "items": [
         {
           "title": "Confirmed",
