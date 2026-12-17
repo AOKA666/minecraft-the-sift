@@ -348,9 +348,16 @@ p, li {
 }
 .step-list h3 {
   grid-column: 2;
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   font-size: 1.05rem;
   font-weight: 700;
+}
+/* One short scannable line per step: the number + title + this line give the
+   scan anchors; the prose under it carries the detail (1440px audit). */
+.step-list .step-do {
+  grid-column: 2;
+  margin: 0 0 4px;
+  font-weight: 600;
 }
 .step-list .prose {
   grid-column: 2;
