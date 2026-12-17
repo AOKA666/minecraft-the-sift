@@ -209,6 +209,12 @@ p, li {
   max-inline-size: var(--ss-lead, 880px);
   text-wrap: balance;
 }
+/* Point lists: the kit's related-gap (--ss-related, 18px at 1440px) between a
+   point's title line and its body pushed the first line pair past a 2.2 reading
+   rhythm; the tightest kit step keeps title and body reading as one block. */
+.ss-point {
+  gap: var(--space-3xs-2xs, 0.4rem);
+}
 .fact-list {
   list-style: none;
   margin: 0;
@@ -219,17 +225,19 @@ p, li {
 .fact-list li {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 2px;
-  padding-block-end: 12px;
+  gap: 0;
+  padding-block-end: 8px;
   border-block-end: 1px solid var(--line, rgba(15, 18, 25, 0.14));
 }
 .fact-list strong {
   display: block;
   font-weight: 700;
+  line-height: 1.45;
 }
 .fact-list span {
   color: var(--text-muted);
   font-size: 0.97rem;
+  line-height: 1.45;
 }
 .band .fact-list span {
   color: var(--muted-dark);
