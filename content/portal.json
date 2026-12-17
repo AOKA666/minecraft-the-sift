@@ -140,15 +140,18 @@
       "steps": [
         {
           "title": "Keep your survival world ready",
-          "body": "A new dimension usually means new risks and new loot. Full iron or diamond gear, spare food and a bed set your spawn point are cheap insurance for whatever the Sift asks of you when it arrives."
+          "action": "Full gear, spare food and a bed set for your spawn point.",
+          "body": "A new dimension usually means new risks and new loot, so that loadout is cheap insurance for whatever the Sift asks of you when it arrives."
         },
         {
           "title": "Watch the update log",
-          "body": "The moment Mojang gives a release date or names the portal materials, it goes on the [update log](/update/). Checking there beats rewatching the announcement."
+          "action": "Check the [update log](/update/) first.",
+          "body": "The moment Mojang gives a release date or names the portal materials, it goes on the update log — checking there beats rewatching the announcement."
         },
         {
           "title": "Learn the lineup before it lands",
-          "body": "When release details appear, the [mob list](/mobs/) and the [item guide](/items/) turn them into stats and drops you can plan around, so you walk in knowing what fights back and what to grab."
+          "action": "Read the [mob list](/mobs/) and the [item guide](/items/) before release day.",
+          "body": "When release details appear, they turn into stats and drops you can plan around, so you walk in knowing what fights back and what to grab."
         }
       ]
     },

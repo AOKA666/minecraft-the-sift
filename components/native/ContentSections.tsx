@@ -268,6 +268,7 @@ export function renderContentSection(
           {stepItems.map((item, itemIndex) => (
             <li key={itemIndex}>
               <h3>{item.title}</h3>
+              {item.action ? <p className="step-do">{inline(item.action)}</p> : null}
               {item.body ? <div className="prose">{inline(item.body)}</div> : null}
             </li>
           ))}
