@@ -53,9 +53,9 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     sourceLink: t.toolSourceLink,
   };
 
-  const renderList = (items: SectionView["items"] | undefined) =>
+  const renderList = (items: SectionView["items"] | undefined, variant?: "cards") =>
     items?.length ? (
-      <ul className="fact-list">
+      <ul className={variant === "cards" ? "fact-list fact-list--cards" : "fact-list"}>
         {items.map((item, index) => (
           <li key={index}>
             <strong>{item.title}</strong>
@@ -103,7 +103,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                   </div>
                 }
               >
-                {renderList(section.items)}
+                {renderList(section.items, "cards")}
                 {content.ctas?.length ? (
                   <div className="cta-row">
                     {content.ctas.map((cta, ctaIndex) => (
@@ -139,7 +139,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           if (section.id === "locations") {
             return (
               <Section key={section.id} id={section.id} title={section.title} band lead={lead}>
-                <div className="split-media">
+                <div className="split-media split-media--stack">
                   {renderList(section.items)}
                   <figure className="site-figure">
                     <SievePlate title={t.sieveTitle} />

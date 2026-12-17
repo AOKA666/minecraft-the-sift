@@ -196,6 +196,15 @@ main .hero-intro {
   gap: var(--space-l, 40px);
   align-items: start;
 }
+/* Stacking variant: the short text part leads above the long one and the
+   media spans the full measure, so no column is left empty beside it. */
+.split-media--stack {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-m, 24px);
+}
+.split-media--stack > * {
+  grid-column: 1 / -1;
+}
 /* Reading rhythm, shared across every page: headings break between
    phrases, paragraphs and list items keep their last line from orphaning,
    and leads hold one measure (the layout kit's --ss-lead token). */
@@ -228,16 +237,32 @@ p, li {
   gap: 0;
   padding-block-end: 8px;
   border-block-end: 1px solid var(--line, rgba(15, 18, 25, 0.14));
+  /* One body rhythm for the whole list, set once here: the point's title
+     line and its body both inherit it, so no reading block inside a list is
+     left tighter than the type system's body line height. */
+  line-height: 1.6;
+}
+/* Scannable variant for a list of long, titled items: each entry becomes its
+   own unit on the page (own surface, own title line) and the list lays out
+   in columns, so the reader takes one item at a time instead of a wall. */
+.fact-list--cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  gap: 14px;
+}
+.fact-list--cards li {
+  padding: 14px 16px;
+  border-block-end: 0;
+  border: 1px solid var(--line, rgba(15, 18, 25, 0.14));
+  border-radius: 12px;
+  background: var(--surface);
 }
 .fact-list strong {
   display: block;
   font-weight: 700;
-  line-height: 1.45;
 }
 .fact-list span {
   color: var(--text-muted);
   font-size: 0.97rem;
-  line-height: 1.45;
 }
 .band .fact-list span {
   color: var(--muted-dark);
