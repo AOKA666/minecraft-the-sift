@@ -206,7 +206,7 @@
     {
       "id": "official-vs-mod",
       "title": "Official 2027 dimension vs the community mod",
-      "body": "Searches for “the Sift mod or official” have a one-word answer: official — the straight answer's announcement is Mojang's own. What the announcement leaves out is what a mod can and cannot do: a community mod named after the Sift can only imitate it, and nothing a mod adds — portal recipes, maps, blocks — comes from Mojang or carries a check date. The table below keeps the two records apart, row by row.",
+      "body": "Searches for “the Sift mod or official” have a one-word answer: official — the straight answer's announcement is Mojang's own. What the announcement leaves out is what a mod can and cannot do: a community mod named after the Sift can only imitate it, and nothing a mod adds — portal recipes, maps, blocks — comes from Mojang or carries a check date. The table below keeps the two records apart, row by row, and the [mod and install guide](/mod/) takes the same question further: what The Sift actually is, how to get the official drop in Java Edition, and how to load a community imitation safely.",
       "table": {
         "caption": "The official dimension and the community mod, side by side",
         "columns": ["Fact", "Official (Mojang)", "Community mods"],

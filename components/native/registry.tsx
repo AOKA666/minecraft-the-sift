@@ -10,6 +10,7 @@ import DimensionPage from "./DimensionPage";
 import LegalPage from "./LegalPage";
 import ItemsPage from "./ItemsPage";
 import MobsPage from "./MobsPage";
+import ModPage from "./ModPage";
 import PortalPage from "./PortalPage";
 import UpdatePage from "./UpdatePage";
 
@@ -29,6 +30,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/dimension/": DimensionPage,
   "/cookies/": LegalPage,
   "/items/": ItemsPage,
+  "/mod/": ModPage,
   "/mobs/": MobsPage,
   "/portal/": PortalPage,
   "/privacy/": LegalPage,

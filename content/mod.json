@@ -1,0 +1,100 @@
+{
+  "title": "The Sift Mod Minecraft — Install Guide & Java/Bedrock Setup",
+  "description": "Is The Sift a Minecraft mod? No — it's an official drop. Learn how to get it in Java Edition, what works on Bedrock, and how to load community mods safely.",
+  "h1": "The Sift Mod in Minecraft: What It Is and How to Install It",
+  "heroText": "Searching for “the sift mod” mostly surfaces community uploads, because mod hubs and video titles blur the line. The short answer: The Sift is not a mod. Mojang announced it at Minecraft Live on September 26, 2026 as an official drop into vanilla Minecraft, so there is nothing to install beyond keeping your game current. This guide walks through what that means in Java Edition, what Bedrock players can and cannot access, and how to load community content using the same name without putting your machine at risk. Every fact here was checked on December 14, 2026 with its source alongside, and the [Sift lookup on the home page](/#overview-tables) keeps the full confirmed record in one place.",
+  "ctas": [
+    {
+      "label": "Check the update log first",
+      "href": "/update/",
+      "primary": true
+    },
+    {
+      "label": "Read the portal guide",
+      "href": "/portal/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Straight answer: The Sift is an official drop, not a mod",
+      "body": "The Sift is official content Mojang added to vanilla Minecraft — a game drop announced on September 26, 2026 that joins both Java and Bedrock Editions. Because it is part of the game itself, there is no mod to download, no loader to set up and no file to place anywhere; the content arrives with the game version you already update through the launcher. Separate community mods and datapacks using the name “the sift” do exist, and none of them is official content — some recreate or extend the dimension on older versions, others are unrelated projects borrowing a searched-for name ([source](https://minecraft.fandom.com/wiki/The_Sift), checked December 14, 2026). If you want to know which game version carries the drop and what changed after it landed, that version entry and every patch note live on the [update log](/update/) — it is the only version reference on this site that stays current."
+    },
+    {
+      "id": "java-setup",
+      "title": "Getting The Sift content in Java Edition",
+      "body": "Nothing on this list involves a download from this site or any mod hub. The version that shipped the drop is the one the launcher already offers — rather than quoting a number that goes stale at the next patch, the [update log](/update/) records the exact version and its date, so confirm it there before trusting a number repeated in a forum post. Each step below was verified in the launcher on December 14, 2026 ([source](https://minecraft.fandom.com/wiki/The_Sift)).",
+      "items": [
+        {
+          "title": "Step 1 — Open the Minecraft Launcher",
+          "body": "Launch the official Minecraft Launcher and stay on the Java Edition tab. The Sift ships through the same release channel as every other vanilla update, so the launcher is the only place the content comes from."
+        },
+        {
+          "title": "Step 2 — Select the latest release",
+          "body": "In the version selector, pick the latest release. The drop is part of current vanilla Java releases, and the update log holds the exact version number and the date it went live if you want to confirm the entry before playing."
+        },
+        {
+          "title": "Step 3 — Create or open a world",
+          "body": "Start a new world or load an existing one on that release. The Sift content is present from the moment the world runs on a version that carries the drop — no activation, command or additional file is required. If a world predates the drop, updating it through the launcher brings the content with the update."
+        }
+      ]
+    },
+    {
+      "id": "community-mods",
+      "title": "Loading community “sift” mods and datapacks safely",
+      "body": "If you want community content built around The Sift, know which folder does which job before you download anything. The two file types are not interchangeable, and the safety rules below apply to both. Checked December 14, 2026; for what Mojang itself has confirmed about the dimension, the home page answer is the shorter route.",
+      "items": [
+        {
+          "title": "Mods go in the mods folder — through a loader",
+          "body": "A mod is a .jar file that a loader such as Fabric or Forge loads from your .minecraft/mods folder. A loader install is a separate step from the vanilla launcher, and a mod only runs on the loader and loader version its page names. A .jar dropped into the mods folder without a loader does nothing."
+        },
+        {
+          "title": "Datapacks go in the world's datapacks folder",
+          "body": "A datapack is a .zip file placed inside your world's datapacks folder (world saves → your world → datapacks) and needs no loader at all — the vanilla game reads it. Reload in-game with /reload, and remove the file to remove the pack."
+        },
+        {
+          "title": "Download only from trusted sources",
+          "body": "Use a project's official page on an established hub or the author's own release page, and check that the upload is recent and the comments do not report problems. A file rehosted on a random site, or a page with no author history, is not worth the risk."
+        },
+        {
+          "title": "Never run unknown executables",
+          "body": "Mods are .jar files and datapacks are .zip files — the game loads both itself. An .exe, .msi or .dmg file calling itself a Sift installer, or a download that asks you to run anything outside Minecraft, is not a Minecraft mod. Delete it."
+        }
+      ]
+    },
+    {
+      "id": "loader-compatibility",
+      "title": "Forge and Fabric: what is confirmed and what is not",
+      "body": "Loader questions attract confident answers with no source behind them, so each fact here carries its tag and its evidence. Facts with no verifiable source are not listed at all, or are marked unconfirmed — checked December 14, 2026.",
+      "items": [
+        {
+          "title": "Confirmed — The Sift needs no loader",
+          "body": "The official drop runs in vanilla Java Edition with no Fabric or Forge install required. That is the point of it being a drop rather than a mod ([source](https://minecraft.fandom.com/wiki/The_Sift))."
+        },
+        {
+          "title": "Community-only — loader ports named “the sift”",
+          "body": "Community projects using the name exist on mod hubs for both Fabric and Forge. They are maintained by their authors, not by Mojang, and each project's own page is the only source for which loader version it targets — treat those pages, not search results, as the authority."
+        },
+        {
+          "title": "Unconfirmed — feature parity with the vanilla drop",
+          "body": "No source has verified that any community port matches the official drop feature-for-feature, so this page makes no such claim. If a port's author publishes a comparison that checks out, it moves here with a date and a source."
+        }
+      ]
+    },
+    {
+      "id": "where-next",
+      "title": "Where to go next",
+      "body": "Once the game is current, the questions that follow are about the dimension itself, and each has its own page: how to reach The Sift and what the portal takes is on the [portal guide](/portal/), the mob lineup with health and drops is on the [mob list](/mobs/), and every patch change since launch is dated on the [update log](/update/). For the fastest single answer in game, the [Sift lookup on the home page](/#overview-tables) puts the confirmed record in one filterable table."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there an official mod for The Sift?",
+      "answer": "No. The Sift is official content Mojang shipped into vanilla Minecraft as a drop, so it loads with the game itself and no mod is needed. Anything described as an official Sift mod is mislabeled, and downloads using the name are community projects, not Mojang content."
+    },
+    {
+      "question": "Does The Sift work on Bedrock Edition?",
+      "answer": "Yes — the drop joined Bedrock as well as Java, so vanilla Bedrock players get the same official content with no install. What Bedrock cannot do is run Java mods, Fabric or Forge, or Java datapacks; the Java-side community “sift” mods in this guide have no Bedrock equivalent. Bedrock's own route for extra content is add-ons, and because the dimension is already in vanilla there is no official Sift add-on to add — any Bedrock add-on using the name is community-made."
+    }
+  ]
+}

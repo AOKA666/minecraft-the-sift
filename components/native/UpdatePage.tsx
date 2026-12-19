@@ -39,6 +39,9 @@ export default function UpdatePage({ route, content, config }: NativeRouteProps)
           <a className="text-action" href="#changelog">
             {t.closingCheckChangelog}
           </a>
+          <a className="text-action" href="/mod/">
+            Is The Sift a mod? Install guide
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

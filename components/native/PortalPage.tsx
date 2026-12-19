@@ -59,6 +59,9 @@ export default function PortalPage({ route, content, config }: NativeRouteProps)
           <a className="text-action" href="/dimension/">
             The Sift dimension overview
           </a>
+          <a className="text-action" href="/mod/">
+            Is The Sift a mod? Install guide
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

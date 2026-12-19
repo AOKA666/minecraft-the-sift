@@ -277,6 +277,17 @@
       "navLabel": "Dimension",
       "lastModified": "2026-12-16",
       "canonical": "/dimension/"
+    },
+    {
+      "path": "/mod/",
+      "contentKey": "mod",
+      "role": "guide",
+      "title": "The Sift Mod Minecraft — Install Guide & Java/Bedrock Setup",
+      "description": "Is The Sift a Minecraft mod? No — it's an official drop. Learn how to get it in Java Edition, what works on Bedrock, and how to load community mods safely.",
+      "index": true,
+      "navLabel": "Mod & Install",
+      "lastModified": "2026-12-19",
+      "canonical": "/mod/"
     }
   ],
   "nav": [
@@ -308,6 +319,10 @@
         {
           "label": "Updates",
           "href": "/update/"
+        },
+        {
+          "label": "Mod & Install",
+          "href": "/mod/"
         }
       ]
     }
@@ -1841,6 +1856,10 @@
         {
           "label": "Updates",
           "href": "/update/"
+        },
+        {
+          "label": "Mod & Install",
+          "href": "/mod/"
         }
       ]
     },
