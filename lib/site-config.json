@@ -1873,8 +1873,10 @@
   ],
   "footerNote": "Minecraft the Sift is an unofficial fan reference and is not affiliated with Mojang or Microsoft. Facts are checked against named sources; each shows the date of its last check.",
   "attribution": false,
+  "contactEmail": "hello@thesift.online",
   "analyticsTags": {
     "ga4": "G-KXX9W951Y0",
+    "clarity": "zusovw9qlz",
     "cloudflare": "6e4940d9206e4a49be5fd6a30bb6a7fb",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
