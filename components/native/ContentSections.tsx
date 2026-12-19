@@ -4,11 +4,28 @@
 // model has: the answer block (page picture, points, the page's calls to
 // action), a data table (or the update page's changelog ledger), a numbered
 // step list, the FAQ, the source list, and the default title + points block.
+import { Fragment } from "react";
+import type { ReactNode } from "react";
 import { Faq, inline, Points, Section } from "@/components/Layout";
 import { formatDate } from "@/lib/format";
 import type { PageContent, PageCta, PageImage, PageSection, PageTable } from "@/lib/content";
 import type { UiStrings } from "@/lib/ui-strings";
 import ContentTable, { statusWordFor, type ContentTableRow, type ContentWords } from "./ContentTable";
+
+const MARKDOWN_EMPHASIS = /(\*\*[^*]+\*\*|\*[^*]+\*)/g;
+
+/** Copy strings keep their markdown: links through the kit's inline(), and
+ * **bold** / *italic* emphasis as real <strong>/<em> — never raw asterisks. */
+export function inlineMd(text: string): ReactNode {
+  if (!text.includes("*")) return inline(text);
+  return text.split(MARKDOWN_EMPHASIS).filter(Boolean).map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**") && part.length > 4)
+      return <strong key={index}>{inlineMd(part.slice(2, -2))}</strong>;
+    if (part.startsWith("*") && part.endsWith("*") && part.length > 2)
+      return <em key={index}>{inlineMd(part.slice(1, -1))}</em>;
+    return <Fragment key={index}>{inline(part)}</Fragment>;
+  });
+}
 
 const MONTHS = [
   "January", "February", "March", "April", "May", "June", "July",
@@ -162,7 +179,7 @@ export function renderContentSection(
   },
 ) {
   const { content, words, locale, image, ctas, stamp, hideTable, seenDates } = opts;
-  const lead = section.body ?? undefined;
+  const lead = section.body ? inlineMd(section.body) : undefined;
   const table = section.table;
 
   if (table) {
