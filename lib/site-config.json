@@ -103,8 +103,8 @@
     {
       "path": "/update/",
       "contentKey": "update",
-      "title": "The Sift Updates — What Changed and When | Minecraft the Sift",
-      "description": "Every announced change to The Sift, dated and checked: the Minecraft Live reveal, the Minecraft Dungeons II release, and the 2027 vanilla arrival for Java and Bedrock.",
+      "title": "Is the Minecraft Sift update out? Not yet — 2027, Dungeons II",
+      "description": "No — the Sift update is not out yet: vanilla arrives in 2027; it is playable today in Minecraft Dungeons II. Dated changelog inside.",
       "index": true,
       "canonical": "/update/",
       "navLabel": "Updates",
