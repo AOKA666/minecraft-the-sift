@@ -23,7 +23,7 @@
     {
       "id": "status",
       "title": "Current official status, checked and dated",
-      "body": "Everything below is what appears on the official upcoming-content record as of the last-checked date, nothing more. The only confirmed facts are the announcement itself; every other row is marked unconfirmed, and each row carries the source it was read from so you can click through and see the same page we did. This site is not Mojang's — it reads the official record and timestamps what it finds.",
+      "body": "Everything below is what appears on the official upcoming-content record as of the last-checked date, nothing more. The only confirmed facts are the announcement itself; every other row still waits on an official source, and each row carries the source it was read from so you can click through and see the same page we did. This site is not Mojang's — it reads the official record and timestamps what it finds.",
       "table": {
         "caption": "The Sift: facts and their status",
         "columns": [
@@ -157,7 +157,7 @@
         },
         {
           "title": "Community-only — no Mojang source",
-          "body": "Portal block guesses, coordinates, mob stat leaks, \"leaked\" release windows. Nothing like this appears on this site as fact: unverified claims are marked unconfirmed, and this page invents no recipes or coordinates of its own. If a video shows a \"working portal,\" it is running mods or custom content — the [portal guide](/portal/) explains the tells in detail."
+          "body": "Portal block guesses, coordinates, mob stat leaks, \"leaked\" release windows. Nothing like this appears on this site as fact: unverified claims stay off this page's fact lists, and this page invents no recipes or coordinates of its own. If a video shows a \"working portal,\" it is running mods or custom content — the [portal guide](/portal/) explains the tells in detail."
         }
       ]
     },
