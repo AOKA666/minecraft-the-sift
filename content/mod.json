@@ -96,5 +96,11 @@
       "question": "Does The Sift work on Bedrock Edition?",
       "answer": "Yes — the drop joined Bedrock as well as Java, so vanilla Bedrock players get the same official content with no install. What Bedrock cannot do is run Java mods, Fabric or Forge, or Java datapacks; the Java-side community “sift” mods in this guide have no Bedrock equivalent. Bedrock's own route for extra content is add-ons, and because the dimension is already in vanilla there is no official Sift add-on to add — any Bedrock add-on using the name is community-made."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Sift Mod in Minecraft: What It Is and How to Install It",
+    "dateModified": "2026-12-14"
+  }
 }

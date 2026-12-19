@@ -2,7 +2,7 @@
   "title": "The Sift Items — Uses and How to Get Them | Minecraft the Sift",
   "description": "Every item The Sift adds or drops, with where it comes from and how you get it: pink vegetation blocks and soul blocks now, blub drops once Mojang documents them.",
   "h1": "The Sift Items — Uses and How to Get Them",
-  "heroText": "Minecraft the Sift items are few today, and every one of them is on this page: the dimension brings pink vegetation blocks to vanilla Minecraft in 2027, and its soul blocks sit inside Minecraft Dungeons II right now. Everything else — including what the blub drops — is waiting on official documentation, and this page fills in the moment it exists.",
+  "heroText": "Minecraft the Sift items are few today, and every one of them is on this page: the dimension brings pink vegetation blocks to vanilla Minecraft in 2027. Everything else — including what the blub drops — is waiting on official documentation, and this page fills in the moment it exists.",
   "ctas": [
     {
       "label": "Track the next update",
@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What items The Sift adds now",
-      "body": "Two item families are confirmed. In Minecraft Dungeons II, the Illager High Council harvests soul blocks and soul power from the dimension to build its army of soul-corrupted beasts. In vanilla, the announced feature set names pink vegetation blocks covering the Sift's islands — crafting uses for them have not been shown yet.",
+      "body": "Two item families are confirmed, one on each side of the dimension: pink vegetation blocks in vanilla, soul blocks and soul power in the Dungeons II version. The list below gives each one's home and status.",
       "items": [
         {
           "title": "Pink vegetation blocks",
@@ -27,7 +27,7 @@
         },
         {
           "title": "Soul blocks and soul power",
-          "body": "Minecraft Dungeons II, today. The Illager High Council strips them out of The Sift to fuel its soul-corrupted beasts."
+          "body": "Minecraft Dungeons II, today. The soul-power section below breaks down who harvests them and what for."
         },
         {
           "title": "Drops still undocumented",

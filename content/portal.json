@@ -410,11 +410,19 @@
       "items": [
         {
           "title": "Checked source",
-          "body": "The [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) and the Minecraft Live 2026 announcement it records. Corrections and source tips go through the [contact page](/contact/)."
+          "body": "The [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift) and the Minecraft Live 2026 announcement it records."
+        },
+        {
+          "title": "Corrections",
+          "body": "Source tips and corrections go through the [contact page](/contact/)."
         },
         {
           "title": "About the image",
-          "body": "The atmosphere shot above is a stand-in: no Minecraft the Sift portal screenshot exists yet, because the dimension has not appeared in a snapshot, so the image is a lush cave from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg) until Mojang releases official art."
+          "body": "The atmosphere shot above is a stand-in: no portal screenshot exists yet, because the dimension has not appeared in a snapshot."
+        },
+        {
+          "title": "Image credit",
+          "body": "A lush cave from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minecraft_-_Lush_caves.jpg), used until Mojang releases official art."
         },
         {
           "title": "About this site",

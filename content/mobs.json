@@ -302,8 +302,12 @@
           "body": "minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026 — where the dimension's reveal and the Blub announcement are recorded."
         },
         {
-          "title": "How statuses are graded",
-          "body": "A confirmed row points at the announcement that named the fact; a community-only row rests on one community wiki page, and the check date says when it was last read."
+          "title": "Confirmed rows",
+          "body": "Each points at the announcement that named the fact."
+        },
+        {
+          "title": "Community rows",
+          "body": "Each rests on one community wiki page; the check date says when it was last read."
         }
       ]
     },

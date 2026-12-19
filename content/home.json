@@ -23,11 +23,19 @@
       "items": [
         {
           "title": "Worked example: follow it from today's snapshot line",
-          "body": "Checked December 17, 2026: the latest Java release line is 26.4 \u201cDeep Freeze\u201d, and the Sift is on its upcoming-content list with no window. To follow confirmed news yourself, open that list, find the Sift entry, then watch the first Java snapshot line that follows it \u2014 the moment a snapshot names the Sift, this site's [update log](/update/) records it with a source and a check date. Watch for three things only: a snapshot number, a release window, or confirmed portal materials; portal recipes and mob names are still community guesswork until Mojang says them."
+          "body": "Checked December 17, 2026: the Sift sits on Java 26.4 \u201cDeep Freeze\u201d's upcoming-content list, with no release window."
+        },
+        {
+          "title": "How to follow it yourself",
+          "body": "Open the upcoming-content list, find the Sift entry, watch the first snapshot line that follows \u2014 the [update log](/update/) records the moment one names the Sift, sourced and dated."
+        },
+        {
+          "title": "What to watch for",
+          "body": "A snapshot number, a release window, or confirmed portal materials \u2014 three things only. Recipes and mob names stay community guesswork until Mojang says them."
         },
         {
           "title": "Portal guide",
-          "body": "The steps to open the Sift portal, with the exact in-game labels, so you are not guessing at materials in a fresh snapshot. Start with the [Sift portal guide](/portal/)."
+          "body": "The portal steps with the exact in-game labels, so you are not guessing at materials in a fresh snapshot: the [Sift portal guide](/portal/)."
         },
         {
           "title": "Mob list",
@@ -35,7 +43,7 @@
         },
         {
           "title": "Items",
-          "body": "Once the dimension ships, the [Sift items](/items/) page lists each one's use and how to get it, so you know what to bring before you step through the portal."
+          "body": "The [Sift items](/items/) page lists each item's use and how to get it, so you know what to bring through the portal."
         },
         {
           "title": "Update tracking",
@@ -43,7 +51,11 @@
         },
         {
           "title": "Sourced rows, dated checks",
-          "body": "Every table row on this site carries a check date and a link to the page it was read from. If a row looks wrong, [tell us](/contact/) with the input you used and the value you expected."
+          "body": "Every table row carries a check date and a link to the page it was read from."
+        },
+        {
+          "title": "Spotted a wrong row?",
+          "body": "[Tell us](/contact/) with the input you used and the value you expected."
         }
       ]
     },
