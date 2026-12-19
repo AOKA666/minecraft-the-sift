@@ -12,6 +12,7 @@ import ItemsPage from "./ItemsPage";
 import MobsPage from "./MobsPage";
 import ModPage from "./ModPage";
 import PortalPage from "./PortalPage";
+import GuidesSiftMcPage from "./GuidesSiftMcPage";
 import UpdatePage from "./UpdatePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -36,5 +37,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": LegalPage,
   "/terms/": LegalPage,
   "/update/": UpdatePage,
+  "/guides/sift-mc/": GuidesSiftMcPage,
 };
 

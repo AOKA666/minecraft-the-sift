@@ -58,6 +58,9 @@ export default function ModPage({ route, content, config }: NativeRouteProps) {
           <a className="text-action" href="/portal/">
             Read the portal guide
           </a>
+          <a className="text-action" href="/guides/sift-mc/">
+            Sift MC explained: meaning and status
+          </a>
           <a className="text-action" href="/update/">
             {t.closingPortalWait}
           </a>
