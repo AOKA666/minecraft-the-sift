@@ -31,6 +31,7 @@ export function SiteHeader({
       <a className="skip-link" href="#main">
         {route.navLabel ? `${t.skipToContent} — ${route.navLabel}` : t.skipToContent}
       </a>
+      {/* The skip link's target is each page's <main id="main" tabIndex={-1}>. */}
       <div className="wrap header-bar">
         <a className="brand" href="/" aria-label={config.brandName}>
           {/* eslint-disable-next-line @next/next/no-img-element */}

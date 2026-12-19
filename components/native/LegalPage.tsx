@@ -16,7 +16,7 @@ export default function LegalPage({ route, content, config }: NativeRouteProps) 
   return (
     <>
       <SiteHeader config={config} route={route} />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <div className="page-hero-shell">
           <div className="page-hero">
             <h1 className="display-line">{content.h1}</h1>

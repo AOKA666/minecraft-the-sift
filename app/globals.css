@@ -139,6 +139,12 @@ p {
   border-radius: var(--radius-control, 10px);
   outline: none;
 }
+/* The skip link's target: focusable so keyboard focus follows the jump
+ * (tabindex="-1" on every <main id="main">), with no ring drawn around the
+ * whole region — the scroll and focus itself show the jump landed. */
+main[tabindex="-1"]:focus {
+  outline: none;
+}
 .site-header {
   position: sticky;
   top: 0;
