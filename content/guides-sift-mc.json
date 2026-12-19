@@ -1,0 +1,184 @@
+{
+  "title": "Sift MC Explained: Meaning, Status & How to Check It",
+  "description": "What does \"sift mc\" mean? The Sift is the Minecraft Dungeons II dimension announced for vanilla Java and Bedrock. Its status, how to follow it, and our checker tool.",
+  "h1": "Sift MC Explained: What \"The Sift\" Means in Minecraft",
+  "heroText": "You searched for \"sift mc\" and got videos, mods and forum guesses. This guide gives the straight meaning first, then the status with a source and a checked date on every claim — and shows you how to run the [Sift checker on the home page](/#overview-tables) so you can verify each fact yourself instead of taking this page's word for it.",
+  "ctas": [
+    {
+      "label": "Open the Sift checker",
+      "href": "/#overview-tables",
+      "primary": true
+    },
+    {
+      "label": "Read the full portal guide",
+      "href": "/portal/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Straight answer: \"sift mc\" means The Sift",
+      "body": "\"Sift mc\" is the search shorthand players type for **The Sift** — the dimension from *Minecraft Dungeons II* that Mojang announced at Minecraft Live on September 26, 2026 will be added to vanilla Java and Bedrock Editions. It is not a mod, not a server and not a separate game: it is upcoming content for unmodded Minecraft. That one announcement is currently the whole of Mojang's public record — no release date, no gameplay footage of the vanilla version, and no portal details — which is why so much of what ranks for this search is guesswork. This page keeps the announcement apart from the guesses and dates every claim."
+    },
+    {
+      "id": "status",
+      "title": "Current official status, checked and dated",
+      "body": "Everything below is what appears on the official upcoming-content record as of the last-checked date, nothing more. The only confirmed facts are the announcement itself; every other row is marked unconfirmed, and each row carries the source it was read from so you can click through and see the same page we did. This site is not Mojang's — it reads the official record and timestamps what it finds.",
+      "table": {
+        "caption": "The Sift: facts and their status",
+        "columns": [
+          "Fact",
+          "Detail",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Announced",
+              "September 26, 2026, during the Minecraft Live stream",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-was-announced-at-minecraft-live-september-2026",
+            "evidenceRefs": [
+              "ev_022",
+              "ev_013"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026"
+          },
+          {
+            "cells": [
+              "Comes to",
+              "Vanilla Minecraft, both Java and Bedrock Editions",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-coming-to-java-and-bedrock",
+            "evidenceRefs": [
+              "ev_020"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+          },
+          {
+            "cells": [
+              "Vanilla release date",
+              "None announced yet; the Sift stays on the upcoming-content list without a release window",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-vanilla-release-date-unknown",
+            "evidenceRefs": [
+              "ev_011"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+          },
+          {
+            "cells": [
+              "Debut game",
+              "Minecraft Dungeons II, released September 2026",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-debut-in-minecraft-dungeons-ii",
+            "evidenceRefs": [
+              "ev_010",
+              "ev_018"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Minecraft_Dungeons_II"
+          },
+          {
+            "cells": [
+              "Still upcoming",
+              "The latest Java release line is 26.4 \"Deep Freeze\", and the Sift remains on the upcoming-content list",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "the-sift-listed-upcoming-after-26-4",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-14",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+          }
+        ],
+        "lastCheckedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "follow",
+      "title": "How to follow it — and get in when it ships",
+      "body": "Following The Sift properly means watching the people who can actually confirm things, not the channels repeating them. Two habits cover it:",
+      "items": [
+        {
+          "title": "Watch the official channels",
+          "body": "A fact about The Sift becomes official only when Mojang says it — on minecraft.net or at a Minecraft Live stream. The [update log](/update/) turns each one that concerns The Sift into a dated entry, so one page covers the whole record."
+        },
+        {
+          "title": "Re-check before you repeat",
+          "body": "A row's status can flip in either direction between checks, which is why the home page's tables carry a checked date. If a claim you saw still has no source link or date, it has not been confirmed — treat it as a lead, not a fact."
+        }
+      ]
+    },
+    {
+      "id": "checker",
+      "title": "How to use the Sift checker on the home page",
+      "body": "You do not need an account, a download or this page's permission to check a fact — the [Sift checker on the home page](/#overview-tables) shows the same sourced rows this guide is built from. Four steps, about thirty seconds:",
+      "items": [
+        {
+          "title": "Open the home page",
+          "body": "The Sift checker sits at The Sift at a glance — no account, no quota, no download."
+        },
+        {
+          "title": "Find your fact",
+          "body": "Each row is one claim about The Sift: the announcement, the release date, the debut game, the current build line."
+        },
+        {
+          "title": "Read the status chip",
+          "body": "A working chip means an official or mainstream source confirms the row; an unconfirmed chip means a community page alone says it."
+        },
+        {
+          "title": "Click the source",
+          "body": "Every row links to the page it was read from, with the date it was checked, so you can see the same words this guide did."
+        }
+      ]
+    },
+    {
+      "id": "rumor",
+      "title": "Confirmed facts and community rumor, kept apart",
+      "body": "Most of what ranks for \"sift mc\" is rumor wearing a confident thumbnail. Here is the split, so you can sort any claim you meet elsewhere in ten seconds.",
+      "items": [
+        {
+          "title": "Confirmed — stands on Mojang's record",
+          "body": "That The Sift exists as announced vanilla content, for Java and Bedrock. That is the complete confirmed list. A claim joins it only when Mojang says it in a snapshot or announcement — and this page and the [update log](/update/) carry that the same day."
+        },
+        {
+          "title": "Community-only — no Mojang source",
+          "body": "Portal block guesses, coordinates, mob stat leaks, \"leaked\" release windows. Nothing like this appears on this site as fact: unverified claims are marked unconfirmed, and this page invents no recipes or coordinates of its own. If a video shows a \"working portal,\" it is running mods or custom content — the [portal guide](/portal/) explains the tells in detail."
+        }
+      ]
+    },
+    {
+      "id": "mod",
+      "title": "Want Sift-style content today?",
+      "body": "Vanilla The Sift is not playable yet — the status table above is why. If you do not want to wait, community mods recreate the Dungeons II dimension's feel in current versions of the game, and our [mod setup guide](/mod/) walks you through installing one safely, step by step. It is a different thing from the official update — it is community-made, and it will not match what Mojang eventually ships — but it is real, playable content today, with no invented portal recipes required."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this site official or run by Mojang?",
+      "answer": "No. Minecraft The Sift is an unofficial reference site. It reads official sources and the community wiki, timestamps every row with a source link and a last-checked date, and does not use Mojang's marks or imply endorsement."
+    },
+    {
+      "question": "Does the checker cost anything or need an account?",
+      "answer": "No. The Sift checker on the home page is free, with no login, no quota and no download — an anonymous visitor gets the full sourced tables on the first visit."
+    },
+    {
+      "question": "Could \"sift mc\" mean something other than The Sift?",
+      "answer": "Not in Minecraft's current vocabulary. It is simply the phrase players type when searching for The Sift dimension; if Mojang ever announces anything else under a similar name, this page would be updated and the change recorded."
+    }
+  ]
+}

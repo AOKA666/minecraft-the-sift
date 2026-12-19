@@ -288,6 +288,17 @@
       "navLabel": "Mod & Install",
       "lastModified": "2026-12-19",
       "canonical": "/mod/"
+    },
+    {
+      "path": "/guides/sift-mc/",
+      "contentKey": "guides-sift-mc",
+      "role": "guide",
+      "title": "Sift MC Explained: Meaning, Status & How to Check It",
+      "description": "What does \"sift mc\" mean? The Sift is the Minecraft Dungeons II dimension announced for vanilla Java and Bedrock. Its status, how to follow it, and our checker tool.",
+      "index": true,
+      "navLabel": "Sift MC Explained",
+      "lastModified": "2026-12-19",
+      "canonical": "/guides/sift-mc/"
     }
   ],
   "nav": [
@@ -323,6 +334,10 @@
         {
           "label": "Mod & Install",
           "href": "/mod/"
+        },
+        {
+          "label": "Sift MC Explained",
+          "href": "/guides/sift-mc/"
         }
       ]
     }
