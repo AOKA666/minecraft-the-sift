@@ -63,6 +63,8 @@ export type PageSection = {
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; action?: string; image?: PageImage }[];
+  note?: string;
+  links?: { label: string; href: string }[];
 };
 
 export type PageContent = {
@@ -183,6 +185,8 @@ export function sanitizePageContent(page: PageContent): PageContent {
       body: sanitizeProse(section.body),
       items: section.items?.map((item) => ({ ...item, title: sanitizeHeading(item.title), action: item.action ? sanitizeProse(item.action) : item.action, body: sanitizeProse(item.body) })),
       steps: section.steps?.map((step) => ({ ...step, title: sanitizeHeading(step.title), action: step.action ? sanitizeProse(step.action) : step.action, body: sanitizeProse(step.body) })),
+      note: section.note ? sanitizeProse(section.note) : section.note,
+      links: section.links?.map((link) => ({ ...link })),
       table: section.table
         ? { ...section.table, caption: section.table.caption ? sanitizeHeading(section.table.caption) : section.table.caption }
         : section.table,

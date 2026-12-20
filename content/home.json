@@ -17,6 +17,32 @@
   ],
   "sections": [
     {
+      "id": "worked-example",
+      "title": "A worked example you can verify: three checks for a Sift sighting in Dungeons II (area, mob, source link)",
+      "body": "One sighting, three checks, all of them checkable yourself: this is how a Minecraft the Sift find in Dungeons II gets confirmed against this site.",
+      "steps": [
+        {
+          "title": "Area: Honeycomb Fields",
+          "body": "The Sift area you saw in Dungeons II should match the one name the community wiki records — [Honeycomb Fields](https://minecraft.fandom.com/wiki/Honeycomb_Fields). Open that page and compare the zone with the sighting."
+        },
+        {
+          "title": "Mob: cross-check the mob list",
+          "body": "Match the mob you met against the Dungeons II roster on [the Sift mobs list](/mobs/), where every row carries its status and check date — Dartback, Harmonizer, Monarch, Echo Golem."
+        },
+        {
+          "title": "Source link: The Sift (Dungeons II) wiki page",
+          "body": "Finish at [the wiki page for The Sift in Minecraft Dungeons II](https://minecraft.fandom.com/wiki/The_Sift_%28Dungeons_II%29), the source every Dungeons II row on this site is checked against."
+        }
+      ],
+      "note": "Checked 2026-12-20 against that source page; if the wiki changes, the next dated check catches it.",
+      "links": [
+        { "label": "Update log", "href": "/update/" },
+        { "label": "Portal guide", "href": "/portal/" },
+        { "label": "Mob list", "href": "/mobs/" },
+        { "label": "Item list", "href": "/items/" }
+      ]
+    },
+    {
       "id": "answer",
       "title": "What is Minecraft the Sift?",
       "body": "Minecraft the Sift is a Minecraft dimension Mojang announced for vanilla Java and Bedrock Editions on September 26, 2026, at [Minecraft Live](https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026). It first appeared in Minecraft Dungeons II, released September 2026 ([Wikipedia](https://en.wikipedia.org/wiki/Minecraft_Dungeons_II)). Mojang has not attached a release date: the Sift sits on the [upcoming-content list](https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition) of the current Java release line, so this page holds the facts that are pinned down and flags the rest as unconfirmed.",

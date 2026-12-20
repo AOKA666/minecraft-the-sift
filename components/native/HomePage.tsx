@@ -88,6 +88,33 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         {content.sections.map((section, index) => {
           const lead = section.body ?? undefined;
 
+          if (section.id === "worked-example") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={lead}>
+                {section.steps?.length ? (
+                  <ol className="step-list">
+                    {section.steps.map((step) => (
+                      <li key={step.title}>
+                        <h3>{step.title}</h3>
+                        {step.body ? <div className="prose">{inline(step.body)}</div> : null}
+                      </li>
+                    ))}
+                  </ol>
+                ) : null}
+                {section.note ? <p className="table-note">{inline(section.note)}</p> : null}
+                {section.links?.length ? (
+                  <div className="cta-row">
+                    {section.links.map((link) => (
+                      <a key={link.href} className="btn btn-secondary" href={link.href}>
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
+              </Section>
+            );
+          }
+
           if (section.id === "answer") {
             return (
               <Section
