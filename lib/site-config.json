@@ -55,7 +55,6 @@
       "navLabel": "Portal Guide",
       "role": "guide",
       "routeArchetype": "article_guide",
-      "indexPolicy": "index",
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/portal/",
       "coverageMode": "direct_screen",
