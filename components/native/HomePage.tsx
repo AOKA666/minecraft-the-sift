@@ -192,6 +192,9 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           <a className="text-action" href={`#${tableSection.id}`}>
             {t.closingCheckAgain}
           </a>
+          <a className="text-action" href="/guides/sift-mc/">
+            sift mc
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

@@ -162,6 +162,25 @@
       ]
     },
     {
+      "id": "worked-example",
+      "title": "Worked example: sorting a claim you just met",
+      "body": "Suppose a friend sends you a screenshot claiming The Sift has a confirmed December release window. Run it through the same three questions the checker applies, and you will land on the right answer without guessing:",
+      "items": [
+        {
+          "title": "First question: where did it come from?",
+          "body": "A claim that traces back to minecraft.net or a Minecraft Live stream is official; one that traces to a forum post, a video thumbnail or a group chat is community-only. The screenshot above fails this first question — no official page sits behind it."
+        },
+        {
+          "title": "Second question: what does the sourced row say?",
+          "body": "Open the home page's table and compare. The release-date row still reads \"None announced yet\" and carries the date it was checked. A claim newer than that date without a Mojang source behind it is a rumor, whatever the screenshot's font size suggests."
+        },
+        {
+          "title": "Troubleshooting: the answers disagree",
+          "body": "When the table and your friend's claim conflict, the sourced row wins — it carries a link you can click and a date you can audit, and the rumor carries neither. If a source link has gone dead, that row's status drops to unconfirmed at the next check rather than staying on the confirmed list."
+        }
+      ]
+    },
+    {
       "id": "mod",
       "title": "Want Sift-style content today?",
       "body": "Vanilla The Sift is not playable yet — the status table above is why. If you do not want to wait, community mods recreate the Dungeons II dimension's feel in current versions of the game, and our [mod setup guide](/mod/) walks you through installing one safely, step by step. It is a different thing from the official update — it is community-made, and it will not match what Mojang eventually ships — but it is real, playable content today, with no invented portal recipes required."

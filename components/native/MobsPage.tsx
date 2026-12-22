@@ -58,6 +58,9 @@ export default function MobsPage({ route, content, config }: NativeRouteProps) {
           <a className="text-action" href="/dimension/">
             The Sift dimension overview
           </a>
+          <a className="text-action" href="/guides/sift-mc/">
+            sift mc
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />

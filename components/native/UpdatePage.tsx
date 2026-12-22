@@ -42,6 +42,9 @@ export default function UpdatePage({ route, content, config }: NativeRouteProps)
           <a className="text-action" href="/mod/">
             Is The Sift a mod? Install guide
           </a>
+          <a className="text-action" href="/guides/sift-mc/">
+            sift mc
+          </a>
         </div>
       </main>
       <SiteFooter config={config} />
