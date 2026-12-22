@@ -19,12 +19,12 @@
     {
       "id": "answer",
       "title": "What mobs live in The Sift?",
-      "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors."
+      "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors. Not sure what the name means? [sift mc](/guides/sift-mc/) is the short explainer of what \"the Sift\" means and where it comes from."
     },
     {
       "id": "mob-table",
-      "title": "Mob table: status, game, last checked",
-      "body": "One row per mob, with the game it appears in, its behavior, its classification, its role, the date the row was last checked and the source each status rests on. Blub carries the confirmed chip because Mojang named it on stage; every Dungeons II row rests on the community wiki page for that game until an official source documents it. This is how every Minecraft the Sift mobs row here is graded — announcement or one wiki page, never a rumor.",
+      "title": "All confirmed mobs in the Sift, newest first",
+      "body": "One row per mob in this Minecraft Sift mobs list, with the game it appears in, its behavior, its classification, its role, the date the row was last checked and the source each status rests on. The Sift mobs named for the 2027 vanilla release sit at the top; every Dungeons II row beneath rests on the community wiki page for that game until an official source documents it. Blub carries the confirmed chip because Mojang named it on stage, so the other Sift creatures here are graded announcement or one wiki page, never a rumor.",
       "table": {
         "caption": "The Sift mobs: status, game, last checked",
         "columns": [
@@ -216,8 +216,26 @@
       }
     },
     {
+      "id": "combat-mobs",
+      "title": "Sift boss: does The Sift have a boss? Straight answer",
+      "items": [
+        {
+          "title": "The Sift boss candidates",
+          "body": "Monarch (Sculker), Humbler Imago (Humbler) and Sculk Monstrosity (Others) are the boss-tier names on the wiki record, and most Sift boss searches run through them. Vanilla The Sift has no confirmed boss yet: Mojang has not announced one, so all three boss names are Dungeons II mobs resting on a community-only source."
+        },
+        {
+          "title": "Mini-bosses and the Illagers",
+          "body": "Evoker and Royal Guard are the Illager entries; Dartback and Harmonizer are Sifter mini-bosses, and Humbler Burrower joins them at mini-boss rank. Each keeps the classification shown in the table above."
+        },
+        {
+          "title": "Combat in the 2027 vanilla update",
+          "body": "Mojang has not said which hostile mobs, if any, carry from Dungeons II into Java and Bedrock. Until a vanilla announcement names them, treat every combat mob as Dungeons II content."
+        }
+      ]
+    },
+    {
       "id": "mod-vs-vanilla",
-      "title": "Mod mobs vs the 2027 vanilla list",
+      "title": "Confirmed and rumored Sift mobs, kept apart, each with its check date",
       "items": [
         {
           "title": "The vanilla side of the list",
@@ -229,7 +247,7 @@
         },
         {
           "title": "How to tell the two apart",
-          "body": "Check the Game column in the table above: rows that say Dungeons II are playable only inside that game, and rows that say Java & Bedrock (2027) belong to the vanilla update Mojang has promised. The update log records every change between the two."
+          "body": "Check the Game column in the table above, then the check date on each row: rows that say Dungeons II are playable only inside that game, and rows that say Java & Bedrock (2027) belong to the vanilla update Mojang has promised. Every row's date says when its status was last read, and the update log records every change between the two."
         }
       ]
     },
@@ -252,6 +270,36 @@
       ]
     },
     {
+      "id": "checker",
+      "title": "Check the mobs in the Sift yourself with the home-page Sift checker",
+      "body": "The Sift checker on the home page answers one name at a time: enter any mob from the table above and it returns that row's confirmation status, the game it comes from and the date it was last checked. [Open the Sift checker](/#overview-tables) — it runs in your browser, so your query never leaves your device.",
+      "items": [
+        {
+          "title": "One name, one graded row",
+          "body": "Type a name — blub, monarch, echo golem — and the matching row of this Minecraft Sift mobs list appears with its status chip, its game and its check date. No upload, no account, no waiting."
+        },
+        {
+          "title": "Same records as the table above",
+          "body": "The checker filters the same rows this page's table renders, so a status you see there is the status the checker returns until the next dated check changes it."
+        }
+      ]
+    },
+    {
+      "id": "faq-vanilla",
+      "title": "FAQ: when do new mobs in the Sift join vanilla Minecraft?",
+      "body": "Mojang has set no date beyond the window it announced: The Sift joins Java and Bedrock at some point within 2027, and only one mob — the Blub — is confirmed for that vanilla release so far. New mobs in the Sift become official when Mojang names them at a Minecraft Live, in a snapshot or in an article; the [update log](/update/) records each of those moments the day it happens, so this page's rows flip from community-only to confirmed on the check date that follows.",
+      "items": [
+        {
+          "title": "What is confirmed for vanilla today?",
+          "body": "One mob: the Blub, named at Minecraft Live on September 26, 2026. Islands and pink vegetation blocks were confirmed the same day; no other vanilla Sift mobs have been named."
+        },
+        {
+          "title": "How will I know a new mob is real?",
+          "body": "Check the Game and Source columns in the table above: a vanilla row is real only when it points at an official or mainstream page, not a forum thread or a video title."
+        }
+      ]
+    },
+    {
       "id": "drops",
       "title": "Drops and how they connect to items",
       "body": "Every item a Sift mob yields is tracked on the [item table](/items/), which links each item back to the mob or game that produces it. The mob side of that bridge is thin today, and this page does not pad it: a drop is listed only when a source states it.",
@@ -267,24 +315,6 @@
         {
           "title": "Where new drops land first",
           "body": "The [item table](/items/) updates before this page does: when a source documents a Sift mob drop, it gains a row there, and the mob's row above gains the link on its next check date."
-        }
-      ]
-    },
-    {
-      "id": "combat-mobs",
-      "title": "Combat-style mobs the community asks for",
-      "items": [
-        {
-          "title": "The three bosses",
-          "body": "Monarch (Sculker), Humbler Imago (Humbler) and Sculk Monstrosity (Others) are the boss-tier names on the wiki record, and most combat-guide searches run through them. All three are Dungeons II mobs resting on a community-only source."
-        },
-        {
-          "title": "Mini-bosses and the Illagers",
-          "body": "Evoker and Royal Guard are the Illager entries; Dartback and Harmonizer are Sifter mini-bosses, and Humbler Burrower joins them at mini-boss rank. Each keeps the classification shown in the table above."
-        },
-        {
-          "title": "Combat in the 2027 vanilla update",
-          "body": "Mojang has not said which hostile mobs, if any, carry from Dungeons II into Java and Bedrock. Until a vanilla announcement names them, treat every combat mob as Dungeons II content."
         }
       ]
     },

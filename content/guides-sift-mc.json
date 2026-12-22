@@ -162,6 +162,25 @@
       ]
     },
     {
+      "id": "troubleshoot",
+      "title": "Worked example: sorting a claim you just met",
+      "body": "Say a video titled \"SIFT PORTAL WORKING 1.21\" lands in your feed tonight. Run it through three questions before you believe or repeat it:",
+      "items": [
+        {
+          "title": "Does Mojang say it?",
+          "body": "Search minecraft.net and the latest Minecraft Live recap for the claim's exact words. No match there means it is not official — move to the next question."
+        },
+        {
+          "title": "Does anyone name a source and a date?",
+          "body": "A trustworthy claim points at the page it came from, like every row in the status table above. \"Trust me\" plus gameplay footage is not a source."
+        },
+        {
+          "title": "Could the footage be modded?",
+          "body": "A portal animation in a plain-looking world is trivially faked with a data pack or a community mod — the [mod setup guide](/mod/) shows how easy that is. That does not make the video a lie; it makes it vanilla-unconfirmed."
+        }
+      ]
+    },
+    {
       "id": "mod",
       "title": "Want Sift-style content today?",
       "body": "Vanilla The Sift is not playable yet — the status table above is why. If you do not want to wait, community mods recreate the Dungeons II dimension's feel in current versions of the game, and our [mod setup guide](/mod/) walks you through installing one safely, step by step. It is a different thing from the official update — it is community-made, and it will not match what Mojang eventually ships — but it is real, playable content today, with no invented portal recipes required."

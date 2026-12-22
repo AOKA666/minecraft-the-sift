@@ -72,6 +72,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         <div className="page-hero-shell">
           <div className="page-hero">
             <h1 className="page-h1">{content.h1}</h1>
+            <p className="tool-hint">Type a mob, item or fact — the answer appears below.</p>
             <LookupTool
               id={tableSection.id}
               variant="overview"
