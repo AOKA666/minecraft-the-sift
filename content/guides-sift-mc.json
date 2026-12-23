@@ -143,6 +143,14 @@
         {
           "title": "Click the source",
           "body": "Every row links to the page it was read from, with the date it was checked, so you can see the same words this guide did."
+        },
+        {
+          "title": "Worked example: a claimed release window",
+          "body": "Say a forum post insists The Sift ships with Java snapshot 26.5. Open the checker and find the \"Vanilla release date\" row: its confirmed detail is \"None announced yet\", and the source behind it is Mojang's own upcoming-content record, not the forum. The claim contradicts a confirmed row, so it fails the check — file it as rumor until the [update log](/update/) records an official announcement, which is also where the correction would first appear."
+        },
+        {
+          "title": "If a row looks out of date",
+          "body": "Each row carries the date it was last checked. If a newer Java release has shipped since that date and the row still names the old build line, the record may simply not have been re-read yet — confirm against the [update log](/update/), whose entries are dated the day each official change lands, and treat the checker's next pass as the tie-breaker. A lagging date is a reason to double-check, never a license to fill the gap with a guess."
         }
       ]
     },
