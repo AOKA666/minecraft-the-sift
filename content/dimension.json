@@ -2,7 +2,7 @@
   "title": "The Sift Dimension in Minecraft — Confirmed Facts & Unknowns",
   "description": "Every confirmed fact about the Sift dimension in Minecraft, each with a source and check date — plus what is still community-only, from release date to biomes.",
   "h1": "The Sift Dimension: What's Confirmed About Minecraft's New Dimension",
-  "heroText": "The Sift dimension is Minecraft's new dimension: announced at Minecraft Live on September 26, 2026, debuting in Minecraft Dungeons II, and confirmed for vanilla Java and Bedrock. This page keeps the confirmed record apart from community guesses, dates every fact, and is re-checked after every announcement and patch. For material-by-material facts with each row's check date and source, the [Sift lookup on the home page](/#overview-tables) is the place to filter Confirmed from Community-only.",
+  "heroText": "The Sift debuted in Dungeons II on September 29, 2026. Java and Bedrock are scheduled for 2027.",
   "ctas": [
     {
       "label": "Check the confirmed mob list",
@@ -18,64 +18,91 @@
     {
       "id": "what-it-is",
       "title": "What is the Sift dimension in Minecraft?",
-      "body": "The Sift is a new Minecraft dimension that Mojang announced at Minecraft Live on September 26, 2026. It debuts in Minecraft Dungeons II, and it is confirmed for vanilla Minecraft on both Java and Bedrock Editions — not a mod, not a data pack, and not fan-made content. That announcement is the entire official record so far: no release date, no vanilla portal, no world-generation details. Everything else circulating in searches for \"minecraft the sift dimension\" is either restating this announcement or guessing, and this page keeps the two visibly apart."
+      "body": "The Sift joins the Overworld, Nether and End as the fourth dimension. See the [Minecraft Live recap](https://www.minecraft.net/en-us/article/mclive_sept2026_recap) for the announcement and the [area guide](/biomes/) for the difference between Dungeons II locations and vanilla footage."
     },
     {
       "id": "confirmed",
       "title": "Confirmed facts, dated and sourced",
-      "body": "These are the facts Mojang has confirmed, each carrying the date this page last verified it and the source it was verified against — the [Minecraft Wiki page on The Sift](https://minecraft.fandom.com/wiki/The_Sift), read on December 14, 2026. The table is the check record: when Mojang confirms something new about the dimension, it enters here the day it is verified.",
+      "body": "These are the facts Mojang has confirmed, each carrying the date this page last verified it and the source it was verified against — the [Minecraft Wiki page on The Sift](https://minecraft.wiki/w/The_Sift), read on December 14, 2026. The table is the check record: when Mojang confirms something new about the dimension, it enters here the day it is verified.",
       "table": {
         "caption": "The Sift dimension check record: what Mojang has confirmed, and what is still community-only",
-        "columns": ["Fact", "Detail"],
+        "columns": [
+          "Fact",
+          "Detail"
+        ],
         "lastCheckedAt": "2026-12-14",
         "rows": [
           {
-            "cells": ["Announcement", "The Sift was announced at Minecraft Live on September 26, 2026"],
+            "cells": [
+              "Announcement",
+              "The Sift was announced at Minecraft Live on September 26, 2026"
+            ],
             "status": "working",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["First playable version", "The dimension debuts in Minecraft Dungeons II"],
+            "cells": [
+              "First playable version",
+              "The dimension debuts in Minecraft Dungeons II"
+            ],
             "status": "working",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["Vanilla Java Edition", "The Sift is confirmed for vanilla Minecraft on Java Edition"],
+            "cells": [
+              "Vanilla Java Edition",
+              "The Sift is confirmed for vanilla Minecraft on Java Edition"
+            ],
             "status": "working",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["Vanilla Bedrock Edition", "The Sift is confirmed for vanilla Minecraft on Bedrock Edition"],
+            "cells": [
+              "Vanilla Bedrock Edition",
+              "The Sift is confirmed for vanilla Minecraft on Bedrock Edition"
+            ],
             "status": "working",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["Release date", "Not given — every date in circulation is community-only"],
-            "status": "unconfirmed",
-            "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "cells": [
+              "Release date",
+              "2027 for Java and Bedrock. Exact date pending."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://www.minecraft.net/en-us/article/mclive_sept2026_recap"
           },
           {
-            "cells": ["Vanilla portal method", "No recipe, frame or travel method has appeared in any official material"],
+            "cells": [
+              "Vanilla portal method",
+              "No recipe, frame or travel method has appeared in any official material"
+            ],
             "status": "unconfirmed",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["World generation and biomes", "Nothing about vanilla terrain, structures or biome layout is confirmed"],
+            "cells": [
+              "World generation and biomes",
+              "Nothing about vanilla terrain, structures or biome layout is confirmed"
+            ],
             "status": "unconfirmed",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
-            "cells": ["Vanilla mobs, items and mechanics", "None are on the official record; community lists are speculation"],
-            "status": "unconfirmed",
-            "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "cells": [
+              "Vanilla mobs, items and mechanics",
+              "The reveal showed a Blub. No vanilla drop table has been confirmed."
+            ],
+            "status": "working",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://minecraft.wiki/w/Blub"
           }
         ]
       }
@@ -99,7 +126,7 @@
         },
         {
           "title": "Gameplay mechanics — not confirmed",
-          "body": "No vanilla mobs, items, hazards or mechanics are on the official record. Community lists of Sift creatures and drops are speculation until a source and a check date exist for them."
+          "body": "The reveal showed a Blub, but vanilla drops and combat mechanics remain unverified."
         }
       ]
     },
@@ -143,7 +170,7 @@
     },
     {
       "question": "What is Honeycomb Fields?",
-      "answer": "A location the community wiki associates with The Sift from the Dungeons II version — the only Sift location named anywhere so far. Its [wiki page](https://minecraft.fandom.com/wiki/Honeycomb_Fields) carries no stats, layout or spawn data for vanilla, so the concrete thing to watch is the [update log](/update/): the entry that names it in a snapshot is when that changes."
+      "answer": "A community-reported Dungeons II location. See the [area guide](/biomes/) for the Meadow and Carapace. No equivalent vanilla biome IDs are confirmed."
     },
     {
       "question": "Is this page official or connected to Mojang?",

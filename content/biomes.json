@@ -1,0 +1,24 @@
+{
+  "title": "The Sift biomes and areas | The Sift",
+  "description": "Check which game a location belongs to before searching for a seed or a biome command.",
+  "h1": "The Sift biomes and areas",
+  "heroText": "Check which game a location belongs to before searching for a seed or a biome command.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "vanilla",
+      "title": "Java and Bedrock • reveal footage",
+      "body": "The [reveal footage documented by Minecraft Wiki](https://minecraft.wiki/w/The_Sift) shows islands and pink vegetation. These visual clues do not establish searchable biome IDs or coordinates."
+    },
+    {
+      "id": "dungeons",
+      "title": "Dungeons II • Meadow and Carapace",
+      "body": "The [Minecraft Live recap](https://www.minecraft.net/en-us/article/mclive_sept2026_recap) describes the Meadow and the Carapace in the Dungeons II showcase. Its [December patch notes](https://feedback.minecraft.net/hc/en-us/articles/50772984290445-Minecraft-Dungeons-II-1-2-2-0-The-Humblers-Awaken) also name Singer’s Meadow, Humbler Huskland and Lullaby Hills. The [Dungeons II wiki](https://minecraft.wiki/w/Dungeons_II%3AThe_Sift) records Wellspring as the internal name for this dimension."
+    },
+    {
+      "id": "community",
+      "title": "Mielon’s mod • surface and caves",
+      "body": "Coral Forests, the Organic Desert and Ichor-Snowy Peaks are examples from the [mod author’s biome list](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift). Soulshale Caves are underground. Start with the [Ancient City checklist](/mods/mielons-the-sift/)."
+    }
+  ]
+}

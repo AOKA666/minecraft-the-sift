@@ -61,7 +61,7 @@
               "ev_029"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
             "cells": [
@@ -76,7 +76,7 @@
               "ev_028"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)"
           },
           {
             "cells": [
@@ -91,7 +91,7 @@
               "ev_010"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)"
           },
           {
             "cells": [
@@ -106,7 +106,7 @@
               "ev_010"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)"
           },
           {
             "cells": [
@@ -118,7 +118,7 @@
             "status": "unconfirmed",
             "recordKey": "sift-blub-drops",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift"
           },
           {
             "cells": [
@@ -130,7 +130,7 @@
             "status": "unconfirmed",
             "recordKey": "sift-soul-corrupted-drops",
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)"
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)"
           }
         ],
         "lastCheckedAt": "2026-12-14"
@@ -223,7 +223,7 @@
     {
       "id": "try-lookup",
       "title": "Try the Sift lookup",
-      "body": "Everything on this page lives in the [Sift lookup](/#overview-tables) on the home page: type a name — an item, a mob or an update — and the tool returns the row itself with its status, the date it was checked and its source link.",
+      "body": "Use the table on this page for individual entries. The [fact checker](/tools/fact-checker/) covers selected claims across the games.",
       "items": [
         {
           "title": "One search, the whole record",

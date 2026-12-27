@@ -6,6 +6,7 @@
 // every source with its check date. No paywall, no price — the guide is free
 // to read and the lookup runs in the browser.
 import { inline } from "@/components/Layout";
+import { GameLinks } from "./GuidePage";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { contentWords, renderContentSection } from "./ContentSections";
@@ -28,6 +29,7 @@ export default function PortalPage({ route, content, config }: NativeRouteProps)
           <div className="page-hero">
             <h1 className="display-line">{content.h1}</h1>
             <p className="hero-intro">{inline(content.heroText)}</p>
+            <GameLinks />
             {content.ctas?.length ? (
               <div className="cta-row">
                 {content.ctas.map((cta, ctaIndex) => (

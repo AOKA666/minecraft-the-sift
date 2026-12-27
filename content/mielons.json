@@ -1,0 +1,24 @@
+{
+  "title": "Mielon’s The Sift portal checklist | The Sift",
+  "description": "Community Java mod only. Start in the center of an Ancient City with a Goat Horn and eight Note Blocks. Progress is saved locally when browser storage is available.",
+  "h1": "Mielon’s The Sift portal checklist",
+  "heroText": "Community Java mod only. Start in the center of an Ancient City with a Goat Horn and eight Note Blocks. Progress is saved locally when browser storage is available.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "instructions",
+      "title": "Activate the frame",
+      "body": "Sound the horn at the city center. Wait for a Singer to awaken eight Sonorous Deepslate blocks. Place one Note Block on each. Right-click to tune and left-click to play the puzzle following the [author’s instructions](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift). If no Singer appears, verify your [loader and mod file](/mod/)."
+    },
+    {
+      "id": "loot",
+      "title": "First stops after crossing",
+      "body": "Look for supplies at abandoned camps and Soulshale Shelters. Give an Echo Shard to an Echo Golem to befriend it. Bring the Soul Blocks it collects to a Singer for trade."
+    },
+    {
+      "id": "boss",
+      "title": "The Monarch",
+      "body": "Follow an explorer map to the Sculkers’ Lair. Place a Sculkflower on Royal Sculk to summon the Monarch. Save its membrane and the lair’s upgrade template for Monarch Elytra. [Mod progression guide](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift)"
+    }
+  ]
+}

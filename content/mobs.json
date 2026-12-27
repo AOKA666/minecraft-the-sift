@@ -2,7 +2,7 @@
   "title": "The Sift Mobs - Full List with Stats and Drops - Minecraft the Sift",
   "description": "The Sift mobs list: every mob in the Sift dimension, from the confirmed Blub to the Dungeons II roster, with status, source game and check date for each row.",
   "h1": "The Sift Mobs - Full List, Stats and Drops",
-  "heroText": "Minecraft the Sift mobs are documented on two tracks: the dimension's own reveal, and its debut inside Minecraft Dungeons II. The Sift was announced at Minecraft Live on September 26, 2026 and joins Java and Bedrock within 2027, while the mobs in the Sift dimension are already playable in Dungeons II — the wiki page for that game is where this Sift mobs list is checked. One name is official so far, the Blub, and the [item guide](/items/) keeps a row open for whatever it drops.",
+  "heroText": "The reveal showed a Blub. Use the game column to distinguish vanilla footage from encounters in Minecraft Dungeons II.",
   "ctas": [
     {
       "label": "See how players will get there",
@@ -19,7 +19,7 @@
     {
       "id": "answer",
       "title": "What mobs live in The Sift?",
-      "body": "Unknown for now. Mojang has not shown a single Sift mob, and the Minecraft Wiki record for the dimension is announcement-only: a reveal at Minecraft Live and a note that it joins Java and Bedrock at some point. This page is the full list as it stands, and it is honest about the empty rows instead of padding them with rumors."
+      "body": "The [Blub](https://minecraft.wiki/w/Blub) appears in reveal footage. [Dungeons II](https://www.minecraft.net/en-us/about-dungeons-ii) also shows Singers and Echo Golems. Vanilla health and drops remain unverified."
     },
     {
       "id": "mob-table",
@@ -48,8 +48,8 @@
             "evidenceRefs": [
               "ev_013"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026",
-            "observedAt": "2026-12-14T08:12:51.917Z"
+            "sourceUrl": "https://minecraft.wiki/w/Blub",
+            "observedAt": "2026-12-26"
           },
           {
             "cells": [
@@ -64,7 +64,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -80,7 +80,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -96,7 +96,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -112,7 +112,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -128,7 +128,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -144,7 +144,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -160,7 +160,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -176,7 +176,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -192,7 +192,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           },
           {
@@ -208,7 +208,7 @@
             "evidenceRefs": [
               "ev_010"
             ],
-            "sourceUrl": "https://minecraft.fandom.com/wiki/The_Sift_(Dungeons_II)",
+            "sourceUrl": "https://minecraft.wiki/w/The_Sift_(Dungeons_II)",
             "observedAt": "2026-12-14T08:12:51.917Z"
           }
         ],
@@ -314,16 +314,8 @@
     {
       "id": "faq",
       "title": "FAQ and Sift lookup handoff",
-      "body": "The Sift lookup on the home page answers the same three questions this table does, one name at a time: enter a mob or item name and it returns the row's confirmation status, the game it comes from and the date it was last checked. [Try the Sift lookup](/#overview-tables) — it runs in your browser, so your query stays on your device.",
+      "body": "Use the table on this page for individual entries. The [fact checker](/tools/fact-checker/) covers selected claims across the games.",
       "items": [
-        {
-          "title": "Where is the Sift lookup tool?",
-          "body": "On the home page, under The Sift at a glance: [Try the Sift lookup](/#overview-tables). It filters the same records this page's table renders, in your browser."
-        },
-        {
-          "title": "How do I check one mob or item?",
-          "body": "Type its name — blub, monarch, echo golem — and the matching row appears with its status chip, its game and its check date. No upload, no account, no waiting."
-        },
         {
           "title": "Has Mojang confirmed any Minecraft the Sift mobs?",
           "body": "One: the Blub, named at Minecraft Live on September 26, 2026. Everything else on the list above is a Dungeons II record on a community wiki page, which is why those rows stay community-only."

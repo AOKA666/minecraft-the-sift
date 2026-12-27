@@ -2,7 +2,7 @@
   "title": "Minecraft the Sift — Portal, Mobs, Items & Update Data",
   "description": "Unofficial Minecraft the Sift reference: how to enter the Sift, its mobs, items, and update changes — every fact sourced with a check date.",
   "brandName": "Minecraft the Sift",
-  "domain": "minecraft-the-sift.shipsite-preview.dev",
+  "domain": "thesift.online",
   "language": "en",
   "locales": [],
   "routes": [
@@ -42,7 +42,7 @@
       "copyContractRef": "copy:8496bfbd024fb9c3966b19164ea0fbad16eb7cc5201bbe0881609e50976209cd",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-17"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/portal/",
@@ -70,7 +70,7 @@
       "copyContractRef": "copy:8f27ad3d7240f59f289699e9675b1f71f25ec122dc50fa28cf253d3f6889233c",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-14"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/mobs/",
@@ -98,13 +98,13 @@
       "copyContractRef": "copy:5f8ecf8ef44d50640df3a49035b86e28083dc67e5bc2df3078e2143e0eb84cdb",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-14"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/update/",
       "contentKey": "update",
-      "title": "Is the Minecraft Sift update out? Not yet — 2027, Dungeons II",
-      "description": "No — the Sift update is not out yet: vanilla arrives in 2027; it is playable today in Minecraft Dungeons II. Dated changelog inside.",
+      "title": "The Sift update tracker | The Sift",
+      "description": "Compare announcements, launches and patch notes by game. Dates refer to the event itself. The tracker is updated manually.",
       "index": true,
       "canonical": "/update/",
       "navLabel": "Updates",
@@ -126,7 +126,7 @@
       "copyContractRef": "copy:8fa9151d7424d073b1c9a6ad79fd092fcdb81f017d9bfee1acdda662ce9e8691",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-14"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/items/",
@@ -154,7 +154,7 @@
       "copyContractRef": "copy:ca7c93dff5c6a31fa0efded99ab0ff219773ac20f172639dd0d6489132d7e28e",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-15"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/contact/",
@@ -275,18 +275,18 @@
       "description": "Every confirmed fact about the Sift dimension in Minecraft, each with a source and check date — plus what is still community-only, from release date to biomes.",
       "index": true,
       "navLabel": "Dimension",
-      "lastModified": "2026-12-16",
+      "lastModified": "2026-12-26",
       "canonical": "/dimension/"
     },
     {
       "path": "/mod/",
       "contentKey": "mod",
       "role": "guide",
-      "title": "The Sift Mod Minecraft — Install Guide & Java/Bedrock Setup",
-      "description": "Is The Sift a Minecraft mod? No — it's an official drop. Learn how to get it in Java Edition, what works on Bedrock, and how to load community mods safely.",
+      "title": "The Sift mods and installation | The Sift",
+      "description": "Java and Bedrock are scheduled for 2027. Updating the launcher today will not unlock the vanilla dimension.",
       "index": true,
       "navLabel": "Mod & Install",
-      "lastModified": "2026-12-19",
+      "lastModified": "2026-12-26",
       "canonical": "/mod/"
     },
     {
@@ -297,8 +297,78 @@
       "description": "What does \"sift mc\" mean? The Sift is the Minecraft Dungeons II dimension announced for vanilla Java and Bedrock. Its status, how to follow it, and our checker tool.",
       "index": true,
       "navLabel": "Sift MC Explained",
-      "lastModified": "2026-12-19",
+      "lastModified": "2026-12-26",
       "canonical": "/guides/sift-mc/"
+    },
+    {
+      "path": "/release-date/",
+      "contentKey": "release-date",
+      "index": true,
+      "canonical": "/release-date/",
+      "navLabel": "Release date",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "title": "When does The Sift come out? | The Sift",
+      "description": "Mojang announced a 2027 window for Java and Bedrock. An exact day and a playable vanilla build remain unverified.",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/dungeons-ii/",
+      "contentKey": "dungeons",
+      "index": true,
+      "canonical": "/dungeons-ii/",
+      "navLabel": "Dungeons II",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "title": "Dungeons II • The Humblers Awaken | The Sift",
+      "description": "Explore The Sift through rifts in Minecraft Dungeons II. The December 1 expansion adds a quest line, while Brave Haven trials are part of the free update.",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/biomes/",
+      "contentKey": "biomes",
+      "index": true,
+      "canonical": "/biomes/",
+      "navLabel": "Biomes",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "title": "The Sift biomes and areas | The Sift",
+      "description": "Check which game a location belongs to before searching for a seed or a biome command.",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/mods/mielons-the-sift/",
+      "contentKey": "mielons",
+      "index": true,
+      "canonical": "/mods/mielons-the-sift/",
+      "navLabel": "Mielon’s mod",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "title": "Mielon’s The Sift portal checklist | The Sift",
+      "description": "Community Java mod only. Start in the center of an Ancient City with a Goat Horn and eight Note Blocks. Progress is saved locally when browser storage is available.",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/tools/fact-checker/",
+      "contentKey": "checker",
+      "index": true,
+      "canonical": "/tools/fact-checker/",
+      "navLabel": "Fact checker",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "title": "The Sift fact checker | The Sift",
+      "description": "Search a claim by keyword, date or material. Each result identifies the game and links to the evidence.",
+      "lastModified": "2026-12-26"
     }
   ],
   "nav": [
@@ -338,6 +408,31 @@
         {
           "label": "Sift MC Explained",
           "href": "/guides/sift-mc/"
+        }
+      ]
+    },
+    {
+      "label": "Explore",
+      "items": [
+        {
+          "label": "Release date",
+          "href": "/release-date/"
+        },
+        {
+          "label": "Dungeons II",
+          "href": "/dungeons-ii/"
+        },
+        {
+          "label": "Biomes",
+          "href": "/biomes/"
+        },
+        {
+          "label": "Mielon’s mod",
+          "href": "/mods/mielons-the-sift/"
+        },
+        {
+          "label": "Fact checker",
+          "href": "/tools/fact-checker/"
         }
       ]
     }
@@ -1901,6 +1996,31 @@
         {
           "label": "Cookie Policy",
           "href": "/cookies/"
+        }
+      ]
+    },
+    {
+      "title": "Explore",
+      "links": [
+        {
+          "label": "Release date",
+          "href": "/release-date/"
+        },
+        {
+          "label": "Dungeons II",
+          "href": "/dungeons-ii/"
+        },
+        {
+          "label": "Biomes",
+          "href": "/biomes/"
+        },
+        {
+          "label": "Mielon’s mod",
+          "href": "/mods/mielons-the-sift/"
+        },
+        {
+          "label": "Fact checker",
+          "href": "/tools/fact-checker/"
         }
       ]
     }

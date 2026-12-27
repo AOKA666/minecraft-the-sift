@@ -1,0 +1,19 @@
+{
+  "title": "When does The Sift come out? | The Sift",
+  "description": "Mojang announced a 2027 window for Java and Bedrock. An exact day and a playable vanilla build remain unverified.",
+  "h1": "When does The Sift come out?",
+  "heroText": "Mojang announced a 2027 window for Java and Bedrock. An exact day and a playable vanilla build remain unverified.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "vanilla",
+      "title": "What to look for in a test build",
+      "body": "Check the [Java snapshots and Bedrock Preview notes](https://feedback.minecraft.net/hc/en-us) for an explicit way to enter The Sift. A new sculk block alone does not establish access. See the [announcement](https://www.minecraft.net/en-us/article/mclive_sept2026_recap)."
+    },
+    {
+      "id": "dates",
+      "title": "Why September and December appear in searches",
+      "body": "September 26, 2026 was the reveal. September 29 was the Dungeons II launch. December 1 brought its [first expansion](/dungeons-ii/). Filter the [update tracker](/update/) by game to see evidence for each date."
+    }
+  ]
+}

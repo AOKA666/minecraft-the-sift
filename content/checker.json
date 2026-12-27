@@ -1,0 +1,14 @@
+{
+  "title": "The Sift fact checker | The Sift",
+  "description": "Search a claim by keyword, date or material. Each result identifies the game and links to the evidence.",
+  "h1": "The Sift fact checker",
+  "heroText": "Search a claim by keyword, date or material. Each result identifies the game and links to the evidence.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How to read these results",
+      "body": "This is a curated index. An unverified claim lacks supporting evidence in the cited material. A missing result is inconclusive. [Suggest a correction](/contact/)."
+    }
+  ]
+}

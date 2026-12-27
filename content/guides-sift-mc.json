@@ -18,7 +18,7 @@
     {
       "id": "answer",
       "title": "Straight answer: \"sift mc\" means The Sift",
-      "body": "\"Sift mc\" is the search shorthand players type for **The Sift** — the dimension from *Minecraft Dungeons II* that Mojang announced at Minecraft Live on September 26, 2026 will be added to vanilla Java and Bedrock Editions. It is not a mod, not a server and not a separate game: it is upcoming content for unmodded Minecraft. That one announcement is currently the whole of Mojang's public record — no release date, no gameplay footage of the vanilla version, and no portal details — which is why so much of what ranks for this search is guesswork. This page keeps the announcement apart from the guesses and dates every claim."
+      "body": "Sift MC usually refers to The Sift, a dimension playable in Minecraft Dungeons II and planned for Java and Bedrock in 2027. [Mielon’s mod](/mods/mielons-the-sift/) adds its own version to Java."
     },
     {
       "id": "status",
@@ -45,7 +45,7 @@
               "ev_013"
             ],
             "observedAt": "2026-12-14",
-            "sourceUrl": "https://minecraft.fandom.com/wiki/Minecraft_Live_-_September_2026"
+            "sourceUrl": "https://www.minecraft.net/en-us/article/mclive_sept2026_recap"
           },
           {
             "cells": [
@@ -64,7 +64,7 @@
           {
             "cells": [
               "Vanilla release date",
-              "None announced yet; the Sift stays on the upcoming-content list without a release window",
+              "2027 for Java and Bedrock. Exact date pending.",
               ""
             ],
             "status": "working",
@@ -72,8 +72,8 @@
             "evidenceRefs": [
               "ev_011"
             ],
-            "observedAt": "2026-12-14",
-            "sourceUrl": "https://en.wikipedia.org/wiki/Development_of_Minecraft%3A_Java_Edition"
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://www.minecraft.net/en-us/article/mclive_sept2026_recap"
           },
           {
             "cells": [
@@ -126,25 +126,7 @@
     {
       "id": "checker",
       "title": "How to use the Sift checker on the home page",
-      "body": "You do not need an account, a download or this page's permission to check a fact — the [Sift checker on the home page](/#overview-tables) shows the same sourced rows this guide is built from. Four steps, about thirty seconds:",
-      "items": [
-        {
-          "title": "Open the home page",
-          "body": "The Sift checker sits at The Sift at a glance — no account, no quota, no download."
-        },
-        {
-          "title": "Find your fact",
-          "body": "Each row is one claim about The Sift: the announcement, the release date, the debut game, the current build line."
-        },
-        {
-          "title": "Read the status chip",
-          "body": "A working chip means an official or mainstream source confirms the row; an unconfirmed chip means a community page alone says it."
-        },
-        {
-          "title": "Click the source",
-          "body": "Every row links to the page it was read from, with the date it was checked, so you can see the same words this guide did."
-        }
-      ]
+      "body": "Open the [fact checker](/tools/fact-checker/), enter a keyword such as portal, then choose a game. Open View source to read the evidence. Unverified means the cited material does not establish the claim."
     },
     {
       "id": "rumor",

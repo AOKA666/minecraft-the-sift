@@ -1,0 +1,29 @@
+{
+  "title": "Dungeons II • The Humblers Awaken | The Sift",
+  "description": "Explore The Sift through rifts in Minecraft Dungeons II. The December 1 expansion adds a quest line, while Brave Haven trials are part of the free update.",
+  "h1": "Dungeons II • The Humblers Awaken",
+  "heroText": "Explore The Sift through rifts in Minecraft Dungeons II. The December 1 expansion adds a quest line, while Brave Haven trials are part of the free update.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "quests",
+      "title": "How to start the DLC",
+      "body": "Check your quest journal for Lost Harmonies. Finish it first, then check that your account owns The Humblers Awaken and your game has version 1.2.2.0 or later. The new story leads through fungal sporefields and underground burrows. [Quest requirements](https://feedback.minecraft.net/hc/en-us/articles/50772984290445-Minecraft-Dungeons-II-1-2-2-0-The-Humblers-Awaken)"
+    },
+    {
+      "id": "trials",
+      "title": "Looking for gear without the DLC?",
+      "body": "Visit Brave Haven for daily and weekly trials. Read the modifiers before choosing gear. Constant TNT explosions reward mobility, while enlarged spiders can make close quarters difficult. Trials can award refined and gilded gear. [Free update notes](https://feedback.minecraft.net/hc/en-us/articles/50772984290445-Minecraft-Dungeons-II-1-2-2-0-The-Humblers-Awaken)"
+    },
+    {
+      "id": "cape",
+      "title": "Snow Golem Cape",
+      "body": "Mojang published ALWAYSFROSTY for redemption in Dungeons II with a linked Microsoft account. Check the [promotion terms](https://www.minecraft.net/en-us/article/the-humblers-awaken) for availability. Use the same account in Java or Bedrock to access a redeemed cape."
+    },
+    {
+      "id": "world",
+      "title": "Finding your way",
+      "body": "Use the [area guide](/biomes/) to identify locations and the [mob list](/mobs/) to check encounters. The [official game page](https://www.minecraft.net/en-us/about-dungeons-ii) lists supported platforms."
+    }
+  ]
+}
