@@ -28,7 +28,9 @@ export async function run(
     };
   }
 
-  const searchColumns = paramList(context.params, "searchColumns").map(Number).filter((index) => Number.isFinite(index));
+  const searchColumns = paramList(context.params, "searchColumns")
+    .map(Number)
+    .filter((index) => Number.isFinite(index));
   const pageSize = paramNumber(context.params, "pageSize", 25);
 
   let query = "";
