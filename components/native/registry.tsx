@@ -12,6 +12,8 @@ import ItemsPage from "./ItemsPage";
 import MobsPage from "./MobsPage";
 import PortalPage from "./PortalPage";
 import GuidesSiftMcPage from "./GuidesSiftMcPage";
+import HomePage from "./HomePage";
+import UpdatePage from "./UpdatePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -24,7 +26,7 @@ export type NativeRouteProps = {
 };
 
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
-  "/": GuidePage,
+  "/": HomePage,
   "/tools/fact-checker/": GuidePage,
   "/release-date/": GuidePage,
   "/dungeons-ii/": GuidePage,
@@ -39,7 +41,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/portal/": PortalPage,
   "/privacy/": LegalPage,
   "/terms/": LegalPage,
-  "/update/": GuidePage,
+  "/update/": UpdatePage,
   "/guides/sift-mc/": GuidesSiftMcPage,
 };
 
