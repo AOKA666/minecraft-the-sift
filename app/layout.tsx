@@ -6,6 +6,7 @@
 // lines, spacing and type scale) comes first, so the site's own sheet wins on
 // every look.
 import Analytics from "@/components/Analytics";
+import { ProductionAnalyticsTags } from "@/lib/production-analytics-tags";
 import "./frame.css";
 import "./globals.css";
 
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <>
       <Analytics />
+      <ProductionAnalyticsTags />
       {children}
     </>
   );
