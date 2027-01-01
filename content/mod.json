@@ -13,7 +13,7 @@
     {
       "id": "java-setup",
       "title": "Set up a separate Java profile",
-      "body": "Back up your saves. On the [project files page](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift/files/all), choose a file matching both your Minecraft version and loader. Check its required dependencies, then install them and the mod in the mods folder of a separate matching loader profile. Launch that profile and test in a new world."
+      "body": "Back up your saves. On the [project files page](https://www.curseforge.com/minecraft/mc-mods/mielons-the-sift/files/all), choose a file matching both your Minecraft version and loader. Check its required dependencies, then install them and the mod in the mods folder of a separate matching loader profile. Launch that profile and test in a new world. The project itself is [mielon's the sift mod](/mods/mielons-the-sift/)."
     },
     {
       "id": "loader-compatibility",
