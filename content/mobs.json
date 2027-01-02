@@ -289,6 +289,21 @@
       ]
     },
     {
+      "id": "sift-update-status",
+      "title": "The Sift update status: what changed and what is next",
+      "body": "The Sift update story has two tracks. Dungeons II shipped on September 29, 2026 and its roster of Sift mobs is playable there today; every Dungeons II row in the table above is graded on that game's [Dungeons II record](/dungeons-ii/). The vanilla track is slower: Mojang named the Blub for Java and Bedrock within 2027, but no snapshot, Preview build or exact release date has been published — the vanilla release date is not yet announced, and the [release date page](/release-date/) tracks the current 2027 window.",
+      "items": [
+        {
+          "title": "Where the Sift update news lands first",
+          "body": "The [update tracker](/update/) records every announcement and patch note by game, dated to the event itself. When Mojang publishes a new Minecraft the Sift build, the tracker gains a row first and the mob rows here follow on their next check date."
+        },
+        {
+          "title": "Playing Sift content today",
+          "body": "The vanilla dimension is not in your game yet, so the only playable Sift mobs today are the Dungeons II roster and the fan-made mod covered in the section above. For a plain-language walkthrough of the routes players use, the [sift mc guide](/guides/sift-mc/) covers the rift and portal paths step by step."
+        }
+      ]
+    },
+    {
       "id": "sources",
       "title": "Sources",
       "body": "Every row's Source link points at the page it was read from; all links were checked on December 14, 2026. For the route into the dimension, see the [portal guide](/portal/).",
@@ -323,6 +338,14 @@
         {
           "title": "Is this page official?",
           "body": "No. Minecraft the Sift is an independent fan reference and is not affiliated with Mojang or Microsoft. Every row links to the source it came from, so you can verify each fact yourself."
+        },
+        {
+          "title": "What is the latest Sift update?",
+          "body": "Dungeons II shipped on September 29, 2026, and the Dungeons II mob rows on this page are graded against that launch. On the vanilla side, no Java or Bedrock build has been published, so a vanilla release date is not yet announced — the update tracker logs each announcement as it happens."
+        },
+        {
+          "title": "What are the Sift mobs in Minecraft the Sift?",
+          "body": "The Sift mobs are the creatures tied to the Sift dimension: the Blub, which Mojang confirmed for vanilla Java and Bedrock within 2027, and the Dungeons II roster in the table above. The Game column says which game each mob belongs to, so you can tell vanilla plans from Dungeons II content at a glance."
         }
       ]
     }
